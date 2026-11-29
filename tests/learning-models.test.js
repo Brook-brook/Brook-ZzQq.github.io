@@ -1,8 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { expectedLearningIds } from './expected-learning.mjs';
 import {
   emptyLearningState, parseLearningBackup, validateLearningState, updateLearningEntry,
-  mergeLearningStates, nextLearningStep, MAX_BACKUP_BYTES
+  mergeLearningStates, nextLearningStep, MAX_BACKUP_BYTES, MAX_NOTE_LENGTH
 } from '../assets/js/atlas/learning-models.js';
 const ids = new Set(['a', 'b', 'c']);
 const record = (completed, note = '') => ({ completed, note });
@@ -39,15 +40,28 @@ test('bad JSON, unsupported versions, extra fields and unknown IDs fail, never p
 test('bounded notes and UTF-8 file size reject excess input', () => {
   assert.throws(() => updateLearningEntry(snapshot(), 'a', { note: 'x'.repeat(2001) }, ids), /2000/);
   assert.throws(() => updateLearningEntry(snapshot(), 'outside', { completed: true }, ids), /未知/);
-  assert.throws(() => parseLearningBackup('中'.repeat(MAX_BACKUP_BYTES), ids), /256 KB/);
+  assert.throws(() => parseLearningBackup('中'.repeat(MAX_BACKUP_BYTES), ids), /1 MiB/);
 });
 
-test('maximum current fifteen-step backup round trips even escaped control characters', () => {
+test('historical fifteen-step backup still round trips escaped control characters', () => {
   const fifteen = new Set(Array.from({ length: 15 }, (_, i) => `step-${i}`));
   const state = snapshot(Object.fromEntries([...fifteen].map((id) => [id, record(true, '\u0000'.repeat(2000))])));
   const text = JSON.stringify(state);
   assert.ok(new TextEncoder().encode(text).byteLength < MAX_BACKUP_BYTES);
   assert.deepEqual(parseLearningBackup(text, fifteen), state);
+});
+
+test('every current permanent question can retain its maximum note across pretty export and reimport', async () => {
+  const { steps } = await expectedLearningIds(), current = new Set(steps);
+  assert.equal(MAX_NOTE_LENGTH, 2000, 'the per-question contract is unchanged');
+  for (const character of ['知', '\u0000', '\ud800']) {
+    const state = snapshot(Object.fromEntries(steps.map(id => [id, record(true, character.repeat(2000))])));
+    const exported = JSON.stringify(validateLearningState(state, current), null, 2);
+    const bytes = new TextEncoder().encode(exported).byteLength;
+    assert.ok(bytes > 256 * 1024, 'actually exercise the prior failing size');
+    assert.ok(bytes <= MAX_BACKUP_BYTES, 'review the bounded capacity if the curriculum grows');
+    assert.deepEqual(parseLearningBackup(exported, current), state);
+  }
 });
 
 test('import merges new records, preserves all occupied local records and does not mutate inputs', () => {

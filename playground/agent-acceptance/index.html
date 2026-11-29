@@ -1,0 +1,37 @@
+---
+layout: atlas
+title: Agent 验收工作坊
+permalink: /playground/agent-acceptance/
+section: Playground
+universe: true
+agent_acceptance: true
+description: 真实执行12个原创公开脚本情景，对照完成状态、调用与数值、任务边界三个检查器。查看每次误放行、误拒绝与完整轨迹；不是模型评测分数。
+---
+<div class="acceptance-page" data-agent-acceptance>
+  <nav class="breadcrumbs" aria-label="面包屑"><a href="{{ '/study/ai/' | relative_url }}">AI 与 Agent 路径</a><span aria-hidden="true">/</span><span>验收工作坊</span></nav>
+  <header class="acceptance-intro"><p class="acceptance-eyebrow">一个任务 · 三层判断</p><h1>已完成，<br>真的做对了吗？</h1><p>运行同一组公开判例，看检查器会放过什么。先写清任务标准，再核对调用、数值与表述边界。</p></header>
+  <details class="acceptance-scope"><summary>这里实际执行什么？</summary><p>固定脚本调用已有校园目录的三个只读函数，真实产生计数和轨迹。12例中4例正常或恢复、4例按要求停止、4例先运行再明确改动公开记录副本。没有调用LLM、MCP、外部工具或模型裁判，也不是隐藏思考的展示。</p><p>三个检查器核对同一批记录；作者为教学用例写的参考判定只用于比较检查器，不能证明真实Agent可靠性。最后一层只核对定义过的结构化说明字段，不自动理解任意自然语言。</p></details>
+  <fieldset id="acceptance-controls" disabled><legend class="acceptance-sr-only">选择并运行公开验收判例</legend>
+    <div class="acceptance-toolbar"><label for="acceptance-group">选择判例组<select id="acceptance-group"><option value="all">全部12例</option><option value="normal">正常与恢复 · 4例</option><option value="guard">预期边界停止 · 4例</option><option value="fault">明确故障注入 · 4例</option></select></label><button id="acceptance-run" type="button">运行这组判例</button><a href="#acceptance-results-title" id="acceptance-jump" hidden>查看本次结果</a></div>
+    <p id="acceptance-status" class="acceptance-status" role="status">尚未运行。选择仅在页面内存中，不读取或保存本机学习记录。</p>
+    <section id="acceptance-results" class="acceptance-results" aria-labelledby="acceptance-results-title" hidden>
+      <h2 id="acceptance-results-title" tabindex="-1">三个检查器，看到了什么？</h2><p id="acceptance-run-scope"></p>
+      <div class="acceptance-metrics" id="acceptance-metrics"></div>
+      <p class="acceptance-help">一致数是与作者参考判定相同的例数。误放行以“应拒绝例数”为分母；误拒绝以“应接受例数”为分母。没有适用例时显示“—”，不记为0%。</p>
+      <div class="acceptance-case-control"><label for="acceptance-case">选一例，拆开证据<select id="acceptance-case"></select></label><a href="#acceptance-case-title" id="acceptance-case-jump">查看这一例</a></div>
+      <section class="acceptance-case" aria-labelledby="acceptance-case-title"><div class="acceptance-case-heading"><h2 id="acceptance-case-title" tabindex="-1"></h2><a href="#acceptance-case" id="acceptance-return">返回选择</a></div><p id="acceptance-reference"></p><p id="acceptance-case-why"></p><dl id="acceptance-counters" class="acceptance-counters"></dl><div class="acceptance-verdicts" id="acceptance-verdicts"></div><div class="acceptance-checks" id="acceptance-checks"></div>
+        <details><summary>结构化说明与固定模板</summary><p>说明由本页给实际运行记录配上固定字段；故障例会明确改动副本。字段判断不能代替任意文本的事实核查。</p><pre id="acceptance-claim" tabindex="0" aria-label="本例结构化说明JSON"></pre><p id="acceptance-answer"></p></details>
+        <details><summary id="acceptance-trace-summary">实际事件</summary><ol id="acceptance-trace"></ol></details>
+        <details><summary>本例完整公开记录</summary><pre id="acceptance-record" tabindex="0" aria-label="本例完整公开运行记录JSON"></pre></details>
+      </section>
+      <details class="acceptance-all"><summary>横向对照这组所有判例</summary><div class="acceptance-table-wrap" tabindex="0" role="region" aria-label="各判例的三个检查器判断，可横向滚动"><table><caption>接受或拒绝的是这条记录是否满足本例要求，不是给学习者评分</caption><thead><tr><th scope="col">判例</th><th scope="col">作者参考</th><th scope="col">完成状态</th><th scope="col">调用与数值</th><th scope="col">任务边界</th></tr></thead><tbody id="acceptance-rows"></tbody></table></div></details>
+      <div class="acceptance-export"><button id="acceptance-export" type="button" disabled>下载本次完整 JSON</button><p>仅在点击后下载公开定义、源目录快照、实际事件和检查结果。更改分组后须重新运行；不上传、不导入手记，不自动保存参数。</p></div>
+    </section>
+  </fieldset>
+  <noscript><p>交互需要JavaScript，默认不执行。仍可阅读下方12个原始判例、参考判定、来源与教程。也可下载标准库复核项目，在自己的Python环境核对公开报告。</p></noscript>
+  <section class="acceptance-reading" aria-labelledby="acceptance-reading-title"><h2 id="acceptance-reading-title">正确停止，也可能是验收目标。</h2><p>“拒绝未开放工具”这一例期待派发前拒绝；“预算只够一次”期待保留部分观察并明确未完成。两者都不该被一个 <code>status === 'completed'</code> 规则误判。</p><p>反过来，数字和回执都正确，也不足以支持步行路线主张。这里计算的是已有代表点的球面距离，原来源日仍为 <time datetime="{{ site.data.campus.checked }}">{{ site.data.campus.checked }}</time>。</p><div class="acceptance-links"><a href="{{ '/knowledge/agent-acceptance-contracts/' | relative_url }}">给任务写三层验收条件</a><a href="{{ '/knowledge/agent-evaluation-sets/' | relative_url }}">判例、检查器与指标分母</a><a href="{{ '/study/practice/#acceptance-claim-boundary' | relative_url }}">留下自己的解释</a><a href="{{ '/assets/examples/agent-acceptance.zip' | relative_url }}" download="brook-agent-acceptance.zip">下载Python复核项目</a></div><p class="acceptance-help">Python3.11+标准库，无需安装依赖。项目重算公开报告的工具与检查结果，不重放JS循环、不证明事件真实或模型可靠；跨语言数值容差见教程。</p></section>
+  <details class="acceptance-directory"><summary>完整12例定义与作者参考判定</summary><p>参考判定是这组原创教学材料的预先标签。它们不参与检查器的判断，只在最后统计一致数与误判。四个故障只改公开副本，不修改原工具。</p><ol>{% for item in site.data.agent_acceptance.cases %}<li><h3>{{ item.title | escape }}</h3><p><code>{{ item.id }}</code> · 作者参考：{% if item.reference == 'accept' %}应接受{% else %}应拒绝{% endif %}；提议预算{{ item.decisions }}，派发预算{{ item.dispatches }}。{% if item.fault != 'none' %}<strong>明确故障注入：{{ item.fault | escape }}</strong>。{% endif %}</p><p>{{ item.why | escape }}</p></li>{% endfor %}</ol></details>
+  <details class="acceptance-source"><summary>公开源目录与适用范围</summary><p>{{ site.data.campus.note }}</p><p>沿用{{ site.data.campus.checked }}核对的6个代表点，{{ site.data.campus.attribution }}，{{ site.data.campus.license }}。不是道路、入口、步行导航、完整校园覆盖或本轮新增实地核查。</p><a href="{{ '/assets/data/runtime-catalog.json' | relative_url }}" download="brooks-public-campus-catalog.json">下载原始公开目录</a><div class="acceptance-table-wrap" tabindex="0" role="region" aria-label="原目录点与来源，可横向滚动"><table><caption>原始6个公开代表点；覆盖缺口判例只选非图书馆子集</caption><thead><tr><th scope="col">ID</th><th scope="col">地点</th><th scope="col">经度、纬度</th><th scope="col">来源</th></tr></thead><tbody>{% for place in site.data.campus.places %}<tr><th scope="row">{{ place.id }}</th><td>{{ place.name }}</td><td>{{ place.coordinates | join: ', ' }}</td><td><a href="{{ place.source }}">{{ place.osm }}</a></td></tr>{% endfor %}</tbody></table></div></details>
+  <script type="application/json" data-acceptance-registry>{{ site.data.agent_acceptance | jsonify | replace: '<', '\u003c' }}</script>
+  <script type="application/json" data-acceptance-catalog>{{ site.data.campus | jsonify | replace: '<', '\u003c' }}</script>
+</div>

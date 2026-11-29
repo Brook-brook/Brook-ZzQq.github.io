@@ -74,6 +74,12 @@ SDK/工具/来源版本。随机输出需要重复样本和波动说明，不只
 
 ## 亲手验收一个小功能 {#exercise}
 
+2026-11-29补充：[Agent验收工作坊]({{ '/playground/agent-acceptance/' | relative_url }})
+把这些方法落成12个原创公开脚本判例。可以逐例核对实际事件、作者参考和
+三个检查器的结论；它检验窄规则的边界，不是模型性能评测。进一步可读
+[任务验收条件]({{ '/knowledge/agent-acceptance-contracts/' | relative_url }})和
+[判例与指标分母]({{ '/knowledge/agent-evaluation-sets/' | relative_url }})。
+
 在 [循环与停止实验]({{ '/playground/agent-runtime/' | relative_url }}) 分别跑
 正常、旧回执、未开放工具和预算不足，导出实际公开事件。比较派发尝试、
 成功计算与接纳回执；模拟错误也会被记录为观察，但不能计为成功计算。

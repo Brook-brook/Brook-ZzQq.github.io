@@ -1337,6 +1337,9 @@ html.has-js .show-labels .pin-label {
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
   html {
     scroll-behavior: auto;
   }

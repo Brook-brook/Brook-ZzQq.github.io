@@ -2,12 +2,12 @@
 
 ## Implemented in the review branch
 
-Current totals are33 notes,16 routes/53 explicit questions and81 public search
+Current totals are35 notes,17 routes/57 explicit questions and85 public search
 entries. Lower bullets retain historical counts from when each addition entered.
 
 - Home, Explore, Geo Lab, AI Lab, Code Lab, Projects, Knowledge, About.
 - Responsive navigation, persistent dark/light mode, accessible no-JS reading.
-- Thirty-three public notes/tutorials with metadata, TOC, code blocks and actual
+- Thirty-five public notes/tutorials with metadata, TOC, code blocks and actual
   experiment links when available; source-grounded research stays type-labelled.
 - Knowledge map, client-side search, category filtering and empty state.
 - Study category/alias/Unicode search now follows the global finder's explicit
@@ -31,7 +31,19 @@ entries. Lower bullets retain historical counts from when each addition entered.
 - Existing Chirpy blog/posts remain accessible; old Atlas preview routes redirect.
 - Automated model/browser checks plus an explicit build-before-deploy Pages workflow.
 - Two AI/Agent development paths, five original foundation lessons and a native
-  entry. Sixteen routes/fifty-three manual questions retain the same v1 journal.
+  entry. Seventeen routes/fifty-seven manual questions retain the same v1 journal.
+- Four public next-step entries make beginner code, first Agent, MCP connection
+  and task acceptance reachable before the full AI curriculum. The original
+  paths/anchors remain; no learner profiling or automatic progress is added.
+- Full current v1 journals can reopen and reimport their own large exports:
+  the finite1MiB cap covers57×2000-unit notes even with JSON escapes. Strict
+  known IDs, per-note limit and explicit preview/local-wins merge are retained;
+  synthetic Chinese/control/lone-surrogate records exercise the actual browser
+  downloads, cancellation, restoration and unchanged raw opening on both views.
+- Twelve original public script cases compare three acceptance checkers against
+  authored references, with actual tools, distinct counters and explicit copy
+  fault injections. Two lessons/four manual questions connect to a ten-entry
+  stdlib report-audit project; all nine older archives remain unchanged.
 - Original local/server Python request example with actual-SDK offline contract
   tests; no live model service or website API-key field.
 - Bounded script-proposed Agent-runtime exercise with real native read tools,

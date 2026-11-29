@@ -1,0 +1,38 @@
+schema_version: 1
+entries:
+  - id: json-first
+    title: 刚开始写代码
+    summary: 先分清字符串、数字与JSON，再让一个只读函数接受明确输入。没有API Key也能开始。
+    note: python-json-contracts
+    read_label: 读懂文本与JSON契约
+    lab: /playground/python/#json-contracts
+    lab_label: 改四个JSON输入，实际运行
+    practice: api-json-types
+    practice_label: 解释为什么数字字符串不是数字
+  - id: agent-first
+    title: 会写函数，想搭第一个Agent
+    summary: 先看提议如何变成执行和观察，再从直接函数项目开始。网页脚本不调用模型。
+    note: agent-loop-basics
+    read_label: 拆开一次Agent循环
+    lab: /playground/agent-runtime/
+    lab_label: 逐步运行，再改派发预算
+    practice: agent-control-loop
+    practice_label: 解释提议次数与工具次数
+  - id: mcp-next
+    title: 工具能跑，想连接MCP
+    summary: 先分清函数、协议与宿主，再运行本机stdio工具服务。默认演练不需要模型账户。
+    note: skills-mcp-boundaries
+    read_label: 找准Tool、Skill与MCP的边界
+    lab: /knowledge/agent-mcp-bridge/#run
+    lab_label: 跟随宿主连接练习
+    practice: agent-bridge-envelope
+    practice_label: 解释回执如何进入当前运行
+  - id: acceptance
+    title: 已经能跑，想知道做对没有
+    summary: 从一条记录到一组验收判例，检查数值、关联与任务边界；不把脚本完成当成模型可靠。
+    note: agent-acceptance-contracts
+    read_label: 给一个任务写三层验收条件
+    lab: /playground/agent-acceptance/
+    lab_label: 对照12个公开验收判例
+    practice: acceptance-claim-boundary
+    practice_label: 解释正确数值为何仍可能越界

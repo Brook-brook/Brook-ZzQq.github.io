@@ -14,7 +14,7 @@ const legacyRaw = await readFile('tests/fixtures/learning-v1-49.json', 'utf8');
 const legacy = JSON.parse(legacyRaw), current = await expectedLearningIds();
 const added = ['vector-representation', 'vector-cosine', 'vector-fit-snapshot', 'vector-evidence'];
 assert.deepEqual(current.steps.slice(0, 49), Object.keys(legacy.entries), 'the frozen49 permanent IDs retain their order');
-assert.deepEqual(current.steps.slice(49), added);
+assert.deepEqual(current.steps.slice(0, 49 + added.length), [...Object.keys(legacy.entries), ...added], 'historical49 plus the four vector IDs keep their exact prefix; later routes may append');
 const manifest = JSON.parse(await readFile('assets/examples/retrieval-vectors.manifest.json', 'utf8'));
 const vectorCore = (await readFile('_includes/retrieval-vectors/vectors.py', 'utf8')).trim();
 await mkdir(shots, { recursive: true });

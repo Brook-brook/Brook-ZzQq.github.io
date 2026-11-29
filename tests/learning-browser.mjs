@@ -94,7 +94,7 @@ try {
     await page.waitForFunction(() => document.getElementById('learning-backup-feedback').textContent.includes('版本'));
     assert.deepEqual(await keyState(page), saved);
     await importFile(page, 'x'.repeat(MAX_BACKUP_BYTES + 1));
-    await page.waitForFunction(() => document.getElementById('learning-backup-feedback').textContent.includes('256 KB'));
+    await page.waitForFunction(() => document.getElementById('learning-backup-feedback').textContent.includes('1 MiB'));
     await importFile(page, { version: 1, entries: {
       'python-values': { completed: true, note: 'an older conflicting note' },
       'rss-records': { completed: true, note: 'Imported explanation' }

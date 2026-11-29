@@ -24,6 +24,11 @@ entries:
     url: /playground/retrieval/
     summary: 在原创虚构手册中做字面检索、核对公开标注和指标分母，再选择保留完整条件的上下文；不调用模型。
     keywords: [RAG, 检索增强生成, retrieval, 证据, 引用, chunk, context, precision, recall, RR, 版本, 语料]
+  - title: Agent 验收工作坊
+    kind: lab
+    url: /playground/agent-acceptance/
+    summary: 实际运行12个原创公开脚本情景，对照完成状态、调用与数值、任务边界三个检查器；拆开作者参考、误放行、误拒绝与完整事件，不是模型能力分数。
+    keywords: [Agent, 智能体, 验收, 检查器, 测试集, 参考判定, 误放行, 误拒绝, evaluation, regression, 测试, 分母, 任务边界]
   - title: Agent 循环 · 提议、执行与停止
     kind: lab
     url: /playground/agent-runtime/

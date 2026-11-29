@@ -423,3 +423,35 @@
       lab: /playground/retrieval/
       lab_label: 回到完整证据选择
       question: 原字面命中数2与余弦0.8能直接比较优劣吗？默认问题要求v2的两种空间，旧版即使相似度高仍缺什么依据，怎样把版本和条件一起带入上下文？
+- id: agent-acceptance
+  title: 从完成状态，到一组可复核的验收
+  summary: 为任务预先写条件，实际运行公开脚本判例，拆开检查器、参考判定与指标分母。不是模型成绩或自动掌握认证。
+  prerequisite: 建议能读一次工具调用与循环；网页无需Key，本机复核项目只用Python3.11+标准库，不设先修锁。
+  challenge: 对照正确停止与越界完成，导出实际公开报告，手算一个误判分母，再列出这组开发判例不能外推的范围。
+  steps:
+    - id: acceptance-stop-contract
+      title: 没有完成，为何仍可能验收通过？
+      focus: 先写情景期待行为，再核对拒绝未开放工具与预算不足，分清测试通过和完整任务交付。
+      note: agent-acceptance-contracts
+      lab: /playground/agent-acceptance/
+      lab_label: 对照两种预期停止
+      question: 拒绝未开放工具时，为什么failed与派发0次恰好符合本例要求？预算只够一次时接受的又是什么行为，为什么不能把部分结果改成completed来统一显示？
+    - id: acceptance-claim-boundary
+      title: 数值正确，就能叫步行路线吗？
+      focus: 查看同一份真实计算与明确改动的结构化说明，找到调用契约之外的任务边界。
+      note: agent-acceptance-contracts
+      lab: /playground/agent-acceptance/
+      lab_label: 检查球面与步行反例
+      question: walking-route故障没有改变哪些真实计算，为什么调用与数值检查仍通过？六个代表点缺少哪些证据，结构化字段通过又为何不能自动证明任意自然语言都正确？
+    - id: acceptance-judge-denominators
+      title: 误放行与误拒绝，分别除以谁？
+      focus: 区分实际记录、作者参考和三个检查器，手算不同分组的分母与无定义项。
+      note: agent-evaluation-sets
+      lab: /playground/agent-acceptance/
+      lab_label: 运行全部与单组判例
+      question: 全部12例中应接受8例、应拒绝4例，完成状态检查器的误放行4次与误拒绝4次分别除以几？只跑正常组时误放行率为何无定义，作者标签又为何不能输入检查器充当判断依据？
+    - id: acceptance-development-scope
+      title: 12/12，为何不是真实可靠性？
+      focus: 说明围绕已知反例写的规则、开发判例、独立保留样本与真实模型波动各自的范围。
+      note: agent-evaluation-sets
+      question: 这组12/12比较的是检查器还是Agent版本？如果规则就是围绕这些题写的，为何它不是独立最终测试；走向真实模型比较前应固定什么、另留什么、记录哪些实际变动？

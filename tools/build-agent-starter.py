@@ -24,6 +24,7 @@ PROFILES = {
     "regression": ("linear-regression-starter", "brooks-linear-regression", "brook-linear-regression"),
     "neural": ("neural-basics", "brooks-neural-basics", "brook-neural-basics"),
     "vectors": ("retrieval-vectors", "brooks-retrieval-vectors", "brook-retrieval-vectors"),
+    "acceptance": ("agent-acceptance", "brooks-agent-acceptance", "brook-agent-acceptance"),
 }
 TOOL_FUNCTIONS = {"text", "catalog_snapshot", "unique_object", "checked_call", "distance", "execute_read_tool", "tool_schemas"}
 TOOL_CONSTANTS = {"CATEGORIES", "RADIUS_M"}

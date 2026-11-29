@@ -11,6 +11,49 @@ redesign and render gates; the user’s supplied brand sets the visual material.
 Explore is an application screen: show the real point atlas before supplementary
 learning links. Do not reintroduce a large marketing hero or decorative orbit.
 
+## Choose an entry, inspect an acceptance decision (Iteration 32)
+
+The AI learning entrance puts a concrete next action before the full curriculum.
+Four public starts connect one reading, one real lab/project and one permanent
+self-explanation question. A native select narrows the complete server-rendered
+list only after enhancement succeeds. It stays in document memory and never
+infers ability, writes a journal or adds a locked prerequisite. The phone heading
+and selector precede the old six route jumps; old anchors and routes remain.
+
+The acceptance workbench is an app screen built with unboxed editorial rows.
+An explicit run applies one of four case groups; no execution happens on arrival.
+Three checker summaries show count/denominator, not a model leaderboard or a
+mastery score. On phones the three denominator fields stay adjacent, while each
+checker forms its own row. Undefined metrics use an em dash with an explanation.
+There is no percentage dial, fake loading loop or new card/blur stack.
+
+Mobile metric fields and distinct runtime counters use a 5.5rem minimum before
+filling available columns. This follows enlarged root type: the 320px review
+with actual doubled computed fonts revealed crowded three-column counter
+labels despite no overflow. Counts now reflow to one column in that state,
+while ordinary 390px retains three columns. No information is hidden to fit.
+
+The case select keeps focus, and nearby links focus the evidence heading or
+return to the select. Run controls, observations, distinct counters and explicit
+check outcomes have separate roles. New group drafts keep the old labelled
+report visible and block export until an explicit rerun. Four copy mutations
+are named as fault injection. Full public definitions/source tables remain in
+native details; JSON is rendered as text and downloaded only on request.
+
+The retained obsidian stylesheet now opts out of cross-document transitions
+inside its own reduced-motion media rule. This matters on universe pages where
+the older atlas stylesheet is not loaded; merely disabling keyframe animation
+did not disable navigation transitions. No idle animation is added.
+
+The v1 learning backup remains a private, explicit preview/merge flow. Its
+bounded UTF-8 file cap is now 1MiB so every current 57-question journal fits even
+with 2000-unit notes escaped to six bytes per unit. The old 256KiB cap admitted
+valid edits but rejected their full export/reopen. Known IDs, exact fields,
+per-note 2000-unit limit, occupied-local priority and read-only opening stay the
+same. A live-ID worst-case test catches future curriculum growth before it
+silently exceeds that fixed budget. The user sees the same limit in help and
+both rejection paths; quota failures still keep a usable memory export.
+
 ## Runtime practice (Iteration 21)
 
 Agent runtime is an app screen, with a current action on one light-glass surface

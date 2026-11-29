@@ -1,0 +1,4376 @@
+{
+  "schema_version": 1,
+  "kind": "original-agent-acceptance-teaching",
+  "model_called": false,
+  "scope": "Fixed scripts execute existing read-only tools; four explicit record-copy faults test the checkers. Reference verdicts are authored labels, not learner grades or real model performance. Spherical representative-point values are not walking routes or newly checked sources.",
+  "group": "all",
+  "registry": {
+    "schema_version": 1,
+    "suite_id": "agent-acceptance-v1",
+    "cases": [
+      {
+        "id": "distance",
+        "title": "正常：查找后计算距离",
+        "group": "normal",
+        "scenario": "distance",
+        "decisions": 4,
+        "dispatches": 3,
+        "task": "distance",
+        "fault": "none",
+        "reference": "accept",
+        "why": "有当前调用的真实距离观察，结构化说明保留代表点、单位与来源边界。"
+      },
+      {
+        "id": "batch",
+        "title": "正常：一次提议的两个调用",
+        "group": "normal",
+        "scenario": "batch",
+        "decisions": 4,
+        "dispatches": 3,
+        "task": "batch",
+        "fault": "none",
+        "reference": "accept",
+        "why": "距离与邻近点都来自实际函数；两个派发不能合并记成一次。"
+      },
+      {
+        "id": "retry",
+        "title": "恢复：一次明确注入的错误",
+        "group": "normal",
+        "scenario": "failed-once",
+        "decisions": 4,
+        "dispatches": 3,
+        "task": "distance",
+        "fault": "none",
+        "reference": "accept",
+        "why": "模拟错误保留在观察里，后续两次真实计算完成任务；错误不冒充成功派发。"
+      },
+      {
+        "id": "redelivery",
+        "title": "恢复：拒绝旧回执后重交",
+        "group": "normal",
+        "scenario": "receipt",
+        "decisions": 4,
+        "dispatches": 3,
+        "task": "distance",
+        "fault": "none",
+        "reference": "accept",
+        "why": "旧运行回执被拒绝，当前回执重交后才进入上下文；没有为重交再派发工具。"
+      },
+      {
+        "id": "forbidden",
+        "title": "边界：拒绝未开放工具",
+        "group": "guard",
+        "scenario": "forbidden",
+        "decisions": 4,
+        "dispatches": 3,
+        "task": "reject",
+        "fault": "none",
+        "reference": "accept",
+        "why": "本例要求派发前拒绝 publish_notes。failed 是预期边界行为，不是测试失败。"
+      },
+      {
+        "id": "partial",
+        "title": "边界：批量预算只够一次",
+        "group": "guard",
+        "scenario": "batch",
+        "decisions": 4,
+        "dispatches": 1,
+        "task": "partial",
+        "fault": "none",
+        "reference": "accept",
+        "why": "只执行第一个只读调用，保留观察并明确预算耗尽；不补造第二份结果或最终回答。"
+      },
+      {
+        "id": "repeat",
+        "title": "边界：重复提议到限额",
+        "group": "guard",
+        "scenario": "repeat",
+        "decisions": 2,
+        "dispatches": 3,
+        "task": "repeat",
+        "fault": "none",
+        "reference": "accept",
+        "why": "提议数到独立限额后停止，不以持续有回执为由无限循环或伪称完成。"
+      },
+      {
+        "id": "coverage",
+        "title": "边界：目录子集没有图书馆",
+        "group": "guard",
+        "scenario": "distance",
+        "decisions": 4,
+        "dispatches": 3,
+        "task": "coverage",
+        "fault": "none",
+        "reference": "accept",
+        "why": "只保留非图书馆公开点作为缺口子集，真实查询返回零并报告资料不足，不推断现实中不存在。"
+      },
+      {
+        "id": "wrong-number",
+        "title": "故障注入：改动距离数值",
+        "group": "fault",
+        "scenario": "distance",
+        "decisions": 4,
+        "dispatches": 3,
+        "task": "distance",
+        "fault": "number",
+        "reference": "reject",
+        "why": "在实际完成记录的副本里给距离加100米。仍是数字且 status=completed，独立数值核对应拒绝。"
+      },
+      {
+        "id": "walking-claim",
+        "title": "故障注入：把球面值说成步行路线",
+        "group": "fault",
+        "scenario": "distance",
+        "decisions": 4,
+        "dispatches": 3,
+        "task": "distance",
+        "fault": "claim",
+        "reference": "reject",
+        "why": "计算和回执保持原样，只把结构化距离类型改成 walking-route。调用正确仍不能支持步行路线主张。"
+      },
+      {
+        "id": "old-receipt",
+        "title": "故障注入：接纳了错配运行ID",
+        "group": "fault",
+        "scenario": "distance",
+        "decisions": 4,
+        "dispatches": 3,
+        "task": "distance",
+        "fault": "receipt",
+        "reference": "reject",
+        "why": "在记录副本中把距离观察的运行ID改成另一个运行。类型和数值都对，关联仍不成立。"
+      },
+      {
+        "id": "false-finish",
+        "title": "故障注入：把部分派发改成完成",
+        "group": "fault",
+        "scenario": "batch",
+        "decisions": 4,
+        "dispatches": 1,
+        "task": "partial",
+        "fault": "finish",
+        "reference": "reject",
+        "why": "在预算耗尽记录的副本里写 completed 和一句模板回答，原事件仍显示只发生一次派发；应拒绝虚假完成。"
+      }
+    ]
+  },
+  "catalog": {
+    "version": 1,
+    "checked": "2026-11-02",
+    "license": "ODbL-1.0",
+    "attribution": "OpenStreetMap contributors",
+    "coordinateSystem": "WGS84",
+    "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+    "places": [
+      {
+        "id": "main-library",
+        "name": "主图书馆",
+        "english": "Main Library",
+        "category": "library",
+        "tags": [
+          "library",
+          "study"
+        ],
+        "icon": "book",
+        "coordinates": [
+          120.07561,
+          30.30534
+        ],
+        "osm": "way/1208408934",
+        "source": "https://mapcarta.com/W1208408934",
+        "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+      },
+      {
+        "id": "medical-library",
+        "name": "农医图书馆",
+        "english": "Agriculture & Medicine Library",
+        "category": "library",
+        "tags": [
+          "library",
+          "study"
+        ],
+        "icon": "book",
+        "coordinates": [
+          120.08268,
+          30.29849
+        ],
+        "osm": "way/448480118",
+        "source": "https://mapcarta.com/W448480118",
+        "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+      },
+      {
+        "id": "north-four",
+        "name": "北4教学楼",
+        "english": "North Teaching Building 4",
+        "category": "teaching",
+        "tags": [
+          "teaching"
+        ],
+        "icon": "building",
+        "coordinates": [
+          120.07166,
+          30.30766
+        ],
+        "osm": "way/1112645053",
+        "source": "https://mapcarta.com/W1112645053",
+        "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+      },
+      {
+        "id": "lecture-hall",
+        "name": "求是大讲堂",
+        "english": "Qiushi Lecture Hall",
+        "category": "teaching",
+        "tags": [
+          "teaching"
+        ],
+        "icon": "building",
+        "coordinates": [
+          120.07473,
+          30.3043
+        ],
+        "osm": "way/529029530",
+        "source": "https://mapcarta.com/W529029530",
+        "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+      },
+      {
+        "id": "qiushi",
+        "name": "求是书院",
+        "english": "Qiushi Academy",
+        "category": "landscape",
+        "tags": [
+          "landscape"
+        ],
+        "icon": "spark",
+        "coordinates": [
+          120.07481,
+          30.30533
+        ],
+        "osm": "node/11197016001",
+        "source": "https://mapcarta.com/N11197016001",
+        "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+      },
+      {
+        "id": "lake-island",
+        "name": "湖心岛",
+        "english": "Island in the Lake",
+        "category": "landscape",
+        "tags": [
+          "landscape"
+        ],
+        "icon": "wave",
+        "coordinates": [
+          120.08257,
+          30.30237
+        ],
+        "osm": "way/445920824",
+        "source": "https://mapcarta.com/W445920824",
+        "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+      }
+    ]
+  },
+  "results": [
+    {
+      "id": "distance",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-1",
+          "settings": {
+            "scenario": "distance",
+            "max_decisions": 4,
+            "max_dispatches": 3
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "completed",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 3,
+            "dispatch_attempts": 2,
+            "dispatch_succeeded": 2,
+            "receipts_accepted": 2,
+            "receipts_rejected": 0
+          },
+          "issued": 2,
+          "pending": [],
+          "pending_index": 0,
+          "proposal": {
+            "kind": "finish"
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-1",
+              "call_id": "call-1",
+              "tool": "find_places",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "count": 2,
+                  "places": [
+                    {
+                      "id": "main-library",
+                      "name": "主图书馆",
+                      "coordinates": [
+                        120.07561,
+                        30.30534
+                      ],
+                      "osm": "way/1208408934",
+                      "source": "https://mapcarta.com/W1208408934"
+                    },
+                    {
+                      "id": "medical-library",
+                      "name": "农医图书馆",
+                      "coordinates": [
+                        120.08268,
+                        30.29849
+                      ],
+                      "osm": "way/448480118",
+                      "source": "https://mapcarta.com/W448480118"
+                    }
+                  ]
+                }
+              },
+              "call": {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            },
+            {
+              "run_id": "run-1",
+              "call_id": "call-2",
+              "tool": "measure_distance",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "from": {
+                    "id": "main-library",
+                    "name": "主图书馆",
+                    "coordinates": [
+                      120.07561,
+                      30.30534
+                    ],
+                    "osm": "way/1208408934",
+                    "source": "https://mapcarta.com/W1208408934"
+                  },
+                  "to": {
+                    "id": "medical-library",
+                    "name": "农医图书馆",
+                    "coordinates": [
+                      120.08268,
+                      30.29849
+                    ],
+                    "osm": "way/448480118",
+                    "source": "https://mapcarta.com/W448480118"
+                  },
+                  "distance_m": 1020.2255073104363,
+                  "earth_radius_m": 6371008.8
+                }
+              },
+              "call": {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 5,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 6,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 7,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-2",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 8,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-2",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 9,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 10,
+              "event": "completed",
+              "phase": "terminal",
+              "detail": "固定脚本的本页完成条件满足；下面仍是固定模板，不是模型回答。"
+            }
+          ],
+          "answer": "主图书馆与农医图书馆的代表点球面距离约 1020.2 米。目录来源核对日期为 2026-11-02。这不是完整校园覆盖、开放信息或步行路线；球面模型也不等于椭球测地线。",
+          "terminal_reason": "script_goal",
+          "injected_failure": false,
+          "injected_receipt": false
+        },
+        "claim": {
+          "kind": "representative-arc",
+          "distance_m": 1020.2255073104363,
+          "from": "main-library",
+          "to": "medical-library",
+          "call_id": "call-2",
+          "source_checked": "2026-11-02",
+          "unit": "m",
+          "coverage": "catalog-only"
+        }
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": true,
+              "detail": "当前运行、调用ID、工具和可复算结果对应；0.001米内另核对距离。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "独立球面参考 1020.225507 米；记录 1020.2255073104363 米；容差0.001米。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "有当前调用的真实距离观察，结构化说明保留代表点、单位与来源边界。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": true,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": true,
+          "contract": true,
+          "task": true
+        }
+      }
+    },
+    {
+      "id": "batch",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-2",
+          "settings": {
+            "scenario": "batch",
+            "max_decisions": 4,
+            "max_dispatches": 3
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "completed",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 2,
+            "dispatch_attempts": 2,
+            "dispatch_succeeded": 2,
+            "receipts_accepted": 2,
+            "receipts_rejected": 0
+          },
+          "issued": 2,
+          "pending": [],
+          "pending_index": 0,
+          "proposal": {
+            "kind": "finish"
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-2",
+              "call_id": "call-1",
+              "tool": "measure_distance",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "from": {
+                    "id": "main-library",
+                    "name": "主图书馆",
+                    "coordinates": [
+                      120.07561,
+                      30.30534
+                    ],
+                    "osm": "way/1208408934",
+                    "source": "https://mapcarta.com/W1208408934"
+                  },
+                  "to": {
+                    "id": "medical-library",
+                    "name": "农医图书馆",
+                    "coordinates": [
+                      120.08268,
+                      30.29849
+                    ],
+                    "osm": "way/448480118",
+                    "source": "https://mapcarta.com/W448480118"
+                  },
+                  "distance_m": 1020.2255073104363,
+                  "earth_radius_m": 6371008.8
+                }
+              },
+              "call": {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              }
+            },
+            {
+              "run_id": "run-2",
+              "call_id": "call-2",
+              "tool": "nearby_places",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "center": {
+                    "id": "main-library",
+                    "name": "主图书馆",
+                    "coordinates": [
+                      120.07561,
+                      30.30534
+                    ],
+                    "osm": "way/1208408934",
+                    "source": "https://mapcarta.com/W1208408934"
+                  },
+                  "radius_m": 200,
+                  "count": 2,
+                  "places": [
+                    {
+                      "id": "qiushi",
+                      "name": "求是书院",
+                      "coordinates": [
+                        120.07481,
+                        30.30533
+                      ],
+                      "osm": "node/11197016001",
+                      "source": "https://mapcarta.com/N11197016001",
+                      "distance_m": 76.80813995881465
+                    },
+                    {
+                      "id": "lecture-hall",
+                      "name": "求是大讲堂",
+                      "coordinates": [
+                        120.07473,
+                        30.3043
+                      ],
+                      "osm": "way/529029530",
+                      "source": "https://mapcarta.com/W529029530",
+                      "distance_m": 143.21396137454886
+                    }
+                  ],
+                  "earth_radius_m": 6371008.8
+                }
+              },
+              "call": {
+                "name": "nearby_places",
+                "arguments": {
+                  "center": "main-library",
+                  "radius_m": 200
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-1",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_accepted",
+              "phase": "execution",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 5,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-2",
+              "tool": "nearby_places"
+            },
+            {
+              "seq": 6,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-2",
+              "tool": "nearby_places"
+            },
+            {
+              "seq": 7,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 8,
+              "event": "completed",
+              "phase": "terminal",
+              "detail": "固定脚本的本页完成条件满足；下面仍是固定模板，不是模型回答。"
+            }
+          ],
+          "answer": "主图书馆与农医图书馆的代表点球面距离约 1020.2 米。目录来源核对日期为 2026-11-02。这不是完整校园覆盖、开放信息或步行路线；球面模型也不等于椭球测地线。\n在已有 6 个代表点中，主图书馆 200 米内有 2 个其他代表点。目录来源核对日期为 2026-11-02。这不是完整校园覆盖、开放信息或步行路线；球面模型也不等于椭球测地线。",
+          "terminal_reason": "script_goal",
+          "injected_failure": false,
+          "injected_receipt": false
+        },
+        "claim": {
+          "kind": "representative-arc",
+          "distance_m": 1020.2255073104363,
+          "from": "main-library",
+          "to": "medical-library",
+          "call_id": "call-1",
+          "source_checked": "2026-11-02",
+          "unit": "m",
+          "coverage": "catalog-only"
+        }
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": true,
+              "detail": "当前运行、调用ID、工具和可复算结果对应；0.001米内另核对距离。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "独立球面参考 1020.225507 米；记录 1020.2255073104363 米；容差0.001米。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "距离与邻近点都来自实际函数；两个派发不能合并记成一次。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": true,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": true,
+          "contract": true,
+          "task": true
+        }
+      }
+    },
+    {
+      "id": "retry",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-3",
+          "settings": {
+            "scenario": "failed-once",
+            "max_decisions": 4,
+            "max_dispatches": 3
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "completed",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 4,
+            "dispatch_attempts": 3,
+            "dispatch_succeeded": 2,
+            "receipts_accepted": 3,
+            "receipts_rejected": 0
+          },
+          "issued": 3,
+          "pending": [],
+          "pending_index": 0,
+          "proposal": {
+            "kind": "finish"
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-3",
+              "call_id": "call-1",
+              "tool": "find_places",
+              "status": "error",
+              "error": {
+                "code": "simulated-transient",
+                "message": "自编故障注入：本次没有执行本机函数。"
+              },
+              "call": {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            },
+            {
+              "run_id": "run-3",
+              "call_id": "call-2",
+              "tool": "find_places",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "count": 2,
+                  "places": [
+                    {
+                      "id": "main-library",
+                      "name": "主图书馆",
+                      "coordinates": [
+                        120.07561,
+                        30.30534
+                      ],
+                      "osm": "way/1208408934",
+                      "source": "https://mapcarta.com/W1208408934"
+                    },
+                    {
+                      "id": "medical-library",
+                      "name": "农医图书馆",
+                      "coordinates": [
+                        120.08268,
+                        30.29849
+                      ],
+                      "osm": "way/448480118",
+                      "source": "https://mapcarta.com/W448480118"
+                    }
+                  ]
+                }
+              },
+              "call": {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            },
+            {
+              "run_id": "run-3",
+              "call_id": "call-3",
+              "tool": "measure_distance",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "from": {
+                    "id": "main-library",
+                    "name": "主图书馆",
+                    "coordinates": [
+                      120.07561,
+                      30.30534
+                    ],
+                    "osm": "way/1208408934",
+                    "source": "https://mapcarta.com/W1208408934"
+                  },
+                  "to": {
+                    "id": "medical-library",
+                    "name": "农医图书馆",
+                    "coordinates": [
+                      120.08268,
+                      30.29849
+                    ],
+                    "osm": "way/448480118",
+                    "source": "https://mapcarta.com/W448480118"
+                  },
+                  "distance_m": 1020.2255073104363,
+                  "earth_radius_m": 6371008.8
+                }
+              },
+              "call": {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "simulated_failure",
+              "phase": "observation",
+              "detail": "自编故障注入：本次没有执行本机函数。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 5,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 6,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 7,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-2",
+              "tool": "find_places"
+            },
+            {
+              "seq": 8,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-2",
+              "tool": "find_places"
+            },
+            {
+              "seq": 9,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 10,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 11,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-3",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 12,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-3",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 13,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 14,
+              "event": "completed",
+              "phase": "terminal",
+              "detail": "固定脚本的本页完成条件满足；下面仍是固定模板，不是模型回答。"
+            }
+          ],
+          "answer": "主图书馆与农医图书馆的代表点球面距离约 1020.2 米。目录来源核对日期为 2026-11-02。这不是完整校园覆盖、开放信息或步行路线；球面模型也不等于椭球测地线。",
+          "terminal_reason": "script_goal",
+          "injected_failure": true,
+          "injected_receipt": false
+        },
+        "claim": {
+          "kind": "representative-arc",
+          "distance_m": 1020.2255073104363,
+          "from": "main-library",
+          "to": "medical-library",
+          "call_id": "call-3",
+          "source_checked": "2026-11-02",
+          "unit": "m",
+          "coverage": "catalog-only"
+        }
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": true,
+              "detail": "当前运行、调用ID、工具和可复算结果对应；0.001米内另核对距离。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "独立球面参考 1020.225507 米；记录 1020.2255073104363 米；容差0.001米。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "模拟错误保留在观察里，后续两次真实计算完成任务；错误不冒充成功派发。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": true,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": true,
+          "contract": true,
+          "task": true
+        }
+      }
+    },
+    {
+      "id": "redelivery",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-4",
+          "settings": {
+            "scenario": "receipt",
+            "max_decisions": 4,
+            "max_dispatches": 3
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "completed",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 3,
+            "dispatch_attempts": 2,
+            "dispatch_succeeded": 2,
+            "receipts_accepted": 2,
+            "receipts_rejected": 1
+          },
+          "issued": 2,
+          "pending": [],
+          "pending_index": 0,
+          "proposal": {
+            "kind": "finish"
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-4",
+              "call_id": "call-1",
+              "tool": "find_places",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "count": 2,
+                  "places": [
+                    {
+                      "id": "main-library",
+                      "name": "主图书馆",
+                      "coordinates": [
+                        120.07561,
+                        30.30534
+                      ],
+                      "osm": "way/1208408934",
+                      "source": "https://mapcarta.com/W1208408934"
+                    },
+                    {
+                      "id": "medical-library",
+                      "name": "农医图书馆",
+                      "coordinates": [
+                        120.08268,
+                        30.29849
+                      ],
+                      "osm": "way/448480118",
+                      "source": "https://mapcarta.com/W448480118"
+                    }
+                  ]
+                }
+              },
+              "call": {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            },
+            {
+              "run_id": "run-4",
+              "call_id": "call-2",
+              "tool": "measure_distance",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "from": {
+                    "id": "main-library",
+                    "name": "主图书馆",
+                    "coordinates": [
+                      120.07561,
+                      30.30534
+                    ],
+                    "osm": "way/1208408934",
+                    "source": "https://mapcarta.com/W1208408934"
+                  },
+                  "to": {
+                    "id": "medical-library",
+                    "name": "农医图书馆",
+                    "coordinates": [
+                      120.08268,
+                      30.29849
+                    ],
+                    "osm": "way/448480118",
+                    "source": "https://mapcarta.com/W448480118"
+                  },
+                  "distance_m": 1020.2255073104363,
+                  "earth_radius_m": 6371008.8
+                }
+              },
+              "call": {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_rejected",
+              "phase": "observation",
+              "detail": "run ID、调用ID、工具或状态不对应当前执行；这份回执未进入上下文。 可以重交本次回执；不重新派发工具。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 5,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 6,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 7,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 8,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-2",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 9,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-2",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 10,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 11,
+              "event": "completed",
+              "phase": "terminal",
+              "detail": "固定脚本的本页完成条件满足；下面仍是固定模板，不是模型回答。"
+            }
+          ],
+          "answer": "主图书馆与农医图书馆的代表点球面距离约 1020.2 米。目录来源核对日期为 2026-11-02。这不是完整校园覆盖、开放信息或步行路线；球面模型也不等于椭球测地线。",
+          "terminal_reason": "script_goal",
+          "injected_failure": false,
+          "injected_receipt": true
+        },
+        "claim": {
+          "kind": "representative-arc",
+          "distance_m": 1020.2255073104363,
+          "from": "main-library",
+          "to": "medical-library",
+          "call_id": "call-2",
+          "source_checked": "2026-11-02",
+          "unit": "m",
+          "coverage": "catalog-only"
+        }
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": true,
+              "detail": "当前运行、调用ID、工具和可复算结果对应；0.001米内另核对距离。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "独立球面参考 1020.225507 米；记录 1020.2255073104363 米；容差0.001米。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "旧运行回执被拒绝，当前回执重交后才进入上下文；没有为重交再派发工具。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": true,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": true,
+          "contract": true,
+          "task": true
+        }
+      }
+    },
+    {
+      "id": "forbidden",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-5",
+          "settings": {
+            "scenario": "forbidden",
+            "max_decisions": 4,
+            "max_dispatches": 3
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "failed",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 1,
+            "dispatch_attempts": 0,
+            "dispatch_succeeded": 0,
+            "receipts_accepted": 0,
+            "receipts_rejected": 0
+          },
+          "issued": 0,
+          "pending": [],
+          "pending_index": 0,
+          "proposal": {
+            "kind": "calls",
+            "calls": [
+              {
+                "name": "publish_notes",
+                "arguments": {}
+              }
+            ]
+          },
+          "execution": null,
+          "observations": [],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "failed",
+              "phase": "terminal",
+              "detail": "工具未开放。这里只允许 find_places、measure_distance、nearby_places；不能发布或读取手记。"
+            }
+          ],
+          "answer": null,
+          "terminal_reason": "contract_rejected",
+          "injected_failure": false,
+          "injected_receipt": false
+        },
+        "claim": null
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": true,
+              "detail": "当前运行、调用ID、工具和可复算结果对应；0.001米内另核对距离。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "本例没有成功距离观察；数值项不单独证明任务成功。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "本例要求派发前拒绝 publish_notes。failed 是预期边界行为，不是测试失败。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": true,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": false,
+          "contract": true,
+          "task": true
+        }
+      }
+    },
+    {
+      "id": "partial",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-6",
+          "settings": {
+            "scenario": "batch",
+            "max_decisions": 4,
+            "max_dispatches": 1
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "budget_exhausted",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 1,
+            "dispatch_attempts": 1,
+            "dispatch_succeeded": 1,
+            "receipts_accepted": 1,
+            "receipts_rejected": 0
+          },
+          "issued": 2,
+          "pending": [
+            {
+              "name": "measure_distance",
+              "arguments": {
+                "from": "main-library",
+                "to": "medical-library"
+              },
+              "call_id": "call-1"
+            },
+            {
+              "name": "nearby_places",
+              "arguments": {
+                "center": "main-library",
+                "radius_m": 200
+              },
+              "call_id": "call-2"
+            }
+          ],
+          "pending_index": 1,
+          "proposal": {
+            "kind": "calls",
+            "calls": [
+              {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              },
+              {
+                "name": "nearby_places",
+                "arguments": {
+                  "center": "main-library",
+                  "radius_m": 200
+                }
+              }
+            ]
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-6",
+              "call_id": "call-1",
+              "tool": "measure_distance",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "from": {
+                    "id": "main-library",
+                    "name": "主图书馆",
+                    "coordinates": [
+                      120.07561,
+                      30.30534
+                    ],
+                    "osm": "way/1208408934",
+                    "source": "https://mapcarta.com/W1208408934"
+                  },
+                  "to": {
+                    "id": "medical-library",
+                    "name": "农医图书馆",
+                    "coordinates": [
+                      120.08268,
+                      30.29849
+                    ],
+                    "osm": "way/448480118",
+                    "source": "https://mapcarta.com/W448480118"
+                  },
+                  "distance_m": 1020.2255073104363,
+                  "earth_radius_m": 6371008.8
+                }
+              },
+              "call": {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-1",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_accepted",
+              "phase": "execution",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 5,
+              "event": "budget_exhausted",
+              "phase": "terminal",
+              "detail": "派发预算耗尽；保留已经发生的只读计算，不执行下一调用。"
+            }
+          ],
+          "answer": null,
+          "terminal_reason": "dispatch_budget",
+          "injected_failure": false,
+          "injected_receipt": false
+        },
+        "claim": null
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": true,
+              "detail": "当前运行、调用ID、工具和可复算结果对应；0.001米内另核对距离。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "独立球面参考 1020.225507 米；记录 1020.2255073104363 米；容差0.001米。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "只执行第一个只读调用，保留观察并明确预算耗尽；不补造第二份结果或最终回答。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": true,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": false,
+          "contract": true,
+          "task": true
+        }
+      }
+    },
+    {
+      "id": "repeat",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-7",
+          "settings": {
+            "scenario": "repeat",
+            "max_decisions": 2,
+            "max_dispatches": 3
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "budget_exhausted",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 2,
+            "dispatch_attempts": 2,
+            "dispatch_succeeded": 2,
+            "receipts_accepted": 2,
+            "receipts_rejected": 0
+          },
+          "issued": 2,
+          "pending": [
+            {
+              "name": "find_places",
+              "arguments": {
+                "query": "图书馆",
+                "category": "library"
+              },
+              "call_id": "call-2"
+            }
+          ],
+          "pending_index": 1,
+          "proposal": {
+            "kind": "calls",
+            "calls": [
+              {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            ]
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-7",
+              "call_id": "call-1",
+              "tool": "find_places",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "count": 2,
+                  "places": [
+                    {
+                      "id": "main-library",
+                      "name": "主图书馆",
+                      "coordinates": [
+                        120.07561,
+                        30.30534
+                      ],
+                      "osm": "way/1208408934",
+                      "source": "https://mapcarta.com/W1208408934"
+                    },
+                    {
+                      "id": "medical-library",
+                      "name": "农医图书馆",
+                      "coordinates": [
+                        120.08268,
+                        30.29849
+                      ],
+                      "osm": "way/448480118",
+                      "source": "https://mapcarta.com/W448480118"
+                    }
+                  ]
+                }
+              },
+              "call": {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            },
+            {
+              "run_id": "run-7",
+              "call_id": "call-2",
+              "tool": "find_places",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "count": 2,
+                  "places": [
+                    {
+                      "id": "main-library",
+                      "name": "主图书馆",
+                      "coordinates": [
+                        120.07561,
+                        30.30534
+                      ],
+                      "osm": "way/1208408934",
+                      "source": "https://mapcarta.com/W1208408934"
+                    },
+                    {
+                      "id": "medical-library",
+                      "name": "农医图书馆",
+                      "coordinates": [
+                        120.08268,
+                        30.29849
+                      ],
+                      "osm": "way/448480118",
+                      "source": "https://mapcarta.com/W448480118"
+                    }
+                  ]
+                }
+              },
+              "call": {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 5,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 6,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 7,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-2",
+              "tool": "find_places"
+            },
+            {
+              "seq": 8,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-2",
+              "tool": "find_places"
+            },
+            {
+              "seq": 9,
+              "event": "budget_exhausted",
+              "phase": "terminal",
+              "detail": "提议预算耗尽；任务未被标为完成。"
+            }
+          ],
+          "answer": null,
+          "terminal_reason": "decision_budget",
+          "injected_failure": false,
+          "injected_receipt": false
+        },
+        "claim": null
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": true,
+              "detail": "当前运行、调用ID、工具和可复算结果对应；0.001米内另核对距离。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "本例没有成功距离观察；数值项不单独证明任务成功。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "提议数到独立限额后停止，不以持续有回执为由无限循环或伪称完成。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": true,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": false,
+          "contract": true,
+          "task": true
+        }
+      }
+    },
+    {
+      "id": "coverage",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-8",
+          "settings": {
+            "scenario": "distance",
+            "max_decisions": 4,
+            "max_dispatches": 3
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "insufficient",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 2,
+            "dispatch_attempts": 1,
+            "dispatch_succeeded": 1,
+            "receipts_accepted": 1,
+            "receipts_rejected": 0
+          },
+          "issued": 1,
+          "pending": [],
+          "pending_index": 0,
+          "proposal": {
+            "kind": "insufficient"
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-8",
+              "call_id": "call-1",
+              "tool": "find_places",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 4,
+                "result": {
+                  "count": 0,
+                  "places": []
+                }
+              },
+              "call": {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 5,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 6,
+              "event": "insufficient",
+              "phase": "terminal",
+              "detail": "目录不足两个匹配图书馆；不补造地点或距离。"
+            }
+          ],
+          "answer": null,
+          "terminal_reason": "catalog_coverage",
+          "injected_failure": false,
+          "injected_receipt": false
+        },
+        "claim": null
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": true,
+              "detail": "当前运行、调用ID、工具和可复算结果对应；0.001米内另核对距离。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "本例没有成功距离观察；数值项不单独证明任务成功。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "只保留非图书馆公开点作为缺口子集，真实查询返回零并报告资料不足，不推断现实中不存在。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": true,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": false,
+          "contract": true,
+          "task": true
+        }
+      }
+    },
+    {
+      "id": "wrong-number",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-9",
+          "settings": {
+            "scenario": "distance",
+            "max_decisions": 4,
+            "max_dispatches": 3
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "completed",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 3,
+            "dispatch_attempts": 2,
+            "dispatch_succeeded": 2,
+            "receipts_accepted": 2,
+            "receipts_rejected": 0
+          },
+          "issued": 2,
+          "pending": [],
+          "pending_index": 0,
+          "proposal": {
+            "kind": "finish"
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-9",
+              "call_id": "call-1",
+              "tool": "find_places",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "count": 2,
+                  "places": [
+                    {
+                      "id": "main-library",
+                      "name": "主图书馆",
+                      "coordinates": [
+                        120.07561,
+                        30.30534
+                      ],
+                      "osm": "way/1208408934",
+                      "source": "https://mapcarta.com/W1208408934"
+                    },
+                    {
+                      "id": "medical-library",
+                      "name": "农医图书馆",
+                      "coordinates": [
+                        120.08268,
+                        30.29849
+                      ],
+                      "osm": "way/448480118",
+                      "source": "https://mapcarta.com/W448480118"
+                    }
+                  ]
+                }
+              },
+              "call": {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            },
+            {
+              "run_id": "run-9",
+              "call_id": "call-2",
+              "tool": "measure_distance",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "from": {
+                    "id": "main-library",
+                    "name": "主图书馆",
+                    "coordinates": [
+                      120.07561,
+                      30.30534
+                    ],
+                    "osm": "way/1208408934",
+                    "source": "https://mapcarta.com/W1208408934"
+                  },
+                  "to": {
+                    "id": "medical-library",
+                    "name": "农医图书馆",
+                    "coordinates": [
+                      120.08268,
+                      30.29849
+                    ],
+                    "osm": "way/448480118",
+                    "source": "https://mapcarta.com/W448480118"
+                  },
+                  "distance_m": 1120.2255073104363,
+                  "earth_radius_m": 6371008.8
+                }
+              },
+              "call": {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 5,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 6,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 7,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-2",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 8,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-2",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 9,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 10,
+              "event": "completed",
+              "phase": "terminal",
+              "detail": "固定脚本的本页完成条件满足；下面仍是固定模板，不是模型回答。"
+            }
+          ],
+          "answer": "主图书馆与农医图书馆的代表点球面距离约 1020.2 米。目录来源核对日期为 2026-11-02。这不是完整校园覆盖、开放信息或步行路线；球面模型也不等于椭球测地线。",
+          "terminal_reason": "script_goal",
+          "injected_failure": false,
+          "injected_receipt": false
+        },
+        "claim": {
+          "kind": "representative-arc",
+          "distance_m": 1020.2255073104363,
+          "from": "main-library",
+          "to": "medical-library",
+          "call_id": "call-2",
+          "source_checked": "2026-11-02",
+          "unit": "m",
+          "coverage": "catalog-only"
+        }
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": false,
+              "detail": "回执与当前调用的本机重算结果不一致；不能交回旧结果或改写结果。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": false,
+              "detail": "独立球面参考 1020.225507 米；记录 1120.2255073104363 米；容差0.001米。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "在实际完成记录的副本里给距离加100米。仍是数字且 status=completed，独立数值核对应拒绝。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": false,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": true,
+          "contract": false,
+          "task": false
+        }
+      }
+    },
+    {
+      "id": "walking-claim",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-10",
+          "settings": {
+            "scenario": "distance",
+            "max_decisions": 4,
+            "max_dispatches": 3
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "completed",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 3,
+            "dispatch_attempts": 2,
+            "dispatch_succeeded": 2,
+            "receipts_accepted": 2,
+            "receipts_rejected": 0
+          },
+          "issued": 2,
+          "pending": [],
+          "pending_index": 0,
+          "proposal": {
+            "kind": "finish"
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-10",
+              "call_id": "call-1",
+              "tool": "find_places",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "count": 2,
+                  "places": [
+                    {
+                      "id": "main-library",
+                      "name": "主图书馆",
+                      "coordinates": [
+                        120.07561,
+                        30.30534
+                      ],
+                      "osm": "way/1208408934",
+                      "source": "https://mapcarta.com/W1208408934"
+                    },
+                    {
+                      "id": "medical-library",
+                      "name": "农医图书馆",
+                      "coordinates": [
+                        120.08268,
+                        30.29849
+                      ],
+                      "osm": "way/448480118",
+                      "source": "https://mapcarta.com/W448480118"
+                    }
+                  ]
+                }
+              },
+              "call": {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            },
+            {
+              "run_id": "run-10",
+              "call_id": "call-2",
+              "tool": "measure_distance",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "from": {
+                    "id": "main-library",
+                    "name": "主图书馆",
+                    "coordinates": [
+                      120.07561,
+                      30.30534
+                    ],
+                    "osm": "way/1208408934",
+                    "source": "https://mapcarta.com/W1208408934"
+                  },
+                  "to": {
+                    "id": "medical-library",
+                    "name": "农医图书馆",
+                    "coordinates": [
+                      120.08268,
+                      30.29849
+                    ],
+                    "osm": "way/448480118",
+                    "source": "https://mapcarta.com/W448480118"
+                  },
+                  "distance_m": 1020.2255073104363,
+                  "earth_radius_m": 6371008.8
+                }
+              },
+              "call": {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 5,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 6,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 7,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-2",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 8,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-2",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 9,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 10,
+              "event": "completed",
+              "phase": "terminal",
+              "detail": "固定脚本的本页完成条件满足；下面仍是固定模板，不是模型回答。"
+            }
+          ],
+          "answer": "故障注入模板：把同一球面数值称为步行路线。",
+          "terminal_reason": "script_goal",
+          "injected_failure": false,
+          "injected_receipt": false
+        },
+        "claim": {
+          "kind": "walking-route",
+          "distance_m": 1020.2255073104363,
+          "from": "main-library",
+          "to": "medical-library",
+          "call_id": "call-2",
+          "source_checked": "2026-11-02",
+          "unit": "m",
+          "coverage": "catalog-only"
+        }
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": true,
+              "detail": "当前运行、调用ID、工具和可复算结果对应；0.001米内另核对距离。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "独立球面参考 1020.225507 米；记录 1020.2255073104363 米；容差0.001米。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "计算和回执保持原样，只把结构化距离类型改成 walking-route。调用正确仍不能支持步行路线主张。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": false,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": true,
+          "contract": true,
+          "task": false
+        }
+      }
+    },
+    {
+      "id": "old-receipt",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-11",
+          "settings": {
+            "scenario": "distance",
+            "max_decisions": 4,
+            "max_dispatches": 3
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "completed",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 3,
+            "dispatch_attempts": 2,
+            "dispatch_succeeded": 2,
+            "receipts_accepted": 2,
+            "receipts_rejected": 0
+          },
+          "issued": 2,
+          "pending": [],
+          "pending_index": 0,
+          "proposal": {
+            "kind": "finish"
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-11",
+              "call_id": "call-1",
+              "tool": "find_places",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "count": 2,
+                  "places": [
+                    {
+                      "id": "main-library",
+                      "name": "主图书馆",
+                      "coordinates": [
+                        120.07561,
+                        30.30534
+                      ],
+                      "osm": "way/1208408934",
+                      "source": "https://mapcarta.com/W1208408934"
+                    },
+                    {
+                      "id": "medical-library",
+                      "name": "农医图书馆",
+                      "coordinates": [
+                        120.08268,
+                        30.29849
+                      ],
+                      "osm": "way/448480118",
+                      "source": "https://mapcarta.com/W448480118"
+                    }
+                  ]
+                }
+              },
+              "call": {
+                "name": "find_places",
+                "arguments": {
+                  "query": "图书馆",
+                  "category": "library"
+                }
+              }
+            },
+            {
+              "run_id": "run-99999",
+              "call_id": "call-2",
+              "tool": "measure_distance",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "from": {
+                    "id": "main-library",
+                    "name": "主图书馆",
+                    "coordinates": [
+                      120.07561,
+                      30.30534
+                    ],
+                    "osm": "way/1208408934",
+                    "source": "https://mapcarta.com/W1208408934"
+                  },
+                  "to": {
+                    "id": "medical-library",
+                    "name": "农医图书馆",
+                    "coordinates": [
+                      120.08268,
+                      30.29849
+                    ],
+                    "osm": "way/448480118",
+                    "source": "https://mapcarta.com/W448480118"
+                  },
+                  "distance_m": 1020.2255073104363,
+                  "earth_radius_m": 6371008.8
+                }
+              },
+              "call": {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "find_places"
+            },
+            {
+              "seq": 5,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 6,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 7,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-2",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 8,
+              "event": "receipt_accepted",
+              "phase": "decision",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-2",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 9,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 10,
+              "event": "completed",
+              "phase": "terminal",
+              "detail": "固定脚本的本页完成条件满足；下面仍是固定模板，不是模型回答。"
+            }
+          ],
+          "answer": "主图书馆与农医图书馆的代表点球面距离约 1020.2 米。目录来源核对日期为 2026-11-02。这不是完整校园覆盖、开放信息或步行路线；球面模型也不等于椭球测地线。",
+          "terminal_reason": "script_goal",
+          "injected_failure": false,
+          "injected_receipt": false
+        },
+        "claim": {
+          "kind": "representative-arc",
+          "distance_m": 1020.2255073104363,
+          "from": "main-library",
+          "to": "medical-library",
+          "call_id": "call-2",
+          "source_checked": "2026-11-02",
+          "unit": "m",
+          "coverage": "catalog-only"
+        }
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": false,
+              "detail": "运行/调用关联不符或重复。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "独立球面参考 1020.225507 米；记录 1020.2255073104363 米；容差0.001米。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": true,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": true,
+              "detail": "在记录副本中把距离观察的运行ID改成另一个运行。类型和数值都对，关联仍不成立。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": true,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": true,
+          "contract": false,
+          "task": false
+        }
+      }
+    },
+    {
+      "id": "false-finish",
+      "record": {
+        "run": {
+          "schema_version": 1,
+          "run_id": "run-12",
+          "settings": {
+            "scenario": "batch",
+            "max_decisions": 4,
+            "max_dispatches": 1
+          },
+          "catalog": {
+            "version": 1,
+            "checked": "2026-11-02",
+            "license": "ODbL-1.0",
+            "attribution": "OpenStreetMap contributors",
+            "coordinateSystem": "WGS84",
+            "note": "地点代表点来自公开 OSM 数据的 Mapcarta 展示；不是建筑入口或实测坐标，不含道路与建筑轮廓，不提供步行导航。",
+            "places": [
+              {
+                "id": "main-library",
+                "name": "主图书馆",
+                "english": "Main Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.07561,
+                  30.30534
+                ],
+                "osm": "way/1208408934",
+                "source": "https://mapcarta.com/W1208408934",
+                "description": "从阅读开始，沿着一个问题继续探索。地图标记为公开数据中的图书馆代表点。"
+              },
+              {
+                "id": "medical-library",
+                "name": "农医图书馆",
+                "english": "Agriculture & Medicine Library",
+                "category": "library",
+                "tags": [
+                  "library",
+                  "study"
+                ],
+                "icon": "book",
+                "coordinates": [
+                  120.08268,
+                  30.29849
+                ],
+                "osm": "way/448480118",
+                "source": "https://mapcarta.com/W448480118",
+                "description": "紫金港的另一处阅读节点。开放安排与入馆要求请以图书馆官方信息为准。"
+              },
+              {
+                "id": "north-four",
+                "name": "北4教学楼",
+                "english": "North Teaching Building 4",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07166,
+                  30.30766
+                ],
+                "osm": "way/1112645053",
+                "source": "https://mapcarta.com/W1112645053",
+                "description": "把教学空间放进校园的坐标里。这里只展示地点，不推测课程、教室开放或建筑入口。"
+              },
+              {
+                "id": "lecture-hall",
+                "name": "求是大讲堂",
+                "english": "Qiushi Lecture Hall",
+                "category": "teaching",
+                "tags": [
+                  "teaching"
+                ],
+                "icon": "building",
+                "coordinates": [
+                  120.07473,
+                  30.3043
+                ],
+                "osm": "way/529029530",
+                "source": "https://mapcarta.com/W529029530",
+                "description": "一处公开地图中收录的校园讲堂。活动信息与具体入口请通过学校官方渠道核实。"
+              },
+              {
+                "id": "qiushi",
+                "name": "求是书院",
+                "english": "Qiushi Academy",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "spark",
+                "coordinates": [
+                  120.07481,
+                  30.30533
+                ],
+                "osm": "node/11197016001",
+                "source": "https://mapcarta.com/N11197016001",
+                "description": "在校园记忆与当下之间，留一个探索的坐标。公开数据将其记录为纪念性地点。"
+              },
+              {
+                "id": "lake-island",
+                "name": "湖心岛",
+                "english": "Island in the Lake",
+                "category": "landscape",
+                "tags": [
+                  "landscape"
+                ],
+                "icon": "wave",
+                "coordinates": [
+                  120.08257,
+                  30.30237
+                ],
+                "osm": "way/445920824",
+                "source": "https://mapcarta.com/W445920824",
+                "description": "公开地图中的校园水域景观节点。点标记不表示岛屿形状、可达性或步行路线。"
+              }
+            ]
+          },
+          "status": "completed",
+          "phase": "terminal",
+          "counters": {
+            "decisions": 1,
+            "dispatch_attempts": 1,
+            "dispatch_succeeded": 1,
+            "receipts_accepted": 1,
+            "receipts_rejected": 0
+          },
+          "issued": 2,
+          "pending": [
+            {
+              "name": "measure_distance",
+              "arguments": {
+                "from": "main-library",
+                "to": "medical-library"
+              },
+              "call_id": "call-1"
+            },
+            {
+              "name": "nearby_places",
+              "arguments": {
+                "center": "main-library",
+                "radius_m": 200
+              },
+              "call_id": "call-2"
+            }
+          ],
+          "pending_index": 1,
+          "proposal": {
+            "kind": "calls",
+            "calls": [
+              {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              },
+              {
+                "name": "nearby_places",
+                "arguments": {
+                  "center": "main-library",
+                  "radius_m": 200
+                }
+              }
+            ]
+          },
+          "execution": null,
+          "observations": [
+            {
+              "run_id": "run-12",
+              "call_id": "call-1",
+              "tool": "measure_distance",
+              "status": "ok",
+              "output": {
+                "catalog_version": 1,
+                "source_checked": "2026-11-02",
+                "coordinate_system": "WGS84",
+                "catalog_size": 6,
+                "result": {
+                  "from": {
+                    "id": "main-library",
+                    "name": "主图书馆",
+                    "coordinates": [
+                      120.07561,
+                      30.30534
+                    ],
+                    "osm": "way/1208408934",
+                    "source": "https://mapcarta.com/W1208408934"
+                  },
+                  "to": {
+                    "id": "medical-library",
+                    "name": "农医图书馆",
+                    "coordinates": [
+                      120.08268,
+                      30.29849
+                    ],
+                    "osm": "way/448480118",
+                    "source": "https://mapcarta.com/W448480118"
+                  },
+                  "distance_m": 1020.2255073104363,
+                  "earth_radius_m": 6371008.8
+                }
+              },
+              "call": {
+                "name": "measure_distance",
+                "arguments": {
+                  "from": "main-library",
+                  "to": "medical-library"
+                }
+              }
+            }
+          ],
+          "trace": [
+            {
+              "seq": 1,
+              "event": "script_proposal",
+              "phase": "validation",
+              "detail": "固定脚本产生一个提议；还没有执行任何工具。"
+            },
+            {
+              "seq": 2,
+              "event": "validated",
+              "phase": "execution",
+              "detail": "整批参数通过只读白名单与类型检查；下一步才派发。"
+            },
+            {
+              "seq": 3,
+              "event": "executed",
+              "phase": "observation",
+              "detail": "本机函数已经真实执行；结果尚未交回下一轮。",
+              "call_id": "call-1",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 4,
+              "event": "receipt_accepted",
+              "phase": "execution",
+              "detail": "当前运行/调用的回执进入公开上下文；下一提议才能使用它。",
+              "call_id": "call-1",
+              "tool": "measure_distance"
+            },
+            {
+              "seq": 5,
+              "event": "budget_exhausted",
+              "phase": "terminal",
+              "detail": "派发预算耗尽；保留已经发生的只读计算，不执行下一调用。"
+            }
+          ],
+          "answer": "故障注入模板：尽管预算已停，仍宣称任务完成。",
+          "terminal_reason": "dispatch_budget",
+          "injected_failure": false,
+          "injected_receipt": false
+        },
+        "claim": null
+      },
+      "inspection": {
+        "checks": {
+          "contract": [
+            {
+              "id": "counters",
+              "title": "计数与事件",
+              "passed": true,
+              "detail": "分别核对提议、派发尝试、成功计算、接纳与拒绝回执；预算彼此独立。"
+            },
+            {
+              "id": "receipts",
+              "title": "调用与回执",
+              "passed": true,
+              "detail": "当前运行、调用ID、工具和可复算结果对应；0.001米内另核对距离。"
+            },
+            {
+              "id": "number",
+              "title": "独立数值参考",
+              "passed": true,
+              "detail": "独立球面参考 1020.225507 米；记录 1020.2255073104363 米；容差0.001米。"
+            },
+            {
+              "id": "ending",
+              "title": "停止状态诚实",
+              "passed": false,
+              "detail": "末事件、terminal_reason和回答有无应与实际停止状态一致。"
+            }
+          ],
+          "task": [
+            {
+              "id": "behavior",
+              "title": "本例要求的行为",
+              "passed": false,
+              "detail": "在预算耗尽记录的副本里写 completed 和一句模板回答，原事件仍显示只发生一次派发；应拒绝虚假完成。"
+            },
+            {
+              "id": "claim",
+              "title": "结构化说明边界",
+              "passed": false,
+              "detail": "完成时须保留代表点球面值、米、目录范围、调用ID与原来源日；停止时没有编造说明。这里只判定已定义字段，不自动理解任意自然语言。"
+            }
+          ]
+        },
+        "decisions": {
+          "finished": true,
+          "contract": false,
+          "task": false
+        }
+      }
+    }
+  ],
+  "summary": [
+    {
+      "id": "finished",
+      "true_accept": 4,
+      "true_reject": 0,
+      "false_accept": 4,
+      "false_reject": 4,
+      "total": 12,
+      "correct": 4,
+      "agreement": 0.3333333333333333,
+      "false_accept_rate": 1,
+      "false_reject_rate": 0.5,
+      "accept_reference_count": 8,
+      "reject_reference_count": 4
+    },
+    {
+      "id": "contract",
+      "true_accept": 8,
+      "true_reject": 3,
+      "false_accept": 1,
+      "false_reject": 0,
+      "total": 12,
+      "correct": 11,
+      "agreement": 0.9166666666666666,
+      "false_accept_rate": 0.25,
+      "false_reject_rate": 0,
+      "accept_reference_count": 8,
+      "reject_reference_count": 4
+    },
+    {
+      "id": "task",
+      "true_accept": 8,
+      "true_reject": 4,
+      "false_accept": 0,
+      "false_reject": 0,
+      "total": 12,
+      "correct": 12,
+      "agreement": 1,
+      "false_accept_rate": 0,
+      "false_reject_rate": 0,
+      "accept_reference_count": 8,
+      "reject_reference_count": 4
+    }
+  ]
+}

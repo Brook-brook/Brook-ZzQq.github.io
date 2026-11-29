@@ -1,5 +1,7 @@
 export const LEARNING_KEY = 'brooks-universe.learning.v1';
-export const MAX_BACKUP_BYTES = 256 * 1024;
+// Covers all current questions at 2000 UTF-16 units, even six-byte JSON escapes.
+// Keep a finite file bound; the live-ID worst-case test guards curriculum growth.
+export const MAX_BACKUP_BYTES = 1024 * 1024;
 export const MAX_NOTE_LENGTH = 2000;
 
 const object = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -28,7 +30,7 @@ export function validateLearningState(value, ids) {
 
 export function parseLearningBackup(text, ids) {
   if (typeof text !== 'string' || new TextEncoder().encode(text).byteLength > MAX_BACKUP_BYTES) {
-    throw new Error('备份超过 256 KB，请选择本站导出的较小 JSON。');
+    throw new Error('备份超过 1 MiB，未导入；原记录未改动。');
   }
   let value;
   try { value = JSON.parse(text); } catch { throw new Error('无法解析 JSON。请检查备份文件，原记录未改动。'); }

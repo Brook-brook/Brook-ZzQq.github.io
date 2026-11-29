@@ -296,3 +296,38 @@ links:
     to: lexical-vector-foundations
     kind: compare
     reason: 两者都产生数值向量，但固定词项计数与小网络前向/链式梯度的构造和验收不同；不把稀疏词项分数写成已调用语义编码器。
+  - id: evaluation-acceptance-contract
+    from: agent-evaluation
+    to: agent-acceptance-contracts
+    kind: extend
+    reason: 把任务标准落到实际记录，分别核对调用、数值和说明边界；预期停止与完整任务交付不能混为一谈。
+  - id: testing-acceptance-contract
+    from: agent-testing-contracts
+    to: agent-acceptance-contracts
+    kind: extend
+    reason: SDK与函数契约通过后，还要确认本例期待行为和主张没有越过证据；组件检查不能认证完整任务。
+  - id: loop-acceptance-stop
+    from: agent-loop-basics
+    to: agent-acceptance-contracts
+    kind: extend
+    reason: 从循环为什么停止，走到任务是否按要求停止；保留失败、预算耗尽与资料不足的具体含义，不统一伪装完成。
+  - id: acceptance-case-set
+    from: agent-acceptance-contracts
+    to: agent-evaluation-sets
+    kind: extend
+    reason: 一条记录的判断应放回多种情景检验，分开实际事件、作者参考和检查器结论，再统计误放行与误拒绝。
+  - id: evaluation-denominator-checker
+    from: ai-evaluation-basics
+    to: agent-evaluation-sets
+    kind: compare
+    reason: 分类实验与Agent验收判例都需要明确正负定义和适用分母，但合成二分类指标不能当作真实Agent成绩。
+  - id: recovery-acceptance-scope
+    from: agent-state-recovery
+    to: agent-acceptance-contracts
+    kind: extend
+    reason: 持久记录、重开进程和任务完成分别验收；恢复已有数据库不会自动恢复授权、上下文或外部动作的确定性。
+  - id: retrieval-acceptance-claim
+    from: retrieval-index-boundaries
+    to: agent-acceptance-contracts
+    kind: compare
+    reason: 检索分数和工具数值都可以复算，但版本、来源日与完整条件仍约束最终主张，不能从组件正确推出任意解释正确。
