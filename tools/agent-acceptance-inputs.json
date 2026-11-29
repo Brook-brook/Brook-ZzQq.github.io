@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "root": "brooks-agent-acceptance",
+  "files": [
+    {"name":"README.md","source":"_includes/agent-acceptance/README.md"},
+    {"name":"acceptance.py","source":"_includes/agent-acceptance/acceptance.py"},
+    {"name":"verify_report.py","source":"_includes/agent-acceptance/verify_report.py"},
+    {"name":"run_checks.py","source":"_includes/agent-acceptance/run_checks.py"},
+    {"name":"sample-report.json","source":"_includes/agent-acceptance/sample-report.json"},
+    {"name":"campus_tools.py","source":"assets/examples/agent_loop.py","extract":"campus-read-tools-v1"},
+    {"name":"NOTICE.md","source":"_includes/agent-acceptance/NOTICE.md"},
+    {"name":"LICENSE.txt","source":"_includes/agent-starter/LICENSE.txt"},
+    {"name":"licenses/CPython-LICENSE.txt","source":"licenses/CPython-LICENSE.txt"}
+  ]
+}

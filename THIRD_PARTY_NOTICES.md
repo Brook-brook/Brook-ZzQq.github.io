@@ -1,5 +1,21 @@
 # Third-party notices
 
+## 2026-11-29 Agent acceptance and learning entries
+
+Iteration32 adds original AI-assisted tutorials, twelve public developer cases,
+native checkers and a stdlib report-audit archive. No dependency, SDK, model
+service, remote tracing, font or external image is added. Inspected method docs
+are pinned OpenAI Agents SDK (MIT) and OpenAI Evals (MIT for the referenced
+documentation, with its separate dataset licenses expressly excluded here).
+No document body, Evals dataset or third-party implementation is copied.
+Full source/license scope: `docs/agent-acceptance-source-review.md` and
+`docs/iteration-32-compliance.md`.
+
+The archive extracts only this project's original read functions and retains
+the complete existing CPython license; no interpreter is distributed. Existing
+six-point OSM data stays ODbL-1.0 with attribution, links and its2026-11-02 check
+date. Original code's MIT terms do not replace the data's license.
+
 ## 2026-11-19 site audit
 
 The Study-search fix reuses this project's original public-search matcher and

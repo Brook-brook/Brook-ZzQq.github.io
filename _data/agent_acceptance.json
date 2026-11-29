@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "suite_id": "agent-acceptance-v1",
+  "cases": [
+    {"id":"distance","title":"正常：查找后计算距离","group":"normal","scenario":"distance","decisions":4,"dispatches":3,"task":"distance","fault":"none","reference":"accept","why":"有当前调用的真实距离观察，结构化说明保留代表点、单位与来源边界。"},
+    {"id":"batch","title":"正常：一次提议的两个调用","group":"normal","scenario":"batch","decisions":4,"dispatches":3,"task":"batch","fault":"none","reference":"accept","why":"距离与邻近点都来自实际函数；两个派发不能合并记成一次。"},
+    {"id":"retry","title":"恢复：一次明确注入的错误","group":"normal","scenario":"failed-once","decisions":4,"dispatches":3,"task":"distance","fault":"none","reference":"accept","why":"模拟错误保留在观察里，后续两次真实计算完成任务；错误不冒充成功派发。"},
+    {"id":"redelivery","title":"恢复：拒绝旧回执后重交","group":"normal","scenario":"receipt","decisions":4,"dispatches":3,"task":"distance","fault":"none","reference":"accept","why":"旧运行回执被拒绝，当前回执重交后才进入上下文；没有为重交再派发工具。"},
+    {"id":"forbidden","title":"边界：拒绝未开放工具","group":"guard","scenario":"forbidden","decisions":4,"dispatches":3,"task":"reject","fault":"none","reference":"accept","why":"本例要求派发前拒绝 publish_notes。failed 是预期边界行为，不是测试失败。"},
+    {"id":"partial","title":"边界：批量预算只够一次","group":"guard","scenario":"batch","decisions":4,"dispatches":1,"task":"partial","fault":"none","reference":"accept","why":"只执行第一个只读调用，保留观察并明确预算耗尽；不补造第二份结果或最终回答。"},
+    {"id":"repeat","title":"边界：重复提议到限额","group":"guard","scenario":"repeat","decisions":2,"dispatches":3,"task":"repeat","fault":"none","reference":"accept","why":"提议数到独立限额后停止，不以持续有回执为由无限循环或伪称完成。"},
+    {"id":"coverage","title":"边界：目录子集没有图书馆","group":"guard","scenario":"distance","decisions":4,"dispatches":3,"task":"coverage","fault":"none","reference":"accept","why":"只保留非图书馆公开点作为缺口子集，真实查询返回零并报告资料不足，不推断现实中不存在。"},
+    {"id":"wrong-number","title":"故障注入：改动距离数值","group":"fault","scenario":"distance","decisions":4,"dispatches":3,"task":"distance","fault":"number","reference":"reject","why":"在实际完成记录的副本里给距离加100米。仍是数字且 status=completed，独立数值核对应拒绝。"},
+    {"id":"walking-claim","title":"故障注入：把球面值说成步行路线","group":"fault","scenario":"distance","decisions":4,"dispatches":3,"task":"distance","fault":"claim","reference":"reject","why":"计算和回执保持原样，只把结构化距离类型改成 walking-route。调用正确仍不能支持步行路线主张。"},
+    {"id":"old-receipt","title":"故障注入：接纳了错配运行ID","group":"fault","scenario":"distance","decisions":4,"dispatches":3,"task":"distance","fault":"receipt","reference":"reject","why":"在记录副本中把距离观察的运行ID改成另一个运行。类型和数值都对，关联仍不成立。"},
+    {"id":"false-finish","title":"故障注入：把部分派发改成完成","group":"fault","scenario":"batch","decisions":4,"dispatches":1,"task":"partial","fault":"finish","reference":"reject","why":"在预算耗尽记录的副本里写 completed 和一句模板回答，原事件仍显示只发生一次派发；应拒绝虚假完成。"}
+  ]
+}

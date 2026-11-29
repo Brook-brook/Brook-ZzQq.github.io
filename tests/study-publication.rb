@@ -19,6 +19,8 @@ require_relative "../_plugins/retrieval-data-validation"
 require_relative "../_plugins/gradient-data-validation"
 require_relative "../_plugins/vector-data-validation"
 require_relative "../_plugins/ai-foundations-validation"
+require_relative "../_plugins/learning-entry-validation"
+require_relative "../_plugins/agent-acceptance-validation"
 
 # A generator runs after :site/:post_read, just as an index/sitemap generator
 # would. Its written output must never receive filtered research documents.
@@ -170,7 +172,131 @@ class StudyPublicationChecks
     end
   end
 
+  def entry_fixture(source)
+    data = YAML.safe_load(File.read(File.expand_path("../_data/learning_entries.yml", __dir__)))
+    data["entries"].map { |entry| entry["note"] }.push("agent-mcp-bridge").uniq.each { |slug| note(source, slug) }
+    data["entries"].map { |entry| URI.parse(entry["lab"]).path }.uniq.each_with_index do |url, index|
+      next if url.start_with?("/knowledge/")
+      File.write(File.join(source, "entry-lab-#{index}.html"), "---\npermalink: #{url}\n---\n<p>Public fixture lab</p>")
+    end
+    paths = [{ "id" => "entry-path", "title" => "Fixture", "summary" => "Public entry tests", "steps" => data["entries"].map { |entry|
+      {"id" => entry["practice"], "title" => "Public question", "question" => "Why?", "note" => entry["note"]}
+    }}]
+    FileUtils.mkdir_p(File.join(source, "_data"))
+    File.write(File.join(source, "_data", "learning_paths.yml"), YAML.dump(paths))
+    File.write(File.join(source, "_data", "learning_entries.yml"), YAML.dump(data))
+    File.write(File.join(source, "_layouts", "atlas.html"), "<!doctype html><title>{{ page.title }}</title><main>{{ content }}</main>")
+    FileUtils.cp(File.expand_path("../study/ai/index.html", __dir__), File.join(source, "ai.html"))
+    data
+  end
+
+  def acceptance_fixture(source)
+    data = JSON.parse(File.read(File.expand_path("../_data/agent_acceptance.json", __dir__)))
+    FileUtils.mkdir_p(File.join(source, "_data"))
+    File.write(File.join(source, "_data", "agent_acceptance.json"), JSON.generate(data))
+    File.write(File.join(source, "_layouts", "atlas.html"), "<!doctype html><title>{{ page.title }}</title><main>{{ content }}</main>")
+    FileUtils.cp(File.expand_path("../playground/agent-acceptance/index.html", __dir__), File.join(source, "acceptance.html"))
+    data
+  end
+
   def run
+    check("AI entry chooser keeps all4 native public starts and escapes source copy") do
+      with_fixture do |source, destination|
+        data = entry_fixture(source)
+        data["entries"][0]["summary"] = '<script>original fixture</script>'
+        File.write(File.join(source, "_data", "learning_entries.yml"), YAML.dump(data))
+        build(source, destination)
+        output = File.read(File.join(destination, "study", "ai", "index.html"))
+        assert(output.scan('data-entry-panel="').length == 4, "complete native entries survive without JS")
+        assert(output.include?('/Brook-ZzQq.github.io/playground/python/#json-contracts'), "native entry respects baseurl and fragment")
+        assert(output.include?('&lt;script&gt;original fixture&lt;/script&gt;') && !output.include?('<script>original fixture'), "public copy is escaped")
+      end
+    end
+
+    check("AI entries reject private fields and unavailable or unsafe destinations before output") do
+      %w[unknown schema count duplicate missing_note hidden_note missing_practice missing_lab external encoded query fragment].each do |mode|
+        with_fixture do |source, destination|
+          data = entry_fixture(source)
+          row = data["entries"][0]
+          data["private_note"] = "synthetic canary" if mode == "unknown"
+          data["schema_version"] = true if mode == "schema"
+          data["entries"].pop if mode == "count"
+          data["entries"][1]["id"] = row["id"] if mode == "duplicate"
+          row["note"] = "missing" if mode == "missing_note"
+          note(source, row["note"], "published" => false) if mode == "hidden_note"
+          row["practice"] = "unavailable-question" if mode == "missing_practice"
+          row["lab"] = "/playground/missing/" if mode == "missing_lab"
+          row["lab"] = "//example.test/" if mode == "external"
+          row["lab"] = "/playground/%2e%2e/python/" if mode == "encoded"
+          row["lab"] = "/playground/python/?private=synthetic" if mode == "query"
+          row["lab"] = "/playground/python/#bad%20fragment" if mode == "fragment"
+          File.write(File.join(source, "_data", "learning_entries.yml"), YAML.dump(data))
+          begin
+            build(source, destination, unpublished: true)
+            assert(false, "invalid public entry must fail")
+          rescue Jekyll::Errors::FatalException => error
+            assert(error.message.include?(mode == "hidden_note" ? "learning_paths.yml" : "Learning entries"), "identify public navigation failure")
+            assert(!File.exist?(File.join(destination, "study", "ai", "index.html")), "no broken native entry written")
+          end
+        end
+      end
+    end
+
+    check("Agent acceptance renders12 native definitions and preserves escaped full registry") do
+      with_fixture do |source, destination|
+        data = acceptance_fixture(source)
+        data["cases"][0]["why"] = 'Original </script><script>fixture marker</script>'
+        File.write(File.join(source, "_data", "agent_acceptance.json"), JSON.generate(data))
+        build(source, destination)
+        output = File.read(File.join(destination, "playground", "agent-acceptance", "index.html"))
+        embedded = output.match(/<script type="application\/json" data-acceptance-registry>(.*?)<\/script>/m)
+        assert(!embedded.nil? && !embedded[1].include?("</script>"), "full registry cannot terminate JSON script")
+        assert(JSON.parse(embedded[1]) == data, "all authored public definitions survive safely")
+        assert(output.scan('<h3>').length == 12, "all12 native definitions are complete")
+        assert(output.include?('&lt;/script&gt;&lt;script&gt;fixture marker&lt;/script&gt;'), "native directory also escapes source copy")
+      end
+    end
+
+    check("Agent acceptance rejects incomplete, private, coerced and unlabelled fault definitions") do
+      %w[unknown schema count duplicate group fault reference budget title].each do |mode|
+        with_fixture do |source, destination|
+          data = acceptance_fixture(source)
+          data["private_note"] = "synthetic canary" if mode == "unknown"
+          data["schema_version"] = true if mode == "schema"
+          data["cases"].pop if mode == "count"
+          data["cases"][1]["id"] = data["cases"][0]["id"] if mode == "duplicate"
+          data["cases"][0]["group"] = "fault" if mode == "group"
+          data["cases"][8]["fault"] = "none" if mode == "fault"
+          data["cases"][0]["reference"] = "mastered" if mode == "reference"
+          data["cases"][0]["decisions"] = true if mode == "budget"
+          data["cases"][0]["title"] = " " if mode == "title"
+          File.write(File.join(source, "_data", "agent_acceptance.json"), JSON.generate(data))
+          begin
+            build(source, destination)
+            assert(false, "invalid public suite must fail")
+          rescue Jekyll::Errors::FatalException => error
+            assert(error.message.include?("Agent acceptance"), "identify actual registry contract")
+            assert(!File.exist?(File.join(destination, "playground", "agent-acceptance", "index.html")), "no malformed suite written")
+          end
+        end
+      end
+    end
+
+    check("advertised entry and acceptance screens require their real source data") do
+      %w[ai_learning agent_acceptance].each do |flag|
+        with_fixture do |source, destination|
+          File.write(File.join(source, "advertised.html"), "---\n#{flag}: true\n---\n<p>Public screen</p>")
+          begin
+            build(source, destination)
+            assert(false, "advertised screen requires source")
+          rescue Jekyll::Errors::FatalException => error
+            assert(error.message.include?(flag == "ai_learning" ? "Learning entries" : "Agent acceptance"), "identify missing source")
+            assert(!File.exist?(File.join(destination, "advertised.html")), "no broken screen written")
+          end
+        end
+      end
+    end
+
     check("legacy tutorial and checked research render through real Jekyll") do
       with_fixture do |source, destination|
         note(source, "legacy", "lab_url" => "/playground/python/")
