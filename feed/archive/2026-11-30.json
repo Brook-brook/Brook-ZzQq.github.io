@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "records": [
+    {
+      "id": "n-47c47f1467b865a8fbbb5d5825b1ffd89529687879e9821af8983e4de5052dc6",
+      "source_id": "un-news",
+      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-11-29T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sun, 29 Nov 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-11-29T18:14:27.340Z",
+      "changed_at": "2026-11-29T18:14:27.340Z",
+      "revision_count": 0,
+      "previous_versions": []
+    }
+  ]
+}
