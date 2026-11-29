@@ -87,7 +87,7 @@
   .acceptance-metrics dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 5.5rem), 1fr)); gap: var(--space-sm); }
   .acceptance-metrics dd { font-size: var(--text-md); }
   .acceptance-checks { grid-template-columns: minmax(0, 1fr); }
-  .acceptance-counters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .acceptance-counters { grid-template-columns: repeat(auto-fit, minmax(min(100%, 5.5rem), 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) {
   .acceptance-page :is(button, a):active { transform: none; }

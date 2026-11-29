@@ -16,6 +16,10 @@ the complete existing CPython license; no interpreter is distributed. Existing
 six-point OSM data stays ODbL-1.0 with attribution, links and its2026-11-02 check
 date. Original code's MIT terms do not replace the data's license.
 
+The learning-backup capacity fix uses only the existing original validator and
+browser file APIs. Its generated large-note fixtures are synthetic test inputs,
+not user journals, and add no dependency, copied data or private artifact.
+
 ## 2026-11-19 site audit
 
 The Study-search fix reuses this project's original public-search matcher and

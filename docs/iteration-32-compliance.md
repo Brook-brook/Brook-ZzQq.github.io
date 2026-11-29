@@ -36,6 +36,14 @@ key/format is unchanged. Opening, selecting, running, reading and downloading
 never creates a completion record. Existing local records win on backup merge;
 new self-explanation remains a separate explicit manual action.
 
+The total learning-backup cap changes from256KiB to a fixed1MiB because a valid
+57×2000-character Chinese export is346471bytes and the worst escaped-control/
+lone-surrogate export is688471bytes. The individual2000-unit limit, exact v1
+fields/known-ID validation, explicit preview/merge and local priority remain.
+Tests use generated synthetic records in fresh headless contexts; no real
+journal is opened, rewritten, uploaded or added to the repository. The larger
+bound is still checked before file reading and before JSON parsing.
+
 Screenshot contexts contain only public/synthetic examples and stay in ignored
 work or build-excluded docs. No private browser tabs, local learning notes,
 personal files, email or credentials are read or uploaded. The connected GitHub

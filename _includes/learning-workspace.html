@@ -74,7 +74,7 @@
     <div hidden data-learning-controls>
       <div class="learning-backup-actions"><button id="learning-export" type="button">导出我的记录</button><label for="learning-import">选择 JSON 备份<input id="learning-import" type="file" accept="application/json,.json" aria-describedby="learning-import-help learning-backup-feedback"></label></div>
       <div id="learning-raw-recovery" hidden><p>打开本页时的存储无法识别，原始文本仍保留。可以先导出恢复文件，自行检查；这份文件不是可直接合并的学习备份。</p><button id="learning-export-raw" type="button">导出打开时的原始存储</button></div>
-      <p id="learning-import-help" class="learning-help">只接受本站格式，最大 256 KB。先预览再合并；已有的本机记录优先，不会被备份覆盖。</p>
+      <p id="learning-import-help" class="learning-help">只接受本站格式，最大 1 MiB；每题手记仍最多2000字符。先预览再合并，已有的本机记录优先，不会被备份覆盖。</p>
       <p id="learning-backup-feedback" class="learning-help" role="status" aria-live="polite"></p>
       <div id="learning-import-preview" hidden><p id="learning-import-summary" role="status"></p><ul id="learning-import-details" aria-label="备份合并明细"></ul><button id="learning-import-confirm" type="button">确认合并备份</button><button id="learning-import-cancel" type="button">取消</button></div>
       <details class="learning-reset"><summary>清除本机学习记录</summary><p>只删除本学习手记，不影响主题、校园收藏或下载的备份。清除前可先导出。</p><button id="learning-clear" type="button">清除并重新开始</button></details>

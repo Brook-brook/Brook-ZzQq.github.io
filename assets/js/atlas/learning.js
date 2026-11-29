@@ -163,7 +163,7 @@ if (workspace) {
     backupFeedback.textContent = '';
     if (!file) return;
     try {
-      if (file.size > MAX_BACKUP_BYTES) throw new Error('文件超过 256 KB，未导入。');
+      if (file.size > MAX_BACKUP_BYTES) throw new Error('文件超过 1 MiB，未导入。');
       backupFeedback.textContent = '正在检查备份…';
       const text = await file.text();
       if (request !== importRequest) return;

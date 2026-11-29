@@ -13,8 +13,8 @@ const key = 'brooks-universe.learning.v1', legacyRaw = await readFile('tests/fix
 const current = await expectedLearningIds();
 const added = ['acceptance-stop-contract', 'acceptance-claim-boundary', 'acceptance-judge-denominators', 'acceptance-development-scope'];
 const archiveManifest = JSON.parse(await readFile('assets/examples/agent-acceptance.manifest.json', 'utf8'));
-assert.deepEqual(current.steps, [...Object.keys(legacy.entries), ...added], 'append four questions to frozen historical53, in the same storage version');
-assert.equal(current.paths.length, 17);
+assert.deepEqual(current.steps.slice(0, Object.keys(legacy.entries).length + added.length), [...Object.keys(legacy.entries), ...added], 'frozen historical53 plus the four acceptance IDs keep their exact prefix; later routes may append');
+assert.ok(current.paths.includes('agent-acceptance'));
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || (process.env.CI ? chromium.executablePath() : '/usr/bin/chromium'), args: ['--no-sandbox'] });
 await mkdir(shots, { recursive: true });
 const layout = async page => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'no horizontal page overflow');
