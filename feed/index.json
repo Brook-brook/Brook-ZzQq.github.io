@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-11-30T10:13:41.814Z",
+  "attempted_at": "2026-11-30T12:18:00.503Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-11-30T10:13:41.814Z",
-  "total": 778,
+  "last_complete_at": "2026-11-30T12:18:00.503Z",
+  "total": 779,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-11-30T10:13:41.814Z",
-      "last_success_at": "2026-11-30T10:13:41.814Z",
+      "attempted_at": "2026-11-30T12:18:00.503Z",
+      "last_success_at": "2026-11-30T12:18:00.503Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T10:13:41.814Z",
-      "last_success_at": "2026-11-30T10:13:41.814Z",
+      "attempted_at": "2026-11-30T12:18:00.503Z",
+      "last_success_at": "2026-11-30T12:18:00.503Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,12 +60,12 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T10:13:41.814Z",
-      "last_success_at": "2026-11-30T10:13:41.814Z",
+      "attempted_at": "2026-11-30T12:18:00.503Z",
+      "last_success_at": "2026-11-30T12:18:00.503Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"42676-LtG2tM8PP55r2AsJTaaxFMoyXOI\"",
+      "etag": "W/\"42785-HTjJqdM19kbL3s0UnzhBDDx+5Ps\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-11-30T10:13:41.814Z",
-      "last_success_at": "2026-11-30T10:13:41.814Z",
+      "attempted_at": "2026-11-30T12:18:00.503Z",
+      "last_success_at": "2026-11-30T12:18:00.503Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T10:13:41.814Z",
-      "last_success_at": "2026-11-30T10:13:41.814Z",
+      "attempted_at": "2026-11-30T12:18:00.503Z",
+      "last_success_at": "2026-11-30T12:18:00.503Z",
       "accepted": 3,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796033268-gzip\"",
-      "last_modified": "Mon, 30 Nov 2026 10:07:48 GMT",
+      "etag": "\"1796039036-gzip\"",
+      "last_modified": "Mon, 30 Nov 2026 11:43:56 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T10:13:41.814Z",
-      "last_success_at": "2026-11-30T10:13:41.814Z",
+      "attempted_at": "2026-11-30T12:18:00.503Z",
+      "last_success_at": "2026-11-30T12:18:00.503Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAPKVNYP\"",
+      "etag": "",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T10:13:41.814Z",
-      "last_success_at": "2026-11-30T10:13:41.814Z",
+      "attempted_at": "2026-11-30T12:18:00.503Z",
+      "last_success_at": "2026-11-30T12:18:00.503Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-6852b0c2f6764cdd54ca8d43d88cf87ce6d73ea21323017a9b09f1d3d5d781d1",
+      "source_id": "hf-blog",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-11-30T11:16:32.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 30 Nov 2026 11:16:32 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-11-30T12:18:00.503Z",
+      "changed_at": "2026-11-30T12:18:00.503Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-028949f0d9814bea26fe4f22378901c2d49d10a89573f55f8bfe7ffe56758115",
       "source_id": "arxiv-ai",
@@ -1220,30 +1238,12 @@
       "changed_at": "2026-11-29T12:14:24.474Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-1e316631af887d97bbb5160a7b7da62593cbfea6980cf3c7f5af1dcf4f3af393",
-      "source_id": "un-news",
-      "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-11-26T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 26 Nov 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-11-29T12:14:24.474Z",
-      "changed_at": "2026-11-29T12:14:24.474Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-11-30",
-      "count": 52,
+      "count": 53,
       "path": "archive/2026-11-30.json"
     },
     {
@@ -1324,16 +1324,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-11-29T20:19:02.115Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 1,
-      "revisions": 0,
-      "total": 728,
-      "failed_sources": []
-    },
-    {
       "at": "2026-11-29T22:18:43.854Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1401,6 +1391,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 778,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-11-30T12:18:00.503Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 779,
       "failed_sources": []
     }
   ]
