@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-11-30T18:19:51.500Z",
+  "attempted_at": "2026-11-30T20:12:50.029Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-11-30T18:19:51.500Z",
-  "total": 787,
+  "last_complete_at": "2026-11-30T20:12:50.029Z",
+  "total": 790,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-11-30T18:19:51.500Z",
-      "last_success_at": "2026-11-30T18:19:51.500Z",
+      "attempted_at": "2026-11-30T20:12:50.029Z",
+      "last_success_at": "2026-11-30T20:12:50.029Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T18:19:51.500Z",
-      "last_success_at": "2026-11-30T18:19:51.500Z",
+      "attempted_at": "2026-11-30T20:12:50.029Z",
+      "last_success_at": "2026-11-30T20:12:50.029Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T18:19:51.500Z",
-      "last_success_at": "2026-11-30T18:19:51.500Z",
+      "attempted_at": "2026-11-30T20:12:50.029Z",
+      "last_success_at": "2026-11-30T20:12:50.029Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-11-30T18:19:51.500Z",
-      "last_success_at": "2026-11-30T18:19:51.500Z",
+      "attempted_at": "2026-11-30T20:12:50.029Z",
+      "last_success_at": "2026-11-30T20:12:50.029Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -103,9 +103,9 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "ok",
-      "attempted_at": "2026-11-30T18:19:51.500Z",
-      "last_success_at": "2026-11-30T18:19:51.500Z",
+      "status": "not_modified",
+      "attempted_at": "2026-11-30T20:12:50.029Z",
+      "last_success_at": "2026-11-30T20:12:50.029Z",
       "accepted": 3,
       "invalid": 0,
       "limited": false,
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T18:19:51.500Z",
-      "last_success_at": "2026-11-30T18:19:51.500Z",
+      "attempted_at": "2026-11-30T20:12:50.029Z",
+      "last_success_at": "2026-11-30T20:12:50.029Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIASPKSPP\"",
+      "etag": "\"KXHAAFNCIAPPKQNP\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T18:19:51.500Z",
-      "last_success_at": "2026-11-30T18:19:51.500Z",
+      "attempted_at": "2026-11-30T20:12:50.029Z",
+      "last_success_at": "2026-11-30T20:12:50.029Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,60 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1",
+      "source_id": "openai-news",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-11-30T08:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-11-30T20:12:50.029Z",
+      "changed_at": "2026-11-30T20:12:50.029Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3",
+      "source_id": "openai-news",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-11-30T20:12:50.029Z",
+      "changed_at": "2026-11-30T20:12:50.029Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1",
+      "source_id": "openai-news",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-11-30T20:12:50.029Z",
+      "changed_at": "2026-11-30T20:12:50.029Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-b0781d4fb6cfd1395c8efda7836ba852b2ae784d87cc0a2ec74953a5ff2dab4e",
       "source_id": "hf-blog",
@@ -1184,66 +1238,12 @@
       "changed_at": "2026-11-30T08:29:58.717Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-eba7d410b42b7187e5324407bfef506d7ea55da498768a60561d5cf49f141335",
-      "source_id": "arxiv-ai",
-      "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
-      "url": "https://arxiv.org/abs/2611.35673",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-11-30T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Mon, 30 Nov 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-11-30T08:29:58.717Z",
-      "changed_at": "2026-11-30T08:29:58.717Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-ee0c37c9f54e9dd450f2654d76c838af101f450b72b9ca4ad58874b102627567",
-      "source_id": "arxiv-ai",
-      "title": "Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation",
-      "url": "https://arxiv.org/abs/2611.35608",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-11-30T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Mon, 30 Nov 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-11-30T08:29:58.717Z",
-      "changed_at": "2026-11-30T08:29:58.717Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-34a749946489de2e4c00ccae2e6c987ff28b770821d1df8596aa53d231ac0e1a",
-      "source_id": "un-news",
-      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-11-29T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Sun, 29 Nov 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-11-29T20:19:02.115Z",
-      "changed_at": "2026-11-29T20:19:02.115Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-01",
-      "count": 4,
+      "count": 7,
       "path": "archive/2026-12-01.json"
     },
     {
@@ -1329,16 +1329,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-11-30T04:18:55.152Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 728,
-      "failed_sources": []
-    },
-    {
       "at": "2026-11-30T06:11:31.209Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1406,6 +1396,16 @@
       "additions": 3,
       "revisions": 0,
       "total": 787,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-11-30T20:12:50.029Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 3,
+      "revisions": 0,
+      "total": 790,
       "failed_sources": []
     }
   ]
