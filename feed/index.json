@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-11-30T16:15:55.661Z",
+  "attempted_at": "2026-11-30T18:19:51.500Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-11-30T16:15:55.661Z",
-  "total": 784,
+  "last_complete_at": "2026-11-30T18:19:51.500Z",
+  "total": 787,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-11-30T16:15:55.661Z",
-      "last_success_at": "2026-11-30T16:15:55.661Z",
+      "attempted_at": "2026-11-30T18:19:51.500Z",
+      "last_success_at": "2026-11-30T18:19:51.500Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T16:15:55.661Z",
-      "last_success_at": "2026-11-30T16:15:55.661Z",
+      "attempted_at": "2026-11-30T18:19:51.500Z",
+      "last_success_at": "2026-11-30T18:19:51.500Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,12 +60,12 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T16:15:55.661Z",
-      "last_success_at": "2026-11-30T16:15:55.661Z",
+      "attempted_at": "2026-11-30T18:19:51.500Z",
+      "last_success_at": "2026-11-30T18:19:51.500Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"4289f-tJtSTSlfvudnoAl+7o3JEa2b3c4\"",
+      "etag": "W/\"42871-itcGbQVVtvM/Q+cKQcQuJJDfw/A\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-11-30T16:15:55.661Z",
-      "last_success_at": "2026-11-30T16:15:55.661Z",
+      "attempted_at": "2026-11-30T18:19:51.500Z",
+      "last_success_at": "2026-11-30T18:19:51.500Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T16:15:55.661Z",
-      "last_success_at": "2026-11-30T16:15:55.661Z",
+      "attempted_at": "2026-11-30T18:19:51.500Z",
+      "last_success_at": "2026-11-30T18:19:51.500Z",
       "accepted": 3,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796055002-gzip\"",
-      "last_modified": "Mon, 30 Nov 2026 16:10:02 GMT",
+      "etag": "\"1796061744-gzip\"",
+      "last_modified": "Mon, 30 Nov 2026 18:02:24 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T16:15:55.661Z",
-      "last_success_at": "2026-11-30T16:15:55.661Z",
+      "attempted_at": "2026-11-30T18:19:51.500Z",
+      "last_success_at": "2026-11-30T18:19:51.500Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIANNKVRP\"",
+      "etag": "\"KXHAAFNCIASPKSPP\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-11-30T16:15:55.661Z",
-      "last_success_at": "2026-11-30T16:15:55.661Z",
+      "attempted_at": "2026-11-30T18:19:51.500Z",
+      "last_success_at": "2026-11-30T18:19:51.500Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,60 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-b0781d4fb6cfd1395c8efda7836ba852b2ae784d87cc0a2ec74953a5ff2dab4e",
+      "source_id": "hf-blog",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-11-30T16:17:39.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 30 Nov 2026 16:17:39 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-11-30T18:19:51.500Z",
+      "changed_at": "2026-11-30T18:19:51.500Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-0359a00ad00616cfbe3069d3b8c27827f4fa0ef2cf0e998b056c44abc90a5d83",
+      "source_id": "un-news",
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-11-30T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 30 Nov 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-11-30T18:19:51.500Z",
+      "changed_at": "2026-11-30T18:19:51.500Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-b32300c307efc4b019db63bc69ac0c826edd5cc26364b9b79852f1d75cec3b5a",
+      "source_id": "un-news",
+      "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-11-30T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 30 Nov 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-11-30T18:19:51.500Z",
+      "changed_at": "2026-11-30T18:19:51.500Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-d8ce1ccdf4ac4fcbf88f2cde6333f722dbb5a1ae2d5179e249bad0231e194705",
       "source_id": "hf-blog",
@@ -1184,66 +1238,12 @@
       "changed_at": "2026-11-29T20:19:02.115Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-47c47f1467b865a8fbbb5d5825b1ffd89529687879e9821af8983e4de5052dc6",
-      "source_id": "un-news",
-      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-11-29T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Sun, 29 Nov 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-11-29T18:14:27.340Z",
-      "changed_at": "2026-11-29T18:14:27.340Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-12a88e784882dc221c8e8dbd88709bfa6ee17a27319e4efc21e5ede402074c23",
-      "source_id": "un-news",
-      "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-11-28T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Sat, 28 Nov 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-11-29T12:14:24.474Z",
-      "changed_at": "2026-11-29T12:14:24.474Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-3dfab0c340c011c7021c6e4fbbe57f8bf6884ecbaa318174df123c205ac81829",
-      "source_id": "un-news",
-      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-11-28T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Sat, 28 Nov 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-11-29T12:14:24.474Z",
-      "changed_at": "2026-11-29T12:14:24.474Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-01",
-      "count": 1,
+      "count": 4,
       "path": "archive/2026-12-01.json"
     },
     {
@@ -1329,16 +1329,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-11-30T02:16:39.783Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 728,
-      "failed_sources": []
-    },
-    {
       "at": "2026-11-30T04:18:55.152Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1406,6 +1396,16 @@
       "additions": 1,
       "revisions": 0,
       "total": 784,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-11-30T18:19:51.500Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 3,
+      "revisions": 0,
+      "total": 787,
       "failed_sources": []
     }
   ]
