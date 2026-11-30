@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "at": "2026-11-30T16:15:55.661Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 784,
+      "failed_sources": []
+    }
+  ]
+}
