@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "records": [
+    {
+      "id": "n-4429878c784dc5cc2cd1ea664f8280d6f6bcd1125fcd9140752ada7f509dcda7",
+      "source_id": "hf-blog",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-01T15:56:55.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 01 Dec 2026 15:56:55 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-01T16:16:50.290Z",
+      "changed_at": "2026-12-01T16:16:50.290Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-167cc122864d48b1c744ab35a65e8e3c7879add63ac6feb4ffbd9950ca3c9e62",
+      "source_id": "hf-blog",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-01T15:50:26.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 01 Dec 2026 15:50:26 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-01T16:16:50.290Z",
+      "changed_at": "2026-12-01T16:16:50.290Z",
+      "revision_count": 0,
+      "previous_versions": []
+    }
+  ]
+}
