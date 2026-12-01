@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-01T20:20:01.499Z",
+  "attempted_at": "2026-12-01T22:19:54.074Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-01T20:20:01.499Z",
-  "total": 850,
+  "last_complete_at": "2026-12-01T22:19:54.074Z",
+  "total": 852,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-01T20:20:01.499Z",
-      "last_success_at": "2026-12-01T20:20:01.499Z",
+      "attempted_at": "2026-12-01T22:19:54.074Z",
+      "last_success_at": "2026-12-01T22:19:54.074Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-01T20:20:01.499Z",
-      "last_success_at": "2026-12-01T20:20:01.499Z",
+      "attempted_at": "2026-12-01T22:19:54.074Z",
+      "last_success_at": "2026-12-01T22:19:54.074Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-01T20:20:01.499Z",
-      "last_success_at": "2026-12-01T20:20:01.499Z",
+      "attempted_at": "2026-12-01T22:19:54.074Z",
+      "last_success_at": "2026-12-01T22:19:54.074Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -81,14 +81,14 @@
         "www.federalreserve.gov",
         "federalreserve.gov"
       ],
-      "status": "not_modified",
-      "attempted_at": "2026-12-01T20:20:01.499Z",
-      "last_success_at": "2026-12-01T20:20:01.499Z",
+      "status": "ok",
+      "attempted_at": "2026-12-01T22:19:54.074Z",
+      "last_success_at": "2026-12-01T22:19:54.074Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
-      "etag": "W/\"b960da96177ddd1:0\"",
-      "last_modified": "Wed, 25 Nov 2026 20:00:15 GMT",
+      "etag": "W/\"523c43f8d681dd1:0\"",
+      "last_modified": "Tue, 01 Dec 2026 21:00:17 GMT",
       "error": null,
       "retry_after": null
     },
@@ -103,9 +103,9 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-01T20:20:01.499Z",
-      "last_success_at": "2026-12-01T20:20:01.499Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-01T22:19:54.074Z",
+      "last_success_at": "2026-12-01T22:19:54.074Z",
       "accepted": 3,
       "invalid": 0,
       "limited": false,
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-01T20:20:01.499Z",
-      "last_success_at": "2026-12-01T20:20:01.499Z",
+      "attempted_at": "2026-12-01T22:19:54.074Z",
+      "last_success_at": "2026-12-01T22:19:54.074Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAWPPPNN\"",
+      "etag": "\"KXHAAFNCIALZVQLN\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-01T20:20:01.499Z",
-      "last_success_at": "2026-12-01T20:20:01.499Z",
+      "attempted_at": "2026-12-01T22:19:54.074Z",
+      "last_success_at": "2026-12-01T22:19:54.074Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,42 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-bfb1b3e16a199eeed1283dd549538b74d4ea97cf9be67d39e982c384766ae0f3",
+      "source_id": "fed-press",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "topic": "economy",
+      "publisher": "Federal Reserve Board",
+      "published_at": "2026-12-01T21:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 1 Dec 2026 21:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "政策声明、监管措施与经济预测各有范围；发布时间不是统计期，预测不是承诺。",
+      "first_seen_at": "2026-12-01T22:19:54.074Z",
+      "changed_at": "2026-12-01T22:19:54.074Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-f9376cb9da232bc4fa7d53aab800c1a0f05af2c58400fd74dea2141ec84329fa",
+      "source_id": "un-news",
+      "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168911",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-01T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-01T22:19:54.074Z",
+      "changed_at": "2026-12-01T22:19:54.074Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
       "source_id": "openai-news",
@@ -1222,68 +1258,12 @@
           "changed_at": "2026-11-30T08:29:58.717Z"
         }
       ]
-    },
-    {
-      "id": "n-0d90d8328199172efcd101d87195b223aefaf65ef655aaf191c206f01b300045",
-      "source_id": "arxiv-ai",
-      "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-      "url": "https://arxiv.org/abs/2611.35233",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-01T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-11-30T08:29:58.717Z",
-      "changed_at": "2026-12-01T06:19:02.168Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-          "url": "https://arxiv.org/abs/2611.35233",
-          "published_at": "2026-11-30T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 30 Nov 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-11-30T08:29:58.717Z"
-        }
-      ]
-    },
-    {
-      "id": "n-0dc3584db4f1b3a2b61af074910dd4149613a01c21de19d6735d5748c1610747",
-      "source_id": "arxiv-ai",
-      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-      "url": "https://arxiv.org/abs/2611.35187",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-01T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-11-30T08:29:58.717Z",
-      "changed_at": "2026-12-01T06:19:02.168Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-          "url": "https://arxiv.org/abs/2611.35187",
-          "published_at": "2026-11-30T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 30 Nov 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-11-30T08:29:58.717Z"
-        }
-      ]
     }
   ],
   "archives": [
     {
       "date": "2026-12-02",
-      "count": 6,
+      "count": 8,
       "path": "archive/2026-12-02.json"
     },
     {
@@ -1374,16 +1354,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-01T06:19:02.168Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 50,
-      "total": 794,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-01T08:14:30.029Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1451,6 +1421,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 850,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-01T22:19:54.074Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 2,
+      "revisions": 0,
+      "total": 852,
       "failed_sources": []
     }
   ]
