@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-02T14:15:24.773Z",
+  "attempted_at": "2026-12-02T16:16:58.942Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-02T14:15:24.773Z",
-  "total": 904,
+  "last_complete_at": "2026-12-02T16:16:58.942Z",
+  "total": 909,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-02T14:15:24.773Z",
-      "last_success_at": "2026-12-02T14:15:24.773Z",
+      "attempted_at": "2026-12-02T16:16:58.942Z",
+      "last_success_at": "2026-12-02T16:16:58.942Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-02T14:15:24.773Z",
-      "last_success_at": "2026-12-02T14:15:24.773Z",
+      "attempted_at": "2026-12-02T16:16:58.942Z",
+      "last_success_at": "2026-12-02T16:16:58.942Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,12 +60,12 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-02T14:15:24.773Z",
-      "last_success_at": "2026-12-02T14:15:24.773Z",
+      "attempted_at": "2026-12-02T16:16:58.942Z",
+      "last_success_at": "2026-12-02T16:16:58.942Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"429de-4Duptz3uUS/wfke/uvBmZ2A1NWE\"",
+      "etag": "W/\"42b36-4GjpqXbfpSsyFTXWnRM3MsDUxrU\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-02T14:15:24.773Z",
-      "last_success_at": "2026-12-02T14:15:24.773Z",
+      "attempted_at": "2026-12-02T16:16:58.942Z",
+      "last_success_at": "2026-12-02T16:16:58.942Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-02T14:15:24.773Z",
-      "last_success_at": "2026-12-02T14:15:24.773Z",
+      "attempted_at": "2026-12-02T16:16:58.942Z",
+      "last_success_at": "2026-12-02T16:16:58.942Z",
       "accepted": 3,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796220797-gzip\"",
-      "last_modified": "Wed, 02 Dec 2026 14:13:17 GMT",
+      "etag": "\"1796227625-gzip\"",
+      "last_modified": "Wed, 02 Dec 2026 16:07:05 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-02T14:15:24.773Z",
-      "last_success_at": "2026-12-02T14:15:24.773Z",
+      "attempted_at": "2026-12-02T16:16:58.942Z",
+      "last_success_at": "2026-12-02T16:16:58.942Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAYVLPVL\"",
+      "etag": "\"KXHAAFNCIASXTYSL\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-02T14:15:24.773Z",
-      "last_success_at": "2026-12-02T14:15:24.773Z",
+      "attempted_at": "2026-12-02T16:16:58.942Z",
+      "last_success_at": "2026-12-02T16:16:58.942Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,96 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d",
+      "source_id": "hf-blog",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-02T15:59:23.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 15:59:23 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-02T16:16:58.942Z",
+      "changed_at": "2026-12-02T16:16:58.942Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a",
+      "source_id": "hf-blog",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-02T15:06:47.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 15:06:47 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-02T16:16:58.942Z",
+      "changed_at": "2026-12-02T16:16:58.942Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-12b63197311348b1063d6366e82c72d649619b4ebb6385372178a04061655ed1",
+      "source_id": "un-news",
+      "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-02T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-02T16:16:58.942Z",
+      "changed_at": "2026-12-02T16:16:58.942Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-6d458a32bad92bd13b2f895de94fc12504a51c951849192f78ef96ed9178e5ca",
+      "source_id": "un-news",
+      "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-02T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-02T16:16:58.942Z",
+      "changed_at": "2026-12-02T16:16:58.942Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b",
+      "source_id": "openai-news",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-02T16:16:58.942Z",
+      "changed_at": "2026-12-02T16:16:58.942Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-04be48ca1d65dffc63ad2e130b81680651071d47cd1faba27c27270afc162487",
       "source_id": "arxiv-ai",
@@ -1198,149 +1288,14 @@
           "changed_at": "2026-12-01T10:18:56.126Z"
         }
       ]
-    },
-    {
-      "id": "n-2387add0cf6fb02328bb15232fb9972b403771c00a68ae51addaf4396989c7c7",
-      "source_id": "arxiv-ai",
-      "title": "Learning in the Tropics: Max-Plus Algebra as a Fast Simulator for Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2611.38683",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-02T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-01T10:18:56.126Z",
-      "changed_at": "2026-12-02T06:18:12.033Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Learning in the Tropics: Max-Plus Algebra as a Fast Simulator for Reinforcement Learning",
-          "url": "https://arxiv.org/abs/2611.38683",
-          "published_at": "2026-12-01T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Tue, 01 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-01T10:18:56.126Z"
-        }
-      ]
-    },
-    {
-      "id": "n-2bd45ea956d3458ba3fd0cccecb423aea192fadc2b75c7f53c88de484db90e0e",
-      "source_id": "arxiv-ai",
-      "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
-      "url": "https://arxiv.org/abs/2611.38628",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-02T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-01T10:18:56.126Z",
-      "changed_at": "2026-12-02T06:18:12.033Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
-          "url": "https://arxiv.org/abs/2611.38628",
-          "published_at": "2026-12-01T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Tue, 01 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-01T10:18:56.126Z"
-        }
-      ]
-    },
-    {
-      "id": "n-2c584bc05db7be5f07dd86645d38543453f5e762b73613cd8ee5271d3f7b49bf",
-      "source_id": "arxiv-ai",
-      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-      "url": "https://arxiv.org/abs/2611.38066",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-02T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-01T10:18:56.126Z",
-      "changed_at": "2026-12-02T06:18:12.033Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-          "url": "https://arxiv.org/abs/2611.38066",
-          "published_at": "2026-12-01T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Tue, 01 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-01T10:18:56.126Z"
-        }
-      ]
-    },
-    {
-      "id": "n-3449d0382fcc7ddfffa8ca957c1baf160b637542053ce4d5bf26b541a2199a4d",
-      "source_id": "arxiv-ai",
-      "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis",
-      "url": "https://arxiv.org/abs/2611.38637",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-02T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-01T10:18:56.126Z",
-      "changed_at": "2026-12-02T06:18:12.033Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis",
-          "url": "https://arxiv.org/abs/2611.38637",
-          "published_at": "2026-12-01T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Tue, 01 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-01T10:18:56.126Z"
-        }
-      ]
-    },
-    {
-      "id": "n-34aed5a379b78cd244ae95f24584abd9f2261b715932d14860b4867876558063",
-      "source_id": "arxiv-ai",
-      "title": "Drafting for the Players: Player-Aware Values and Proposals for MOBA Draft Search",
-      "url": "https://arxiv.org/abs/2611.38325",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-02T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-01T10:18:56.126Z",
-      "changed_at": "2026-12-02T06:18:12.033Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Drafting for the Players: Player-Aware Values and Proposals for MOBA Draft Search",
-          "url": "https://arxiv.org/abs/2611.38325",
-          "published_at": "2026-12-01T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Tue, 01 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-01T10:18:56.126Z"
-        }
-      ]
     }
   ],
   "archives": [
+    {
+      "date": "2026-12-03",
+      "count": 5,
+      "path": "archive/2026-12-03.json"
+    },
     {
       "date": "2026-12-02",
       "count": 60,
@@ -1434,16 +1389,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-01T20:20:01.499Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 850,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-01T22:19:54.074Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1511,6 +1456,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 904,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-02T16:16:58.942Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 5,
+      "revisions": 0,
+      "total": 909,
       "failed_sources": []
     }
   ]
