@@ -109,6 +109,42 @@
       "changed_at": "2026-12-02T18:16:29.792Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12",
+      "source_id": "openai-news",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-02T20:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-02T20:21:18.101Z",
+      "changed_at": "2026-12-02T20:21:18.101Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-0805cc0f816ae4c13c5e8fff682b96272a42a7dd8f5fe82f5d6553622d7887a8",
+      "source_id": "un-news",
+      "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-02T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-02T20:21:18.101Z",
+      "changed_at": "2026-12-02T20:21:18.101Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
