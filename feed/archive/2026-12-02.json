@@ -145,6 +145,42 @@
       "changed_at": "2026-12-01T22:19:54.074Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-c56673efae605319ddfa5c3a8b42bfd042f367f1fc96e17c2087646c548a483a",
+      "source_id": "un-news",
+      "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-01T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-02T06:18:12.033Z",
+      "changed_at": "2026-12-02T06:18:12.033Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-47b0838a51ad4460bd3706f5e4ccbe70bc1dad5a085389f6d750697635e5dca8",
+      "source_id": "un-news",
+      "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-01T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-02T06:18:12.033Z",
+      "changed_at": "2026-12-02T06:18:12.033Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
