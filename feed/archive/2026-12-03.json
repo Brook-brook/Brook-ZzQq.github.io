@@ -91,6 +91,24 @@
       "changed_at": "2026-12-02T16:16:58.942Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-7713871f94b3d17d19bda2b7e74c286df8cebf7c1b32ab38e7fd51f93ae3d0d1",
+      "source_id": "un-news",
+      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-02T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-02T18:16:29.792Z",
+      "changed_at": "2026-12-02T18:16:29.792Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
