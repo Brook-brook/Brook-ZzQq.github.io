@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-02T20:21:18.101Z",
+  "attempted_at": "2026-12-02T22:20:20.135Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-02T20:21:18.101Z",
-  "total": 912,
+  "last_complete_at": "2026-12-02T22:20:20.135Z",
+  "total": 914,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-02T20:21:18.101Z",
-      "last_success_at": "2026-12-02T20:21:18.101Z",
+      "attempted_at": "2026-12-02T22:20:20.135Z",
+      "last_success_at": "2026-12-02T22:20:20.135Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-02T20:21:18.101Z",
-      "last_success_at": "2026-12-02T20:21:18.101Z",
+      "attempted_at": "2026-12-02T22:20:20.135Z",
+      "last_success_at": "2026-12-02T22:20:20.135Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,12 +60,12 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-02T20:21:18.101Z",
-      "last_success_at": "2026-12-02T20:21:18.101Z",
+      "attempted_at": "2026-12-02T22:20:20.135Z",
+      "last_success_at": "2026-12-02T22:20:20.135Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"42b36-4GjpqXbfpSsyFTXWnRM3MsDUxrU\"",
+      "etag": "W/\"42c4c-KJoioZ3+Q0u11cpnoSTxxg7kEmc\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-02T20:21:18.101Z",
-      "last_success_at": "2026-12-02T20:21:18.101Z",
+      "attempted_at": "2026-12-02T22:20:20.135Z",
+      "last_success_at": "2026-12-02T22:20:20.135Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-02T20:21:18.101Z",
-      "last_success_at": "2026-12-02T20:21:18.101Z",
+      "attempted_at": "2026-12-02T22:20:20.135Z",
+      "last_success_at": "2026-12-02T22:20:20.135Z",
       "accepted": 3,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796230755-gzip\"",
-      "last_modified": "Wed, 02 Dec 2026 16:59:15 GMT",
+      "etag": "\"1796230725-gzip\"",
+      "last_modified": "Wed, 02 Dec 2026 16:58:45 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-02T20:21:18.101Z",
-      "last_success_at": "2026-12-02T20:21:18.101Z",
+      "attempted_at": "2026-12-02T22:20:20.135Z",
+      "last_success_at": "2026-12-02T22:20:20.135Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAMVNRNL\"",
+      "etag": "",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-02T20:21:18.101Z",
-      "last_success_at": "2026-12-02T20:21:18.101Z",
+      "attempted_at": "2026-12-02T22:20:20.135Z",
+      "last_success_at": "2026-12-02T22:20:20.135Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,42 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d",
+      "source_id": "openai-news",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-02T01:05:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 01:05:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-02T22:20:20.135Z",
+      "changed_at": "2026-12-02T22:20:20.135Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-8fe571ad384ef01f083e9297e100f504bc6f60f20d6f8feb1613ccdb17aaa5a1",
+      "source_id": "hf-blog",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-02T22:20:20.135Z",
+      "changed_at": "2026-12-02T22:20:20.135Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12",
       "source_id": "openai-news",
@@ -1202,68 +1238,12 @@
       "changed_at": "2026-12-02T08:18:23.686Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-0504fa485d3c09183409625f0849531bc56257f6c4fb3154671a11010ee81968",
-      "source_id": "arxiv-ai",
-      "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
-      "url": "https://arxiv.org/abs/2611.38273",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-02T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-01T10:18:56.126Z",
-      "changed_at": "2026-12-02T06:18:12.033Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
-          "url": "https://arxiv.org/abs/2611.38273",
-          "published_at": "2026-12-01T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Tue, 01 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-01T10:18:56.126Z"
-        }
-      ]
-    },
-    {
-      "id": "n-07277db4d17ffc943aaeaf6f1740ec50057ee4dc241dc24c1c02d63a226fe23c",
-      "source_id": "arxiv-ai",
-      "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
-      "url": "https://arxiv.org/abs/2611.38305",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-02T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-01T10:18:56.126Z",
-      "changed_at": "2026-12-02T06:18:12.033Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
-          "url": "https://arxiv.org/abs/2611.38305",
-          "published_at": "2026-12-01T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Tue, 01 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-01T10:18:56.126Z"
-        }
-      ]
     }
   ],
   "archives": [
     {
       "date": "2026-12-03",
-      "count": 8,
+      "count": 10,
       "path": "archive/2026-12-03.json"
     },
     {
@@ -1359,16 +1339,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-02T06:18:12.033Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 2,
-      "revisions": 50,
-      "total": 854,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-02T08:18:23.686Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1436,6 +1406,16 @@
       "additions": 2,
       "revisions": 0,
       "total": 912,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-02T22:20:20.135Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 2,
+      "revisions": 0,
+      "total": 914,
       "failed_sources": []
     }
   ]

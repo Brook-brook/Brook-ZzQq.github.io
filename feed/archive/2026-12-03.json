@@ -145,6 +145,42 @@
       "changed_at": "2026-12-02T20:21:18.101Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d",
+      "source_id": "openai-news",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-02T01:05:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 01:05:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-02T22:20:20.135Z",
+      "changed_at": "2026-12-02T22:20:20.135Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-8fe571ad384ef01f083e9297e100f504bc6f60f20d6f8feb1613ccdb17aaa5a1",
+      "source_id": "hf-blog",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-02T22:20:20.135Z",
+      "changed_at": "2026-12-02T22:20:20.135Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
