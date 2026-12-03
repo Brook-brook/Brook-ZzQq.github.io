@@ -131,7 +131,7 @@
     {
       "id": "n-0805cc0f816ae4c13c5e8fff682b96272a42a7dd8f5fe82f5d6553622d7887a8",
       "source_id": "un-news",
-      "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+      "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
       "topic": "politics",
       "publisher": "United Nations News",
@@ -142,9 +142,19 @@
       "review_status": "needs_review",
       "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
       "first_seen_at": "2026-12-02T20:21:18.101Z",
-      "changed_at": "2026-12-02T20:21:18.101Z",
-      "revision_count": 0,
-      "previous_versions": []
+      "changed_at": "2026-12-03T14:13:12.692Z",
+      "revision_count": 1,
+      "previous_versions": [
+        {
+          "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+          "published_at": "2026-12-02T12:00:00.000Z",
+          "updated_at": null,
+          "published_raw": "Wed, 02 Dec 2026 12:00:00 +0000",
+          "date_warning": null,
+          "changed_at": "2026-12-02T20:21:18.101Z"
+        }
+      ]
     },
     {
       "id": "n-1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d",
@@ -1205,6 +1215,60 @@
       "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
       "first_seen_at": "2026-12-03T06:15:45.600Z",
       "changed_at": "2026-12-03T06:15:45.600Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-edaed740a369273314dc42e4dff2df596a0a8e49624bd56b643d0c179465ea26",
+      "source_id": "hf-blog",
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-11-28T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-03T14:13:12.692Z",
+      "changed_at": "2026-12-03T14:13:12.692Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-28be265c6973fd896f36557127174a8691bdf434d5588faf9afbe88feae0421f",
+      "source_id": "un-news",
+      "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-03T14:13:12.692Z",
+      "changed_at": "2026-12-03T14:13:12.692Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-8669971fda86d91c50b0bd448814a1334ab3d5ee17e26b2706fc2f6c144c855f",
+      "source_id": "un-news",
+      "title": "New plan centres persons with disabilities at heart of aid response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-03T14:13:12.692Z",
+      "changed_at": "2026-12-03T14:13:12.692Z",
       "revision_count": 0,
       "previous_versions": []
     }

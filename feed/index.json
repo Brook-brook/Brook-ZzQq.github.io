@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-03T12:18:34.960Z",
+  "attempted_at": "2026-12-03T14:13:12.692Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-03T12:18:34.960Z",
-  "total": 971,
+  "last_complete_at": "2026-12-03T14:13:12.692Z",
+  "total": 974,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-03T12:18:34.960Z",
-      "last_success_at": "2026-12-03T12:18:34.960Z",
+      "attempted_at": "2026-12-03T14:13:12.692Z",
+      "last_success_at": "2026-12-03T14:13:12.692Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-03T12:18:34.960Z",
-      "last_success_at": "2026-12-03T12:18:34.960Z",
+      "attempted_at": "2026-12-03T14:13:12.692Z",
+      "last_success_at": "2026-12-03T14:13:12.692Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,12 +60,12 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-03T12:18:34.960Z",
-      "last_success_at": "2026-12-03T12:18:34.960Z",
+      "attempted_at": "2026-12-03T14:13:12.692Z",
+      "last_success_at": "2026-12-03T14:13:12.692Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"42d76-E+MxesfA62iejp7yK7KYwBX2x/4\"",
+      "etag": "W/\"42e8e-in+76kFHy3aJ/4wZxlZT1tX2w8A\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-03T12:18:34.960Z",
-      "last_success_at": "2026-12-03T12:18:34.960Z",
+      "attempted_at": "2026-12-03T14:13:12.692Z",
+      "last_success_at": "2026-12-03T14:13:12.692Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-03T12:18:34.960Z",
-      "last_success_at": "2026-12-03T12:18:34.960Z",
+      "attempted_at": "2026-12-03T14:13:12.692Z",
+      "last_success_at": "2026-12-03T14:13:12.692Z",
       "accepted": 3,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796296941-gzip\"",
-      "last_modified": "Thu, 03 Dec 2026 11:22:21 GMT",
+      "etag": "\"1796307001-gzip\"",
+      "last_modified": "Thu, 03 Dec 2026 14:10:01 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-03T12:18:34.960Z",
-      "last_success_at": "2026-12-03T12:18:34.960Z",
+      "attempted_at": "2026-12-03T14:13:12.692Z",
+      "last_success_at": "2026-12-03T14:13:12.692Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAOKQMKK\"",
+      "etag": "\"KXHAAFNCIATMNNXZY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-03T12:18:34.960Z",
-      "last_success_at": "2026-12-03T12:18:34.960Z",
+      "attempted_at": "2026-12-03T14:13:12.692Z",
+      "last_success_at": "2026-12-03T14:13:12.692Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,88 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-28be265c6973fd896f36557127174a8691bdf434d5588faf9afbe88feae0421f",
+      "source_id": "un-news",
+      "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-03T14:13:12.692Z",
+      "changed_at": "2026-12-03T14:13:12.692Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-8669971fda86d91c50b0bd448814a1334ab3d5ee17e26b2706fc2f6c144c855f",
+      "source_id": "un-news",
+      "title": "New plan centres persons with disabilities at heart of aid response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-03T14:13:12.692Z",
+      "changed_at": "2026-12-03T14:13:12.692Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-0805cc0f816ae4c13c5e8fff682b96272a42a7dd8f5fe82f5d6553622d7887a8",
+      "source_id": "un-news",
+      "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-02T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-02T20:21:18.101Z",
+      "changed_at": "2026-12-03T14:13:12.692Z",
+      "revision_count": 1,
+      "previous_versions": [
+        {
+          "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+          "published_at": "2026-12-02T12:00:00.000Z",
+          "updated_at": null,
+          "published_raw": "Wed, 02 Dec 2026 12:00:00 +0000",
+          "date_warning": null,
+          "changed_at": "2026-12-02T20:21:18.101Z"
+        }
+      ]
+    },
+    {
+      "id": "n-edaed740a369273314dc42e4dff2df596a0a8e49624bd56b643d0c179465ea26",
+      "source_id": "hf-blog",
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-11-28T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-03T14:13:12.692Z",
+      "changed_at": "2026-12-03T14:13:12.692Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-cbe7fe7c43bf2c4248c737e94fa90c21f4695aa6b51e422f582ae43b664af0f9",
       "source_id": "hf-blog",
@@ -1166,84 +1248,12 @@
       "changed_at": "2026-12-03T02:18:30.256Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-b0b0d8a03e09294cc39e6c1f7c5ee04a7579bbad3131b10ecbdb5ce99a6814ed",
-      "source_id": "openai-news",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "topic": "ai",
-      "publisher": "OpenAI",
-      "published_at": "2026-12-02T00:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
-      "first_seen_at": "2026-12-03T02:18:30.256Z",
-      "changed_at": "2026-12-03T02:18:30.256Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d",
-      "source_id": "openai-news",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "topic": "ai",
-      "publisher": "OpenAI",
-      "published_at": "2026-12-02T01:05:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 01:05:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
-      "first_seen_at": "2026-12-02T22:20:20.135Z",
-      "changed_at": "2026-12-02T22:20:20.135Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-8fe571ad384ef01f083e9297e100f504bc6f60f20d6f8feb1613ccdb17aaa5a1",
-      "source_id": "hf-blog",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "topic": "ai",
-      "publisher": "Hugging Face / 博客作者",
-      "published_at": "2026-12-02T00:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
-      "first_seen_at": "2026-12-02T22:20:20.135Z",
-      "changed_at": "2026-12-02T22:20:20.135Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12",
-      "source_id": "openai-news",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "topic": "ai",
-      "publisher": "OpenAI",
-      "published_at": "2026-12-02T20:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
-      "first_seen_at": "2026-12-02T20:21:18.101Z",
-      "changed_at": "2026-12-02T20:21:18.101Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-03",
-      "count": 67,
+      "count": 70,
       "path": "archive/2026-12-03.json"
     },
     {
@@ -1339,16 +1349,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-02T22:20:20.135Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 2,
-      "revisions": 0,
-      "total": 914,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-03T00:20:02.013Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1416,6 +1416,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 971,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-03T14:13:12.692Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 3,
+      "revisions": 1,
+      "total": 974,
       "failed_sources": []
     }
   ]
