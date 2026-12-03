@@ -91,6 +91,24 @@
       "changed_at": "2026-12-03T16:18:54.364Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
+      "source_id": "openai-news",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-03T18:18:27.797Z",
+      "changed_at": "2026-12-03T18:18:27.797Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }

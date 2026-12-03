@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-03T16:18:54.364Z",
+  "attempted_at": "2026-12-03T18:18:27.797Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-03T16:18:54.364Z",
-  "total": 979,
+  "last_complete_at": "2026-12-03T18:18:27.797Z",
+  "total": 980,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-03T16:18:54.364Z",
-      "last_success_at": "2026-12-03T16:18:54.364Z",
+      "attempted_at": "2026-12-03T18:18:27.797Z",
+      "last_success_at": "2026-12-03T18:18:27.797Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-03T16:18:54.364Z",
-      "last_success_at": "2026-12-03T16:18:54.364Z",
+      "attempted_at": "2026-12-03T18:18:27.797Z",
+      "last_success_at": "2026-12-03T18:18:27.797Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-03T16:18:54.364Z",
-      "last_success_at": "2026-12-03T16:18:54.364Z",
+      "attempted_at": "2026-12-03T18:18:27.797Z",
+      "last_success_at": "2026-12-03T18:18:27.797Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-03T16:18:54.364Z",
-      "last_success_at": "2026-12-03T16:18:54.364Z",
+      "attempted_at": "2026-12-03T18:18:27.797Z",
+      "last_success_at": "2026-12-03T18:18:27.797Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-03T16:18:54.364Z",
-      "last_success_at": "2026-12-03T16:18:54.364Z",
+      "attempted_at": "2026-12-03T18:18:27.797Z",
+      "last_success_at": "2026-12-03T18:18:27.797Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796314467-gzip\"",
-      "last_modified": "Thu, 03 Dec 2026 16:14:27 GMT",
+      "etag": "\"1796321209-gzip\"",
+      "last_modified": "Thu, 03 Dec 2026 18:06:49 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-03T16:18:54.364Z",
-      "last_success_at": "2026-12-03T16:18:54.364Z",
+      "attempted_at": "2026-12-03T18:18:27.797Z",
+      "last_success_at": "2026-12-03T18:18:27.797Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAQMLMUZY\"",
+      "etag": "\"KXHAAFNCIASSQWQZY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-03T16:18:54.364Z",
-      "last_success_at": "2026-12-03T16:18:54.364Z",
+      "attempted_at": "2026-12-03T18:18:27.797Z",
+      "last_success_at": "2026-12-03T18:18:27.797Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
+      "source_id": "openai-news",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-03T18:18:27.797Z",
+      "changed_at": "2026-12-03T18:18:27.797Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e",
       "source_id": "hf-blog",
@@ -1230,30 +1248,12 @@
       "changed_at": "2026-12-03T06:15:45.600Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-fd2b24ce239bd518b9a648381881f7bc2c4e8f4a56c0fc456dba310a4e8884e8",
-      "source_id": "arxiv-ai",
-      "title": "Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable",
-      "url": "https://arxiv.org/abs/2612.03395",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-03T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 03 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-03T06:15:45.600Z",
-      "changed_at": "2026-12-03T06:15:45.600Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-04",
-      "count": 5,
+      "count": 6,
       "path": "archive/2026-12-04.json"
     },
     {
@@ -1354,16 +1354,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-03T02:18:30.256Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 3,
-      "revisions": 0,
-      "total": 917,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-03T04:14:18.040Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1431,6 +1421,16 @@
       "additions": 5,
       "revisions": 0,
       "total": 979,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-03T18:18:27.797Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 980,
       "failed_sources": []
     }
   ]
