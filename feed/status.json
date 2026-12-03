@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-02T22:20:20.135Z",
-  "last_complete_at": "2026-12-02T22:20:20.135Z",
+  "attempted_at": "2026-12-03T00:20:02.013Z",
+  "last_complete_at": "2026-12-03T00:20:02.013Z",
   "sources_ok": 7,
   "sources_total": 7,
   "total": 914,
-  "digest": "3e7390df45c02b8e7177ba77067eb0bdafb600a37d773069888bfe1714ad37fc",
+  "digest": "d2641e7dd2ce1d91aa7cc8eae6ee3663b659385c6c46dec8bdc62b06f474fc46",
   "index_path": "index.json"
 }
