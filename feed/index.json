@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-04T20:21:09.378Z",
+  "attempted_at": "2026-12-04T22:15:28.506Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-04T20:21:09.378Z",
-  "total": 1040,
+  "last_complete_at": "2026-12-04T22:15:28.506Z",
+  "total": 1041,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-04T20:21:09.378Z",
-      "last_success_at": "2026-12-04T20:21:09.378Z",
+      "attempted_at": "2026-12-04T22:15:28.506Z",
+      "last_success_at": "2026-12-04T22:15:28.506Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T20:21:09.378Z",
-      "last_success_at": "2026-12-04T20:21:09.378Z",
+      "attempted_at": "2026-12-04T22:15:28.506Z",
+      "last_success_at": "2026-12-04T22:15:28.506Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T20:21:09.378Z",
-      "last_success_at": "2026-12-04T20:21:09.378Z",
+      "attempted_at": "2026-12-04T22:15:28.506Z",
+      "last_success_at": "2026-12-04T22:15:28.506Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -81,14 +81,14 @@
         "www.federalreserve.gov",
         "federalreserve.gov"
       ],
-      "status": "not_modified",
-      "attempted_at": "2026-12-04T20:21:09.378Z",
-      "last_success_at": "2026-12-04T20:21:09.378Z",
+      "status": "ok",
+      "attempted_at": "2026-12-04T22:15:28.506Z",
+      "last_success_at": "2026-12-04T22:15:28.506Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
-      "etag": "W/\"523c43f8d681dd1:0\"",
-      "last_modified": "Tue, 01 Dec 2026 21:00:17 GMT",
+      "etag": "W/\"f51cba63684dd1:0\"",
+      "last_modified": "Fri, 04 Dec 2026 21:30:15 GMT",
       "error": null,
       "retry_after": null
     },
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T20:21:09.378Z",
-      "last_success_at": "2026-12-04T20:21:09.378Z",
+      "attempted_at": "2026-12-04T22:15:28.506Z",
+      "last_success_at": "2026-12-04T22:15:28.506Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796405628-gzip\"",
-      "last_modified": "Fri, 04 Dec 2026 17:33:48 GMT",
+      "etag": "\"1796405634-gzip\"",
+      "last_modified": "Fri, 04 Dec 2026 17:33:54 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T20:21:09.378Z",
-      "last_success_at": "2026-12-04T20:21:09.378Z",
+      "attempted_at": "2026-12-04T22:15:28.506Z",
+      "last_success_at": "2026-12-04T22:15:28.506Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAUPKTWWY\"",
+      "etag": "\"KXHAAFNCIAMVMNUWY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T20:21:09.378Z",
-      "last_success_at": "2026-12-04T20:21:09.378Z",
+      "attempted_at": "2026-12-04T22:15:28.506Z",
+      "last_success_at": "2026-12-04T22:15:28.506Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-f2cef3cdd1efe5a09058d2903685962cd25edfb185f035123852e87d01caa0c0",
+      "source_id": "fed-press",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "topic": "economy",
+      "publisher": "Federal Reserve Board",
+      "published_at": "2026-12-04T21:30:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 4 Dec 2026 21:30:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "政策声明、监管措施与经济预测各有范围；发布时间不是统计期，预测不是承诺。",
+      "first_seen_at": "2026-12-04T22:15:28.506Z",
+      "changed_at": "2026-12-04T22:15:28.506Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-d5b46fb6c7b531a73f83c284ee7226ae264760a34c723aa58723f95a53035064",
       "source_id": "un-news",
@@ -1220,30 +1238,12 @@
       "changed_at": "2026-12-04T02:13:50.523Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
-      "source_id": "openai-news",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "topic": "ai",
-      "publisher": "OpenAI",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
-      "first_seen_at": "2026-12-03T20:15:31.902Z",
-      "changed_at": "2026-12-03T20:15:31.902Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-05",
-      "count": 5,
+      "count": 6,
       "path": "archive/2026-12-05.json"
     },
     {
@@ -1349,16 +1349,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-04T06:15:58.010Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 50,
-      "revisions": 0,
-      "total": 1034,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-04T08:18:51.823Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1426,6 +1416,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 1040,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-04T22:15:28.506Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1041,
       "failed_sources": []
     }
   ]

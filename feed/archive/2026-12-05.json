@@ -91,6 +91,24 @@
       "changed_at": "2026-12-04T18:16:38.116Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-f2cef3cdd1efe5a09058d2903685962cd25edfb185f035123852e87d01caa0c0",
+      "source_id": "fed-press",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "topic": "economy",
+      "publisher": "Federal Reserve Board",
+      "published_at": "2026-12-04T21:30:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 4 Dec 2026 21:30:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "政策声明、监管措施与经济预测各有范围；发布时间不是统计期，预测不是承诺。",
+      "first_seen_at": "2026-12-04T22:15:28.506Z",
+      "changed_at": "2026-12-04T22:15:28.506Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
