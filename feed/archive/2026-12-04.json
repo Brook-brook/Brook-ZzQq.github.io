@@ -1081,6 +1081,24 @@
       "changed_at": "2026-12-04T06:15:58.010Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-ca515f39fa0205db9b2a68b49a20065ac2889f60d5df2b41423ae5ec5632e8c4",
+      "source_id": "un-news",
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-04T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-04T12:13:56.232Z",
+      "changed_at": "2026-12-04T12:13:56.232Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }

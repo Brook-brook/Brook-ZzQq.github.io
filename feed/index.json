@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-04T10:11:34.077Z",
+  "attempted_at": "2026-12-04T12:13:56.232Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-04T10:11:34.077Z",
-  "total": 1034,
+  "last_complete_at": "2026-12-04T12:13:56.232Z",
+  "total": 1035,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-04T10:11:34.077Z",
-      "last_success_at": "2026-12-04T10:11:34.077Z",
+      "attempted_at": "2026-12-04T12:13:56.232Z",
+      "last_success_at": "2026-12-04T12:13:56.232Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T10:11:34.077Z",
-      "last_success_at": "2026-12-04T10:11:34.077Z",
+      "attempted_at": "2026-12-04T12:13:56.232Z",
+      "last_success_at": "2026-12-04T12:13:56.232Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T10:11:34.077Z",
-      "last_success_at": "2026-12-04T10:11:34.077Z",
+      "attempted_at": "2026-12-04T12:13:56.232Z",
+      "last_success_at": "2026-12-04T12:13:56.232Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-04T10:11:34.077Z",
-      "last_success_at": "2026-12-04T10:11:34.077Z",
+      "attempted_at": "2026-12-04T12:13:56.232Z",
+      "last_success_at": "2026-12-04T12:13:56.232Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T10:11:34.077Z",
-      "last_success_at": "2026-12-04T10:11:34.077Z",
+      "attempted_at": "2026-12-04T12:13:56.232Z",
+      "last_success_at": "2026-12-04T12:13:56.232Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796378888-gzip\"",
-      "last_modified": "Fri, 04 Dec 2026 10:08:08 GMT",
+      "etag": "\"1796386354-gzip\"",
+      "last_modified": "Fri, 04 Dec 2026 12:12:34 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T10:11:34.077Z",
-      "last_success_at": "2026-12-04T10:11:34.077Z",
+      "attempted_at": "2026-12-04T12:13:56.232Z",
+      "last_success_at": "2026-12-04T12:13:56.232Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAWMTVKYY\"",
+      "etag": "\"KXHAAFNCIALZYXWXY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T10:11:34.077Z",
-      "last_success_at": "2026-12-04T10:11:34.077Z",
+      "attempted_at": "2026-12-04T12:13:56.232Z",
+      "last_success_at": "2026-12-04T12:13:56.232Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-ca515f39fa0205db9b2a68b49a20065ac2889f60d5df2b41423ae5ec5632e8c4",
+      "source_id": "un-news",
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-04T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-04T12:13:56.232Z",
+      "changed_at": "2026-12-04T12:13:56.232Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-087df1c4a874ab49fb675d08ba3895542310ffab42ce836e753953a2f930b6c1",
       "source_id": "arxiv-ai",
@@ -1220,30 +1238,12 @@
       "changed_at": "2026-12-03T16:18:54.364Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-fe4bf1edd9d726497f88651e20d486242edd2fc321088ee44db3310562a0cb51",
-      "source_id": "bis-press",
-      "title": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
-      "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
-      "topic": "economy",
-      "publisher": "Bank for International Settlements",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "2026-12-03T00:00:00Z",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "机构发布与研究推断需分别阅读；不表示对市场走势的确定预测。",
-      "first_seen_at": "2026-12-03T16:18:54.364Z",
-      "changed_at": "2026-12-03T16:18:54.364Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-04",
-      "count": 60,
+      "count": 61,
       "path": "archive/2026-12-04.json"
     },
     {
@@ -1344,16 +1344,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-03T20:15:31.902Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 1,
-      "revisions": 0,
-      "total": 981,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-03T22:20:55.909Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1421,6 +1411,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 1034,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-04T12:13:56.232Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1035,
       "failed_sources": []
     }
   ]
