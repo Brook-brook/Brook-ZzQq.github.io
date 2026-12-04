@@ -460,6 +460,16 @@
       "revisions": 0,
       "total": 1035,
       "failed_sources": []
+    },
+    {
+      "at": "2026-12-04T16:17:40.278Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 4,
+      "revisions": 0,
+      "total": 1039,
+      "failed_sources": []
     }
   ]
 }
