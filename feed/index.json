@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-04T02:13:50.523Z",
+  "attempted_at": "2026-12-04T04:19:59.230Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-04T02:13:50.523Z",
-  "total": 982,
+  "last_complete_at": "2026-12-04T04:19:59.230Z",
+  "total": 984,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-04T02:13:50.523Z",
-      "last_success_at": "2026-12-04T02:13:50.523Z",
+      "attempted_at": "2026-12-04T04:19:59.230Z",
+      "last_success_at": "2026-12-04T04:19:59.230Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T02:13:50.523Z",
-      "last_success_at": "2026-12-04T02:13:50.523Z",
+      "attempted_at": "2026-12-04T04:19:59.230Z",
+      "last_success_at": "2026-12-04T04:19:59.230Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T02:13:50.523Z",
-      "last_success_at": "2026-12-04T02:13:50.523Z",
+      "attempted_at": "2026-12-04T04:19:59.230Z",
+      "last_success_at": "2026-12-04T04:19:59.230Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-04T02:13:50.523Z",
-      "last_success_at": "2026-12-04T02:13:50.523Z",
+      "attempted_at": "2026-12-04T04:19:59.230Z",
+      "last_success_at": "2026-12-04T04:19:59.230Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,8 +104,8 @@
         "bis.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-04T02:13:50.523Z",
-      "last_success_at": "2026-12-04T02:13:50.523Z",
+      "attempted_at": "2026-12-04T04:19:59.230Z",
+      "last_success_at": "2026-12-04T04:19:59.230Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T02:13:50.523Z",
-      "last_success_at": "2026-12-04T02:13:50.523Z",
+      "attempted_at": "2026-12-04T04:19:59.230Z",
+      "last_success_at": "2026-12-04T04:19:59.230Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAXKLUVYY\"",
+      "etag": "\"KXHAAFNCIASRXPTYY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T02:13:50.523Z",
-      "last_success_at": "2026-12-04T02:13:50.523Z",
+      "attempted_at": "2026-12-04T04:19:59.230Z",
+      "last_success_at": "2026-12-04T04:19:59.230Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,42 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-c407694386756bfec820dd3b3ff1aa67759c49bcab570807215185c8897388d8",
+      "source_id": "un-news",
+      "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-04T04:19:59.230Z",
+      "changed_at": "2026-12-04T04:19:59.230Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-da009c8d7696511a423652ea632fc0df3bceef644b1da878897c557f9b3eb2f4",
+      "source_id": "un-news",
+      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-04T04:19:59.230Z",
+      "changed_at": "2026-12-04T04:19:59.230Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3",
       "source_id": "hf-blog",
@@ -1212,48 +1248,12 @@
       "changed_at": "2026-12-03T06:15:45.600Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-dd1c658d301958ebf55965b449c74b50c222b8996e55d1b7131440390eaf8ad5",
-      "source_id": "arxiv-ai",
-      "title": "AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning",
-      "url": "https://arxiv.org/abs/2612.03221",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-03T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 03 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-03T06:15:45.600Z",
-      "changed_at": "2026-12-03T06:15:45.600Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-f2bd9a461633128b9879b7c802002ec618eb0d6129fc43dbb66893b9212318bb",
-      "source_id": "arxiv-ai",
-      "title": "Multimodal AI Detection In Two Words",
-      "url": "https://arxiv.org/abs/2612.02621",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-03T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 03 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-03T06:15:45.600Z",
-      "changed_at": "2026-12-03T06:15:45.600Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-04",
-      "count": 8,
+      "count": 10,
       "path": "archive/2026-12-04.json"
     },
     {
@@ -1354,16 +1354,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-03T12:18:34.960Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 971,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-03T14:13:12.692Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1431,6 +1421,16 @@
       "additions": 1,
       "revisions": 0,
       "total": 982,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-04T04:19:59.230Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 2,
+      "revisions": 0,
+      "total": 984,
       "failed_sources": []
     }
   ]

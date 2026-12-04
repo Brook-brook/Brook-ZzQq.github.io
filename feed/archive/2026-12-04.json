@@ -145,6 +145,42 @@
       "changed_at": "2026-12-04T02:13:50.523Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-c407694386756bfec820dd3b3ff1aa67759c49bcab570807215185c8897388d8",
+      "source_id": "un-news",
+      "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-04T04:19:59.230Z",
+      "changed_at": "2026-12-04T04:19:59.230Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-da009c8d7696511a423652ea632fc0df3bceef644b1da878897c557f9b3eb2f4",
+      "source_id": "un-news",
+      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-04T04:19:59.230Z",
+      "changed_at": "2026-12-04T04:19:59.230Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
