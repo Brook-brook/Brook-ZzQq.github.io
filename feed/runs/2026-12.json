@@ -600,6 +600,21 @@
       "revisions": 0,
       "total": 1044,
       "failed_sources": []
+    },
+    {
+      "at": "2026-12-05T20:12:23.374Z",
+      "status": "partial",
+      "sources_ok": 6,
+      "sources_total": 7,
+      "additions": 0,
+      "revisions": 0,
+      "total": 1044,
+      "failed_sources": [
+        {
+          "id": "fed-press",
+          "error": "http_404"
+        }
+      ]
     }
   ]
 }
