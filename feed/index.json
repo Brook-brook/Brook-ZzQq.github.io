@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-04T22:15:28.506Z",
+  "attempted_at": "2026-12-05T00:20:17.333Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-04T22:15:28.506Z",
-  "total": 1041,
+  "last_complete_at": "2026-12-05T00:20:17.333Z",
+  "total": 1042,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-04T22:15:28.506Z",
-      "last_success_at": "2026-12-04T22:15:28.506Z",
+      "attempted_at": "2026-12-05T00:20:17.333Z",
+      "last_success_at": "2026-12-05T00:20:17.333Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T22:15:28.506Z",
-      "last_success_at": "2026-12-04T22:15:28.506Z",
+      "attempted_at": "2026-12-05T00:20:17.333Z",
+      "last_success_at": "2026-12-05T00:20:17.333Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T22:15:28.506Z",
-      "last_success_at": "2026-12-04T22:15:28.506Z",
+      "attempted_at": "2026-12-05T00:20:17.333Z",
+      "last_success_at": "2026-12-05T00:20:17.333Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -81,9 +81,9 @@
         "www.federalreserve.gov",
         "federalreserve.gov"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-04T22:15:28.506Z",
-      "last_success_at": "2026-12-04T22:15:28.506Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-05T00:20:17.333Z",
+      "last_success_at": "2026-12-05T00:20:17.333Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T22:15:28.506Z",
-      "last_success_at": "2026-12-04T22:15:28.506Z",
+      "attempted_at": "2026-12-05T00:20:17.333Z",
+      "last_success_at": "2026-12-05T00:20:17.333Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796405634-gzip\"",
-      "last_modified": "Fri, 04 Dec 2026 17:33:54 GMT",
+      "etag": "\"1796424110-gzip\"",
+      "last_modified": "Fri, 04 Dec 2026 22:41:50 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T22:15:28.506Z",
-      "last_success_at": "2026-12-04T22:15:28.506Z",
+      "attempted_at": "2026-12-05T00:20:17.333Z",
+      "last_success_at": "2026-12-05T00:20:17.333Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAMVMNUWY\"",
+      "etag": "\"KXHAAFNCIAXVVSQWY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-04T22:15:28.506Z",
-      "last_success_at": "2026-12-04T22:15:28.506Z",
+      "attempted_at": "2026-12-05T00:20:17.333Z",
+      "last_success_at": "2026-12-05T00:20:17.333Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
+      "source_id": "openai-news",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-05T00:20:17.333Z",
+      "changed_at": "2026-12-05T00:20:17.333Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-f2cef3cdd1efe5a09058d2903685962cd25edfb185f035123852e87d01caa0c0",
       "source_id": "fed-press",
@@ -1220,30 +1238,12 @@
       "changed_at": "2026-12-04T04:19:59.230Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3",
-      "source_id": "hf-blog",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "topic": "ai",
-      "publisher": "Hugging Face / 博客作者",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
-      "first_seen_at": "2026-12-04T02:13:50.523Z",
-      "changed_at": "2026-12-04T02:13:50.523Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-05",
-      "count": 6,
+      "count": 7,
       "path": "archive/2026-12-05.json"
     },
     {
@@ -1349,16 +1349,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-04T08:18:51.823Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1034,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-04T10:11:34.077Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1426,6 +1416,16 @@
       "additions": 1,
       "revisions": 0,
       "total": 1041,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-05T00:20:17.333Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1042,
       "failed_sources": []
     }
   ]

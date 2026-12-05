@@ -109,6 +109,24 @@
       "changed_at": "2026-12-04T22:15:28.506Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
+      "source_id": "openai-news",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-05T00:20:17.333Z",
+      "changed_at": "2026-12-05T00:20:17.333Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
