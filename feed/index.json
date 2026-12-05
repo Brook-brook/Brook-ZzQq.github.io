@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-05T06:14:45.338Z",
+  "attempted_at": "2026-12-05T08:16:52.226Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-05T06:14:45.338Z",
-  "total": 1042,
+  "last_complete_at": "2026-12-05T08:16:52.226Z",
+  "total": 1043,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -16,9 +16,9 @@
         "arxiv.org",
         "www.arxiv.org"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-05T06:14:45.338Z",
-      "last_success_at": "2026-12-05T06:14:45.338Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-05T08:16:52.226Z",
+      "last_success_at": "2026-12-05T08:16:52.226Z",
       "accepted": 0,
       "invalid": 0,
       "limited": false,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-05T06:14:45.338Z",
-      "last_success_at": "2026-12-05T06:14:45.338Z",
+      "attempted_at": "2026-12-05T08:16:52.226Z",
+      "last_success_at": "2026-12-05T08:16:52.226Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-05T06:14:45.338Z",
-      "last_success_at": "2026-12-05T06:14:45.338Z",
+      "attempted_at": "2026-12-05T08:16:52.226Z",
+      "last_success_at": "2026-12-05T08:16:52.226Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-05T06:14:45.338Z",
-      "last_success_at": "2026-12-05T06:14:45.338Z",
+      "attempted_at": "2026-12-05T08:16:52.226Z",
+      "last_success_at": "2026-12-05T08:16:52.226Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -103,9 +103,9 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-05T06:14:45.338Z",
-      "last_success_at": "2026-12-05T06:14:45.338Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-05T08:16:52.226Z",
+      "last_success_at": "2026-12-05T08:16:52.226Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-05T06:14:45.338Z",
-      "last_success_at": "2026-12-05T06:14:45.338Z",
+      "attempted_at": "2026-12-05T08:16:52.226Z",
+      "last_success_at": "2026-12-05T08:16:52.226Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIANXWPZVY\"",
+      "etag": "\"KXHAAFNCIAPSNVWVY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-05T06:14:45.338Z",
-      "last_success_at": "2026-12-05T06:14:45.338Z",
+      "attempted_at": "2026-12-05T08:16:52.226Z",
+      "last_success_at": "2026-12-05T08:16:52.226Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-7c3c5ede1684bc66f98579fb26953924f486c4e439f19ddd8ee8c1a7ee6e9dc9",
+      "source_id": "un-news",
+      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-04T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-05T08:16:52.226Z",
+      "changed_at": "2026-12-05T08:16:52.226Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
       "source_id": "openai-news",
@@ -1220,30 +1238,12 @@
       "changed_at": "2026-12-04T04:19:59.230Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-da009c8d7696511a423652ea632fc0df3bceef644b1da878897c557f9b3eb2f4",
-      "source_id": "un-news",
-      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-03T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 03 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-04T04:19:59.230Z",
-      "changed_at": "2026-12-04T04:19:59.230Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-05",
-      "count": 7,
+      "count": 8,
       "path": "archive/2026-12-05.json"
     },
     {
@@ -1349,16 +1349,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-04T16:17:40.278Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 4,
-      "revisions": 0,
-      "total": 1039,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-04T18:16:38.116Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1426,6 +1416,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 1042,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-05T08:16:52.226Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1043,
       "failed_sources": []
     }
   ]
