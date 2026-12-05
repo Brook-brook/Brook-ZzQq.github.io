@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-05T00:20:17.333Z",
+  "attempted_at": "2026-12-05T02:20:11.060Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-05T00:20:17.333Z",
+  "last_complete_at": "2026-12-05T02:20:11.060Z",
   "total": 1042,
   "sources": [
     {
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-05T00:20:17.333Z",
-      "last_success_at": "2026-12-05T00:20:17.333Z",
+      "attempted_at": "2026-12-05T02:20:11.060Z",
+      "last_success_at": "2026-12-05T02:20:11.060Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-05T00:20:17.333Z",
-      "last_success_at": "2026-12-05T00:20:17.333Z",
+      "attempted_at": "2026-12-05T02:20:11.060Z",
+      "last_success_at": "2026-12-05T02:20:11.060Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-05T00:20:17.333Z",
-      "last_success_at": "2026-12-05T00:20:17.333Z",
+      "attempted_at": "2026-12-05T02:20:11.060Z",
+      "last_success_at": "2026-12-05T02:20:11.060Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-05T00:20:17.333Z",
-      "last_success_at": "2026-12-05T00:20:17.333Z",
+      "attempted_at": "2026-12-05T02:20:11.060Z",
+      "last_success_at": "2026-12-05T02:20:11.060Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -103,9 +103,9 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-05T00:20:17.333Z",
-      "last_success_at": "2026-12-05T00:20:17.333Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-05T02:20:11.060Z",
+      "last_success_at": "2026-12-05T02:20:11.060Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-05T00:20:17.333Z",
-      "last_success_at": "2026-12-05T00:20:17.333Z",
+      "attempted_at": "2026-12-05T02:20:11.060Z",
+      "last_success_at": "2026-12-05T02:20:11.060Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAXVVSQWY\"",
+      "etag": "\"KXHAAFNCIAWUPNNWY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-05T00:20:17.333Z",
-      "last_success_at": "2026-12-05T00:20:17.333Z",
+      "attempted_at": "2026-12-05T02:20:11.060Z",
+      "last_success_at": "2026-12-05T02:20:11.060Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -1349,16 +1349,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-04T10:11:34.077Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1034,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-04T12:13:56.232Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1424,6 +1414,16 @@
       "sources_ok": 7,
       "sources_total": 7,
       "additions": 1,
+      "revisions": 0,
+      "total": 1042,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-05T02:20:11.060Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 0,
       "revisions": 0,
       "total": 1042,
       "failed_sources": []
