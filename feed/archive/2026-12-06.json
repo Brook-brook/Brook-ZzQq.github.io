@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "records": [
+    {
+      "id": "n-4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
+      "source_id": "openai-news",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-05T09:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-05T18:11:12.812Z",
+      "changed_at": "2026-12-05T18:11:12.812Z",
+      "revision_count": 0,
+      "previous_versions": []
+    }
+  ]
+}
