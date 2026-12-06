@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-06T20:11:10.488Z",
+  "attempted_at": "2026-12-06T22:14:18.848Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-06T20:11:10.488Z",
-  "total": 1047,
+  "last_complete_at": "2026-12-06T22:14:18.848Z",
+  "total": 1048,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-06T20:11:10.488Z",
-      "last_success_at": "2026-12-06T20:11:10.488Z",
+      "attempted_at": "2026-12-06T22:14:18.848Z",
+      "last_success_at": "2026-12-06T22:14:18.848Z",
       "accepted": 0,
       "invalid": 0,
       "limited": false,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-06T20:11:10.488Z",
-      "last_success_at": "2026-12-06T20:11:10.488Z",
+      "attempted_at": "2026-12-06T22:14:18.848Z",
+      "last_success_at": "2026-12-06T22:14:18.848Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-06T20:11:10.488Z",
-      "last_success_at": "2026-12-06T20:11:10.488Z",
+      "attempted_at": "2026-12-06T22:14:18.848Z",
+      "last_success_at": "2026-12-06T22:14:18.848Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-06T20:11:10.488Z",
-      "last_success_at": "2026-12-06T20:11:10.488Z",
+      "attempted_at": "2026-12-06T22:14:18.848Z",
+      "last_success_at": "2026-12-06T22:14:18.848Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,8 +104,8 @@
         "bis.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-06T20:11:10.488Z",
-      "last_success_at": "2026-12-06T20:11:10.488Z",
+      "attempted_at": "2026-12-06T22:14:18.848Z",
+      "last_success_at": "2026-12-06T22:14:18.848Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-06T20:11:10.488Z",
-      "last_success_at": "2026-12-06T20:11:10.488Z",
+      "attempted_at": "2026-12-06T22:14:18.848Z",
+      "last_success_at": "2026-12-06T22:14:18.848Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAOXPZOTY\"",
+      "etag": "\"KXHAAFNCIASZWNMTY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-06T20:11:10.488Z",
-      "last_success_at": "2026-12-06T20:11:10.488Z",
+      "attempted_at": "2026-12-06T22:14:18.848Z",
+      "last_success_at": "2026-12-06T22:14:18.848Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-b55a68814c7f21a954f51e1e64cc808f26d2a37fa85fba89c751b7b1d62d1216",
+      "source_id": "un-news",
+      "title": "Deadly fighting derails Ebola response in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-06T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-06T22:14:18.848Z",
+      "changed_at": "2026-12-06T22:14:18.848Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-301789a827d8b334fa0f12c9cab4b6abe7938f8fc3ac29803308a93dc0849fdd",
       "source_id": "un-news",
@@ -1220,27 +1238,14 @@
       "changed_at": "2026-12-04T06:15:58.010Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-f8fff3515e78af2f11798a486b6bff3b9994b3db3815576cd06351d5ea23a2d6",
-      "source_id": "arxiv-ai",
-      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-      "url": "https://arxiv.org/abs/2612.04874",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-04T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Fri, 04 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-04T06:15:58.010Z",
-      "changed_at": "2026-12-04T06:15:58.010Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
+    {
+      "date": "2026-12-07",
+      "count": 1,
+      "path": "archive/2026-12-07.json"
+    },
     {
       "date": "2026-12-06",
       "count": 4,
@@ -1354,16 +1359,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-06T06:13:03.078Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1044,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-06T08:16:41.389Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1436,6 +1431,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 1047,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-06T22:14:18.848Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1048,
       "failed_sources": []
     }
   ]

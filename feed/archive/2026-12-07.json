@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "records": [
+    {
+      "id": "n-b55a68814c7f21a954f51e1e64cc808f26d2a37fa85fba89c751b7b1d62d1216",
+      "source_id": "un-news",
+      "title": "Deadly fighting derails Ebola response in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-06T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-06T22:14:18.848Z",
+      "changed_at": "2026-12-06T22:14:18.848Z",
+      "revision_count": 0,
+      "previous_versions": []
+    }
+  ]
+}
