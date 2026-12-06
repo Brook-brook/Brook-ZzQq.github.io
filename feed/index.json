@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-06T04:13:48.837Z",
+  "attempted_at": "2026-12-06T06:13:03.078Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-06T04:13:48.837Z",
+  "last_complete_at": "2026-12-06T06:13:03.078Z",
   "total": 1044,
   "sources": [
     {
@@ -16,13 +16,13 @@
         "arxiv.org",
         "www.arxiv.org"
       ],
-      "status": "not_modified",
-      "attempted_at": "2026-12-06T04:13:48.837Z",
-      "last_success_at": "2026-12-06T04:13:48.837Z",
+      "status": "ok",
+      "attempted_at": "2026-12-06T06:13:03.078Z",
+      "last_success_at": "2026-12-06T06:13:03.078Z",
       "accepted": 0,
       "invalid": 0,
       "limited": false,
-      "etag": "900701c5282003eaf456684ab3ad2b3198ce8725e21d58ac03f6604e39c70097",
+      "etag": "dda50aad10ef4bd5caac8124e17e88b96a0274f1350acbae1ee4ea4befb92eb4",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-06T04:13:48.837Z",
-      "last_success_at": "2026-12-06T04:13:48.837Z",
+      "attempted_at": "2026-12-06T06:13:03.078Z",
+      "last_success_at": "2026-12-06T06:13:03.078Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-06T04:13:48.837Z",
-      "last_success_at": "2026-12-06T04:13:48.837Z",
+      "attempted_at": "2026-12-06T06:13:03.078Z",
+      "last_success_at": "2026-12-06T06:13:03.078Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-06T04:13:48.837Z",
-      "last_success_at": "2026-12-06T04:13:48.837Z",
+      "attempted_at": "2026-12-06T06:13:03.078Z",
+      "last_success_at": "2026-12-06T06:13:03.078Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -103,14 +103,14 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "not_modified",
-      "attempted_at": "2026-12-06T04:13:48.837Z",
-      "last_success_at": "2026-12-06T04:13:48.837Z",
+      "status": "ok",
+      "attempted_at": "2026-12-06T06:13:03.078Z",
+      "last_success_at": "2026-12-06T06:13:03.078Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796476990-gzip\"",
-      "last_modified": "Sat, 05 Dec 2026 13:23:10 GMT",
+      "etag": "\"1796426162-gzip\"",
+      "last_modified": "Fri, 04 Dec 2026 23:16:02 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-06T04:13:48.837Z",
-      "last_success_at": "2026-12-06T04:13:48.837Z",
+      "attempted_at": "2026-12-06T06:13:03.078Z",
+      "last_success_at": "2026-12-06T06:13:03.078Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIARTSUQUY\"",
+      "etag": "\"KXHAAFNCIAQZRVOUY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-06T04:13:48.837Z",
-      "last_success_at": "2026-12-06T04:13:48.837Z",
+      "attempted_at": "2026-12-06T06:13:03.078Z",
+      "last_success_at": "2026-12-06T06:13:03.078Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -1354,16 +1354,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-05T14:14:46.925Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1043,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-05T16:16:08.023Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1430,6 +1420,16 @@
     },
     {
       "at": "2026-12-06T04:13:48.837Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 0,
+      "revisions": 0,
+      "total": 1044,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-06T06:13:03.078Z",
       "status": "ok",
       "sources_ok": 7,
       "sources_total": 7,
