@@ -919,6 +919,42 @@
       "changed_at": "2026-12-07T06:11:28.648Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-cec12e0e8049c5d18b5b26db32d213ff7173f08377bb6ef0be152a18dccbea63",
+      "source_id": "un-news",
+      "title": "Malawi: From surviving child marriage to running a business",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168939",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-06T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-07T10:17:23.958Z",
+      "changed_at": "2026-12-07T10:17:23.958Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-04f994ef07f07aa30702dba392a913f8c47f5a4f315659d1cd027832d663b02e",
+      "source_id": "un-news",
+      "title": "When harmony crosses borders",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-06T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-07T10:17:23.958Z",
+      "changed_at": "2026-12-07T10:17:23.958Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
