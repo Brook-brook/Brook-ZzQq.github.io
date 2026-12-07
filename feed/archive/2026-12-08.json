@@ -55,6 +55,24 @@
       "changed_at": "2026-12-07T16:13:46.965Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695",
+      "source_id": "hf-blog",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-07T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-07T18:18:04.323Z",
+      "changed_at": "2026-12-07T18:18:04.323Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }

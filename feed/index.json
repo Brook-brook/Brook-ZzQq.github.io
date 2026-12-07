@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-07T16:13:46.965Z",
+  "attempted_at": "2026-12-07T18:18:04.323Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-07T12:14:33.740Z",
-  "total": 1105,
+  "last_complete_at": "2026-12-07T18:18:04.323Z",
+  "total": 1106,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-07T16:13:46.965Z",
-      "last_success_at": "2026-12-07T16:13:46.965Z",
+      "attempted_at": "2026-12-07T18:18:04.323Z",
+      "last_success_at": "2026-12-07T18:18:04.323Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T16:13:46.965Z",
-      "last_success_at": "2026-12-07T16:13:46.965Z",
+      "attempted_at": "2026-12-07T18:18:04.323Z",
+      "last_success_at": "2026-12-07T18:18:04.323Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -59,16 +59,16 @@
       "article_hosts": [
         "huggingface.co"
       ],
-      "status": "error",
-      "attempted_at": "2026-12-07T16:13:46.965Z",
-      "last_success_at": "2026-12-07T12:14:33.740Z",
+      "status": "ok",
+      "attempted_at": "2026-12-07T18:18:04.323Z",
+      "last_success_at": "2026-12-07T18:18:04.323Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"430e4-vG2SBhQE5uJ3a8bpagxU+kSTGQo\"",
+      "etag": "W/\"431f9-IIAaYKHOpI2qdSDrOiEEEbGJUUk\"",
       "last_modified": "",
-      "error": "http_429",
-      "retry_after": "2026-12-07T16:14:32.581Z"
+      "error": null,
+      "retry_after": null
     },
     {
       "id": "fed-press",
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-07T16:13:46.965Z",
-      "last_success_at": "2026-12-07T16:13:46.965Z",
+      "attempted_at": "2026-12-07T18:18:04.323Z",
+      "last_success_at": "2026-12-07T18:18:04.323Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T16:13:46.965Z",
-      "last_success_at": "2026-12-07T16:13:46.965Z",
+      "attempted_at": "2026-12-07T18:18:04.323Z",
+      "last_success_at": "2026-12-07T18:18:04.323Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796656517-gzip\"",
-      "last_modified": "Mon, 07 Dec 2026 15:15:17 GMT",
+      "etag": "\"1796656577-gzip\"",
+      "last_modified": "Mon, 07 Dec 2026 15:16:17 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T16:13:46.965Z",
-      "last_success_at": "2026-12-07T16:13:46.965Z",
+      "attempted_at": "2026-12-07T18:18:04.323Z",
+      "last_success_at": "2026-12-07T18:18:04.323Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAWNVURRY\"",
+      "etag": "\"KXHAAFNCIAVZYLPRY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T16:13:46.965Z",
-      "last_success_at": "2026-12-07T16:13:46.965Z",
+      "attempted_at": "2026-12-07T18:18:04.323Z",
+      "last_success_at": "2026-12-07T18:18:04.323Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695",
+      "source_id": "hf-blog",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-07T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-07T18:18:04.323Z",
+      "changed_at": "2026-12-07T18:18:04.323Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-17a47b5d971815f2af4a675df4ec71c3764ea670d34db9efe7b1c00f581618f0",
       "source_id": "un-news",
@@ -1240,30 +1258,12 @@
       "changed_at": "2026-12-07T06:11:28.648Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-b55a68814c7f21a954f51e1e64cc808f26d2a37fa85fba89c751b7b1d62d1216",
-      "source_id": "un-news",
-      "title": "Deadly fighting derails Ebola response in DR Congo",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-06T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Sun, 06 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-06T22:14:18.848Z",
-      "changed_at": "2026-12-06T22:14:18.848Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-08",
-      "count": 3,
+      "count": 4,
       "path": "archive/2026-12-08.json"
     },
     {
@@ -1384,16 +1384,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-07T02:20:10.613Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1048,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-07T04:16:27.002Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1472,6 +1462,16 @@
           "error": "http_429"
         }
       ]
+    },
+    {
+      "at": "2026-12-07T18:18:04.323Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1106,
+      "failed_sources": []
     }
   ]
 }

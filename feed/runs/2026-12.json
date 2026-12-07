@@ -850,6 +850,16 @@
           "error": "http_429"
         }
       ]
+    },
+    {
+      "at": "2026-12-07T18:18:04.323Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1106,
+      "failed_sources": []
     }
   ]
 }
