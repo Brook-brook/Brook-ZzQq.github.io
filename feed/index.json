@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-07T14:19:14.393Z",
+  "attempted_at": "2026-12-07T16:13:46.965Z",
   "interval_minutes": 120,
   "last_complete_at": "2026-12-07T12:14:33.740Z",
-  "total": 1102,
+  "total": 1105,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-07T14:19:14.393Z",
-      "last_success_at": "2026-12-07T14:19:14.393Z",
+      "attempted_at": "2026-12-07T16:13:46.965Z",
+      "last_success_at": "2026-12-07T16:13:46.965Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T14:19:14.393Z",
-      "last_success_at": "2026-12-07T14:19:14.393Z",
+      "attempted_at": "2026-12-07T16:13:46.965Z",
+      "last_success_at": "2026-12-07T16:13:46.965Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,7 +60,7 @@
         "huggingface.co"
       ],
       "status": "error",
-      "attempted_at": "2026-12-07T14:19:14.393Z",
+      "attempted_at": "2026-12-07T16:13:46.965Z",
       "last_success_at": "2026-12-07T12:14:33.740Z",
       "accepted": 50,
       "invalid": 0,
@@ -68,7 +68,7 @@
       "etag": "W/\"430e4-vG2SBhQE5uJ3a8bpagxU+kSTGQo\"",
       "last_modified": "",
       "error": "http_429",
-      "retry_after": "2026-12-07T14:19:20.080Z"
+      "retry_after": "2026-12-07T16:14:32.581Z"
     },
     {
       "id": "fed-press",
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-07T14:19:14.393Z",
-      "last_success_at": "2026-12-07T14:19:14.393Z",
+      "attempted_at": "2026-12-07T16:13:46.965Z",
+      "last_success_at": "2026-12-07T16:13:46.965Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T14:19:14.393Z",
-      "last_success_at": "2026-12-07T14:19:14.393Z",
+      "attempted_at": "2026-12-07T16:13:46.965Z",
+      "last_success_at": "2026-12-07T16:13:46.965Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796652302-gzip\"",
-      "last_modified": "Mon, 07 Dec 2026 14:05:02 GMT",
+      "etag": "\"1796656517-gzip\"",
+      "last_modified": "Mon, 07 Dec 2026 15:15:17 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T14:19:14.393Z",
-      "last_success_at": "2026-12-07T14:19:14.393Z",
+      "attempted_at": "2026-12-07T16:13:46.965Z",
+      "last_success_at": "2026-12-07T16:13:46.965Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIATLRMVRY\"",
+      "etag": "\"KXHAAFNCIAWNVURRY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T14:19:14.393Z",
-      "last_success_at": "2026-12-07T14:19:14.393Z",
+      "attempted_at": "2026-12-07T16:13:46.965Z",
+      "last_success_at": "2026-12-07T16:13:46.965Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,88 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-17a47b5d971815f2af4a675df4ec71c3764ea670d34db9efe7b1c00f581618f0",
+      "source_id": "un-news",
+      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-07T16:13:46.965Z",
+      "changed_at": "2026-12-07T16:13:46.965Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-76297b7ba8b5233736ecd4c474b801cdd18289512a22b172950d2a128c0f39e5",
+      "source_id": "un-news",
+      "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-07T16:13:46.965Z",
+      "changed_at": "2026-12-07T16:13:46.965Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-dfc041165ac026e0db49cd09ad8b1302101970806a939693cebebd88c4ab9791",
+      "source_id": "un-news",
+      "title": "Security Council Live: Myanmar crisis in the spotlight",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-07T16:13:46.965Z",
+      "changed_at": "2026-12-07T16:13:46.965Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-301789a827d8b334fa0f12c9cab4b6abe7938f8fc3ac29803308a93dc0849fdd",
+      "source_id": "un-news",
+      "title": "‘Paralysed’ Security Council stalls UN chief selection",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-05T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-06T14:13:33.582Z",
+      "changed_at": "2026-12-07T16:13:46.965Z",
+      "revision_count": 1,
+      "previous_versions": [
+        {
+          "title": "‘Paralysed’ Security Council stalls UN chief election",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+          "published_at": "2026-12-05T12:00:00.000Z",
+          "updated_at": null,
+          "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
+          "date_warning": null,
+          "changed_at": "2026-12-06T14:13:33.582Z"
+        }
+      ]
+    },
     {
       "id": "n-9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1",
       "source_id": "un-news",
@@ -1176,81 +1258,14 @@
       "changed_at": "2026-12-06T22:14:18.848Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-301789a827d8b334fa0f12c9cab4b6abe7938f8fc3ac29803308a93dc0849fdd",
-      "source_id": "un-news",
-      "title": "‘Paralysed’ Security Council stalls UN chief election",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-05T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-06T14:13:33.582Z",
-      "changed_at": "2026-12-06T14:13:33.582Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-41f6a8d9879f7338075230eb71166c0af34cd548abfa493b6fb49af13b15c557",
-      "source_id": "un-news",
-      "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-05T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-06T14:13:33.582Z",
-      "changed_at": "2026-12-06T14:13:33.582Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
-      "source_id": "openai-news",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "topic": "ai",
-      "publisher": "OpenAI",
-      "published_at": "2026-12-05T09:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
-      "first_seen_at": "2026-12-05T18:11:12.812Z",
-      "changed_at": "2026-12-05T18:11:12.812Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-7c3c5ede1684bc66f98579fb26953924f486c4e439f19ddd8ee8c1a7ee6e9dc9",
-      "source_id": "un-news",
-      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-04T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-05T08:16:52.226Z",
-      "changed_at": "2026-12-05T08:16:52.226Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
+    {
+      "date": "2026-12-08",
+      "count": 3,
+      "path": "archive/2026-12-08.json"
+    },
     {
       "date": "2026-12-07",
       "count": 55,
@@ -1369,16 +1384,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-07T00:16:57.975Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1048,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-07T02:20:10.613Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1446,6 +1451,21 @@
       "additions": 1,
       "revisions": 1,
       "total": 1102,
+      "failed_sources": [
+        {
+          "id": "hf-blog",
+          "error": "http_429"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-07T16:13:46.965Z",
+      "status": "partial",
+      "sources_ok": 6,
+      "sources_total": 7,
+      "additions": 3,
+      "revisions": 1,
+      "total": 1105,
       "failed_sources": [
         {
           "id": "hf-blog",

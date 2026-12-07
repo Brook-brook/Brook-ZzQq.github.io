@@ -835,6 +835,21 @@
           "error": "http_429"
         }
       ]
+    },
+    {
+      "at": "2026-12-07T16:13:46.965Z",
+      "status": "partial",
+      "sources_ok": 6,
+      "sources_total": 7,
+      "additions": 3,
+      "revisions": 1,
+      "total": 1105,
+      "failed_sources": [
+        {
+          "id": "hf-blog",
+          "error": "http_429"
+        }
+      ]
     }
   ]
 }

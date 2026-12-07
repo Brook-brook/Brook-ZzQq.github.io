@@ -69,7 +69,7 @@
     {
       "id": "n-301789a827d8b334fa0f12c9cab4b6abe7938f8fc3ac29803308a93dc0849fdd",
       "source_id": "un-news",
-      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "title": "‘Paralysed’ Security Council stalls UN chief selection",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
       "topic": "politics",
       "publisher": "United Nations News",
@@ -80,9 +80,19 @@
       "review_status": "needs_review",
       "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
       "first_seen_at": "2026-12-06T14:13:33.582Z",
-      "changed_at": "2026-12-06T14:13:33.582Z",
-      "revision_count": 0,
-      "previous_versions": []
+      "changed_at": "2026-12-07T16:13:46.965Z",
+      "revision_count": 1,
+      "previous_versions": [
+        {
+          "title": "‘Paralysed’ Security Council stalls UN chief election",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+          "published_at": "2026-12-05T12:00:00.000Z",
+          "updated_at": null,
+          "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
+          "date_warning": null,
+          "changed_at": "2026-12-06T14:13:33.582Z"
+        }
+      ]
     }
   ]
 }
