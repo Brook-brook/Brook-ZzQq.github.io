@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-07T10:17:23.958Z",
+  "attempted_at": "2026-12-07T12:14:33.740Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-07T10:17:23.958Z",
-  "total": 1100,
+  "last_complete_at": "2026-12-07T12:14:33.740Z",
+  "total": 1101,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-07T10:17:23.958Z",
-      "last_success_at": "2026-12-07T10:17:23.958Z",
+      "attempted_at": "2026-12-07T12:14:33.740Z",
+      "last_success_at": "2026-12-07T12:14:33.740Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T10:17:23.958Z",
-      "last_success_at": "2026-12-07T10:17:23.958Z",
+      "attempted_at": "2026-12-07T12:14:33.740Z",
+      "last_success_at": "2026-12-07T12:14:33.740Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T10:17:23.958Z",
-      "last_success_at": "2026-12-07T10:17:23.958Z",
+      "attempted_at": "2026-12-07T12:14:33.740Z",
+      "last_success_at": "2026-12-07T12:14:33.740Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-07T10:17:23.958Z",
-      "last_success_at": "2026-12-07T10:17:23.958Z",
+      "attempted_at": "2026-12-07T12:14:33.740Z",
+      "last_success_at": "2026-12-07T12:14:33.740Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T10:17:23.958Z",
-      "last_success_at": "2026-12-07T10:17:23.958Z",
+      "attempted_at": "2026-12-07T12:14:33.740Z",
+      "last_success_at": "2026-12-07T12:14:33.740Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796638334-gzip\"",
-      "last_modified": "Mon, 07 Dec 2026 10:12:14 GMT",
+      "etag": "\"1796645311-gzip\"",
+      "last_modified": "Mon, 07 Dec 2026 12:08:31 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T10:17:23.958Z",
-      "last_success_at": "2026-12-07T10:17:23.958Z",
+      "attempted_at": "2026-12-07T12:14:33.740Z",
+      "last_success_at": "2026-12-07T12:14:33.740Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIATVUVLSY\"",
+      "etag": "\"KXHAAFNCIALZKQYRY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T10:17:23.958Z",
-      "last_success_at": "2026-12-07T10:17:23.958Z",
+      "attempted_at": "2026-12-07T12:14:33.740Z",
+      "last_success_at": "2026-12-07T12:14:33.740Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-8c24fdf2ca990f1f218153885f4c93155a5cc4a569817f7113d64cb7a78d1e8e",
+      "source_id": "un-news",
+      "title": "Humanitarians seek $37 billion for aid operations in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-07T12:14:33.740Z",
+      "changed_at": "2026-12-07T12:14:33.740Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-04f994ef07f07aa30702dba392a913f8c47f5a4f315659d1cd027832d663b02e",
       "source_id": "un-news",
@@ -1220,30 +1238,12 @@
       "changed_at": "2026-12-05T00:20:17.333Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-f2cef3cdd1efe5a09058d2903685962cd25edfb185f035123852e87d01caa0c0",
-      "source_id": "fed-press",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "topic": "economy",
-      "publisher": "Federal Reserve Board",
-      "published_at": "2026-12-04T21:30:00.000Z",
-      "updated_at": null,
-      "published_raw": "Fri, 4 Dec 2026 21:30:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "政策声明、监管措施与经济预测各有范围；发布时间不是统计期，预测不是承诺。",
-      "first_seen_at": "2026-12-04T22:15:28.506Z",
-      "changed_at": "2026-12-04T22:15:28.506Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-07",
-      "count": 53,
+      "count": 54,
       "path": "archive/2026-12-07.json"
     },
     {
@@ -1359,16 +1359,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-06T20:11:10.488Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1047,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-06T22:14:18.848Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1436,6 +1426,16 @@
       "additions": 2,
       "revisions": 0,
       "total": 1100,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-07T12:14:33.740Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1101,
       "failed_sources": []
     }
   ]
