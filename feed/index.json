@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-07T12:14:33.740Z",
+  "attempted_at": "2026-12-07T14:19:14.393Z",
   "interval_minutes": 120,
   "last_complete_at": "2026-12-07T12:14:33.740Z",
-  "total": 1101,
+  "total": 1102,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-07T12:14:33.740Z",
-      "last_success_at": "2026-12-07T12:14:33.740Z",
+      "attempted_at": "2026-12-07T14:19:14.393Z",
+      "last_success_at": "2026-12-07T14:19:14.393Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T12:14:33.740Z",
-      "last_success_at": "2026-12-07T12:14:33.740Z",
+      "attempted_at": "2026-12-07T14:19:14.393Z",
+      "last_success_at": "2026-12-07T14:19:14.393Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -59,16 +59,16 @@
       "article_hosts": [
         "huggingface.co"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-07T12:14:33.740Z",
+      "status": "error",
+      "attempted_at": "2026-12-07T14:19:14.393Z",
       "last_success_at": "2026-12-07T12:14:33.740Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
       "etag": "W/\"430e4-vG2SBhQE5uJ3a8bpagxU+kSTGQo\"",
       "last_modified": "",
-      "error": null,
-      "retry_after": null
+      "error": "http_429",
+      "retry_after": "2026-12-07T14:19:20.080Z"
     },
     {
       "id": "fed-press",
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-07T12:14:33.740Z",
-      "last_success_at": "2026-12-07T12:14:33.740Z",
+      "attempted_at": "2026-12-07T14:19:14.393Z",
+      "last_success_at": "2026-12-07T14:19:14.393Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T12:14:33.740Z",
-      "last_success_at": "2026-12-07T12:14:33.740Z",
+      "attempted_at": "2026-12-07T14:19:14.393Z",
+      "last_success_at": "2026-12-07T14:19:14.393Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796645311-gzip\"",
-      "last_modified": "Mon, 07 Dec 2026 12:08:31 GMT",
+      "etag": "\"1796652302-gzip\"",
+      "last_modified": "Mon, 07 Dec 2026 14:05:02 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T12:14:33.740Z",
-      "last_success_at": "2026-12-07T12:14:33.740Z",
+      "attempted_at": "2026-12-07T14:19:14.393Z",
+      "last_success_at": "2026-12-07T14:19:14.393Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIALZKQYRY\"",
+      "etag": "\"KXHAAFNCIATLRMVRY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T12:14:33.740Z",
-      "last_success_at": "2026-12-07T12:14:33.740Z",
+      "attempted_at": "2026-12-07T14:19:14.393Z",
+      "last_success_at": "2026-12-07T14:19:14.393Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,52 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1",
+      "source_id": "un-news",
+      "title": "Guterres: International humanitarian law under serious attack worldwide",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-07T14:19:14.393Z",
+      "changed_at": "2026-12-07T14:19:14.393Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-d7de5ed037a4a39a2a093232276d1f294080ab9157080606cdef0dc8e38fc587",
+      "source_id": "un-news",
+      "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-05T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-06T14:13:33.582Z",
+      "changed_at": "2026-12-07T14:19:14.393Z",
+      "revision_count": 1,
+      "previous_versions": [
+        {
+          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+          "published_at": "2026-12-05T12:00:00.000Z",
+          "updated_at": null,
+          "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
+          "date_warning": null,
+          "changed_at": "2026-12-06T14:13:33.582Z"
+        }
+      ]
+    },
     {
       "id": "n-8c24fdf2ca990f1f218153885f4c93155a5cc4a569817f7113d64cb7a78d1e8e",
       "source_id": "un-news",
@@ -1168,24 +1214,6 @@
       "previous_versions": []
     },
     {
-      "id": "n-d7de5ed037a4a39a2a093232276d1f294080ab9157080606cdef0dc8e38fc587",
-      "source_id": "un-news",
-      "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-05T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-06T14:13:33.582Z",
-      "changed_at": "2026-12-06T14:13:33.582Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
       "id": "n-4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
       "source_id": "openai-news",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -1220,30 +1248,12 @@
       "changed_at": "2026-12-05T08:16:52.226Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
-      "source_id": "openai-news",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "topic": "ai",
-      "publisher": "OpenAI",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
-      "first_seen_at": "2026-12-05T00:20:17.333Z",
-      "changed_at": "2026-12-05T00:20:17.333Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-07",
-      "count": 54,
+      "count": 55,
       "path": "archive/2026-12-07.json"
     },
     {
@@ -1359,16 +1369,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-06T22:14:18.848Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 1,
-      "revisions": 0,
-      "total": 1048,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-07T00:16:57.975Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1437,6 +1437,21 @@
       "revisions": 0,
       "total": 1101,
       "failed_sources": []
+    },
+    {
+      "at": "2026-12-07T14:19:14.393Z",
+      "status": "partial",
+      "sources_ok": 6,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 1,
+      "total": 1102,
+      "failed_sources": [
+        {
+          "id": "hf-blog",
+          "error": "http_429"
+        }
+      ]
     }
   ]
 }

@@ -23,7 +23,7 @@
     {
       "id": "n-d7de5ed037a4a39a2a093232276d1f294080ab9157080606cdef0dc8e38fc587",
       "source_id": "un-news",
-      "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+      "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
       "topic": "politics",
       "publisher": "United Nations News",
@@ -34,9 +34,19 @@
       "review_status": "needs_review",
       "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
       "first_seen_at": "2026-12-06T14:13:33.582Z",
-      "changed_at": "2026-12-06T14:13:33.582Z",
-      "revision_count": 0,
-      "previous_versions": []
+      "changed_at": "2026-12-07T14:19:14.393Z",
+      "revision_count": 1,
+      "previous_versions": [
+        {
+          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+          "published_at": "2026-12-05T12:00:00.000Z",
+          "updated_at": null,
+          "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
+          "date_warning": null,
+          "changed_at": "2026-12-06T14:13:33.582Z"
+        }
+      ]
     },
     {
       "id": "n-41f6a8d9879f7338075230eb71166c0af34cd548abfa493b6fb49af13b15c557",

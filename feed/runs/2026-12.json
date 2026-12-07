@@ -820,6 +820,21 @@
       "revisions": 0,
       "total": 1101,
       "failed_sources": []
+    },
+    {
+      "at": "2026-12-07T14:19:14.393Z",
+      "status": "partial",
+      "sources_ok": 6,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 1,
+      "total": 1102,
+      "failed_sources": [
+        {
+          "id": "hf-blog",
+          "error": "http_429"
+        }
+      ]
     }
   ]
 }

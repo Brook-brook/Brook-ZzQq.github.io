@@ -973,6 +973,24 @@
       "changed_at": "2026-12-07T12:14:33.740Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1",
+      "source_id": "un-news",
+      "title": "Guterres: International humanitarian law under serious attack worldwide",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-07T14:19:14.393Z",
+      "changed_at": "2026-12-07T14:19:14.393Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
