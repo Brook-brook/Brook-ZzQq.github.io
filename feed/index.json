@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-07T22:20:39.240Z",
+  "attempted_at": "2026-12-08T00:18:43.174Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-07T22:20:39.240Z",
-  "total": 1108,
+  "last_complete_at": "2026-12-08T00:18:43.174Z",
+  "total": 1109,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-07T22:20:39.240Z",
-      "last_success_at": "2026-12-07T22:20:39.240Z",
+      "attempted_at": "2026-12-08T00:18:43.174Z",
+      "last_success_at": "2026-12-08T00:18:43.174Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T22:20:39.240Z",
-      "last_success_at": "2026-12-07T22:20:39.240Z",
+      "attempted_at": "2026-12-08T00:18:43.174Z",
+      "last_success_at": "2026-12-08T00:18:43.174Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T22:20:39.240Z",
-      "last_success_at": "2026-12-07T22:20:39.240Z",
+      "attempted_at": "2026-12-08T00:18:43.174Z",
+      "last_success_at": "2026-12-08T00:18:43.174Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-07T22:20:39.240Z",
-      "last_success_at": "2026-12-07T22:20:39.240Z",
+      "attempted_at": "2026-12-08T00:18:43.174Z",
+      "last_success_at": "2026-12-08T00:18:43.174Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -103,9 +103,9 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-07T22:20:39.240Z",
-      "last_success_at": "2026-12-07T22:20:39.240Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-08T00:18:43.174Z",
+      "last_success_at": "2026-12-08T00:18:43.174Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T22:20:39.240Z",
-      "last_success_at": "2026-12-07T22:20:39.240Z",
+      "attempted_at": "2026-12-08T00:18:43.174Z",
+      "last_success_at": "2026-12-08T00:18:43.174Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAMTUZYQY\"",
+      "etag": "\"KXHAAFNCIAKRYSWQY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-07T22:20:39.240Z",
-      "last_success_at": "2026-12-07T22:20:39.240Z",
+      "attempted_at": "2026-12-08T00:18:43.174Z",
+      "last_success_at": "2026-12-08T00:18:43.174Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8",
+      "source_id": "un-news",
+      "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-08T00:18:43.174Z",
+      "changed_at": "2026-12-08T00:18:43.174Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-38cd039e41afffb959878f55ff6b87c18cb8c26720c4d3dbef1113a194283ce2",
       "source_id": "un-news",
@@ -1250,30 +1268,12 @@
       "changed_at": "2026-12-07T06:11:28.648Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-dff7648d0c6aa951b9d9c72d0a41de6d0ad8cc4c32dc91bc6c25d3bc51f00bf9",
-      "source_id": "arxiv-ai",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-07T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-07T06:11:28.648Z",
-      "changed_at": "2026-12-07T06:11:28.648Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-08",
-      "count": 6,
+      "count": 7,
       "path": "archive/2026-12-08.json"
     },
     {
@@ -1394,16 +1394,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-07T08:17:52.446Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1098,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-07T10:17:23.958Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1481,6 +1471,16 @@
       "additions": 2,
       "revisions": 1,
       "total": 1108,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-08T00:18:43.174Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1109,
       "failed_sources": []
     }
   ]
