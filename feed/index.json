@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-08T16:13:09.234Z",
+  "attempted_at": "2026-12-08T18:17:51.277Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-08T16:13:09.234Z",
-  "total": 1166,
+  "last_complete_at": "2026-12-08T18:17:51.277Z",
+  "total": 1169,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-08T16:13:09.234Z",
-      "last_success_at": "2026-12-08T16:13:09.234Z",
+      "attempted_at": "2026-12-08T18:17:51.277Z",
+      "last_success_at": "2026-12-08T18:17:51.277Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T16:13:09.234Z",
-      "last_success_at": "2026-12-08T16:13:09.234Z",
+      "attempted_at": "2026-12-08T18:17:51.277Z",
+      "last_success_at": "2026-12-08T18:17:51.277Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T16:13:09.234Z",
-      "last_success_at": "2026-12-08T16:13:09.234Z",
+      "attempted_at": "2026-12-08T18:17:51.277Z",
+      "last_success_at": "2026-12-08T18:17:51.277Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-08T16:13:09.234Z",
-      "last_success_at": "2026-12-08T16:13:09.234Z",
+      "attempted_at": "2026-12-08T18:17:51.277Z",
+      "last_success_at": "2026-12-08T18:17:51.277Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T16:13:09.234Z",
-      "last_success_at": "2026-12-08T16:13:09.234Z",
+      "attempted_at": "2026-12-08T18:17:51.277Z",
+      "last_success_at": "2026-12-08T18:17:51.277Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796746110-gzip\"",
-      "last_modified": "Tue, 08 Dec 2026 16:08:30 GMT",
+      "etag": "\"1796747813-gzip\"",
+      "last_modified": "Tue, 08 Dec 2026 16:36:53 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T16:13:09.234Z",
-      "last_success_at": "2026-12-08T16:13:09.234Z",
+      "attempted_at": "2026-12-08T18:17:51.277Z",
+      "last_success_at": "2026-12-08T18:17:51.277Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAWKNNOPY\"",
+      "etag": "\"KXHAAFNCIASWNSKPY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T16:13:09.234Z",
-      "last_success_at": "2026-12-08T16:13:09.234Z",
+      "attempted_at": "2026-12-08T18:17:51.277Z",
+      "last_success_at": "2026-12-08T18:17:51.277Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,60 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-00964767b1e882f6d9b37187f16f2115781a7c59874d412a26000f98f7dfb66b",
+      "source_id": "un-news",
+      "title": "Nearly 4 million Syrians return home two years after political transition",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-08T18:17:51.277Z",
+      "changed_at": "2026-12-08T18:17:51.277Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-35d3b92583a3663271b28a7c0b5d5981ad6c61fd03c43aec42afc32f724ae853",
+      "source_id": "un-news",
+      "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-08T18:17:51.277Z",
+      "changed_at": "2026-12-08T18:17:51.277Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-55b2edf9c5adc1cd44c7c21f0cc97c3e6590ce70749707a5dfeced002f91de56",
+      "source_id": "un-news",
+      "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-08T18:17:51.277Z",
+      "changed_at": "2026-12-08T18:17:51.277Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-d310a191a4189d7dd48ff345bde7053bc2e1ce947c26e53290b87af214f7b8d4",
       "source_id": "un-news",
@@ -1184,96 +1238,12 @@
       "changed_at": "2026-12-08T08:13:52.118Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-00a659e05951c1042cfb9b8cd8bb10cc0954f451ec903942d77d857e96106d31",
-      "source_id": "arxiv-ai",
-      "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.06827",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 08 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-07T06:11:28.648Z",
-      "changed_at": "2026-12-08T06:16:57.555Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
-          "url": "https://arxiv.org/abs/2612.06827",
-          "published_at": "2026-12-07T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-07T06:11:28.648Z"
-        }
-      ]
-    },
-    {
-      "id": "n-00c24884b557decc34ac77479e1a613773acc0ffacc5ff878ac7c9788a663963",
-      "source_id": "arxiv-ai",
-      "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
-      "url": "https://arxiv.org/abs/2612.06650",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 08 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-07T06:11:28.648Z",
-      "changed_at": "2026-12-08T06:16:57.555Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
-          "url": "https://arxiv.org/abs/2612.06650",
-          "published_at": "2026-12-07T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-07T06:11:28.648Z"
-        }
-      ]
-    },
-    {
-      "id": "n-0451506cb14144d4e5061e25066e4d1ee8c2236d4fccf090c6dd65bfa4a906d1",
-      "source_id": "arxiv-ai",
-      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-      "url": "https://arxiv.org/abs/2612.06945",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 08 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-07T06:11:28.648Z",
-      "changed_at": "2026-12-08T06:16:57.555Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-          "url": "https://arxiv.org/abs/2612.06945",
-          "published_at": "2026-12-07T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-07T06:11:28.648Z"
-        }
-      ]
     }
   ],
   "archives": [
     {
       "date": "2026-12-09",
-      "count": 1,
+      "count": 4,
       "path": "archive/2026-12-09.json"
     },
     {
@@ -1399,16 +1369,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-08T02:17:23.271Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1109,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-08T04:15:38.470Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1476,6 +1436,16 @@
       "additions": 1,
       "revisions": 0,
       "total": 1166,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-08T18:17:51.277Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 3,
+      "revisions": 0,
+      "total": 1169,
       "failed_sources": []
     }
   ]
