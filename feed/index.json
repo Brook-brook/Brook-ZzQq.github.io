@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-08T06:16:57.555Z",
+  "attempted_at": "2026-12-08T08:13:52.118Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-08T06:16:57.555Z",
-  "total": 1109,
+  "last_complete_at": "2026-12-08T08:13:52.118Z",
+  "total": 1110,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -16,9 +16,9 @@
         "arxiv.org",
         "www.arxiv.org"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-08T06:16:57.555Z",
-      "last_success_at": "2026-12-08T06:16:57.555Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-08T08:13:52.118Z",
+      "last_success_at": "2026-12-08T08:13:52.118Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T06:16:57.555Z",
-      "last_success_at": "2026-12-08T06:16:57.555Z",
+      "attempted_at": "2026-12-08T08:13:52.118Z",
+      "last_success_at": "2026-12-08T08:13:52.118Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,12 +60,12 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T06:16:57.555Z",
-      "last_success_at": "2026-12-08T06:16:57.555Z",
+      "attempted_at": "2026-12-08T08:13:52.118Z",
+      "last_success_at": "2026-12-08T08:13:52.118Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"431f9-IIAaYKHOpI2qdSDrOiEEEbGJUUk\"",
+      "etag": "W/\"432fb-GTKn7gzKByyR1XJbvan8OSWoRB8\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-08T06:16:57.555Z",
-      "last_success_at": "2026-12-08T06:16:57.555Z",
+      "attempted_at": "2026-12-08T08:13:52.118Z",
+      "last_success_at": "2026-12-08T08:13:52.118Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -103,14 +103,14 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "not_modified",
-      "attempted_at": "2026-12-08T06:16:57.555Z",
-      "last_success_at": "2026-12-08T06:16:57.555Z",
+      "status": "ok",
+      "attempted_at": "2026-12-08T08:13:52.118Z",
+      "last_success_at": "2026-12-08T08:13:52.118Z",
       "accepted": 4,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796656517-gzip\"",
-      "last_modified": "Mon, 07 Dec 2026 15:15:17 GMT",
+      "etag": "\"1796717297-gzip\"",
+      "last_modified": "Tue, 08 Dec 2026 08:08:17 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T06:16:57.555Z",
-      "last_success_at": "2026-12-08T06:16:57.555Z",
+      "attempted_at": "2026-12-08T08:13:52.118Z",
+      "last_success_at": "2026-12-08T08:13:52.118Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAKWMUPQY\"",
+      "etag": "\"KXHAAFNCIAMNRWMQY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T06:16:57.555Z",
-      "last_success_at": "2026-12-08T06:16:57.555Z",
+      "attempted_at": "2026-12-08T08:13:52.118Z",
+      "last_success_at": "2026-12-08T08:13:52.118Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-21baa3a3dd6fd4ff7e596c62423a06d9cad3fd4a1c25db01d0cd834e26bd4c8b",
+      "source_id": "hf-blog",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-08T08:13:52.118Z",
+      "changed_at": "2026-12-08T08:13:52.118Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-00a659e05951c1042cfb9b8cd8bb10cc0954f451ec903942d77d857e96106d31",
       "source_id": "arxiv-ai",
@@ -1740,40 +1758,12 @@
       "changed_at": "2026-12-07T14:19:14.393Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-d7de5ed037a4a39a2a093232276d1f294080ab9157080606cdef0dc8e38fc587",
-      "source_id": "un-news",
-      "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-05T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-06T14:13:33.582Z",
-      "changed_at": "2026-12-07T14:19:14.393Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
-          "published_at": "2026-12-05T12:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Sat, 05 Dec 2026 12:00:00 +0000",
-          "date_warning": null,
-          "changed_at": "2026-12-06T14:13:33.582Z"
-        }
-      ]
     }
   ],
   "archives": [
     {
       "date": "2026-12-08",
-      "count": 7,
+      "count": 8,
       "path": "archive/2026-12-08.json"
     },
     {
@@ -1894,21 +1884,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-07T16:13:46.965Z",
-      "status": "partial",
-      "sources_ok": 6,
-      "sources_total": 7,
-      "additions": 3,
-      "revisions": 1,
-      "total": 1105,
-      "failed_sources": [
-        {
-          "id": "hf-blog",
-          "error": "http_429"
-        }
-      ]
-    },
-    {
       "at": "2026-12-07T18:18:04.323Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1976,6 +1951,16 @@
       "additions": 0,
       "revisions": 50,
       "total": 1109,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-08T08:13:52.118Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1110,
       "failed_sources": []
     }
   ]

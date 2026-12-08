@@ -137,6 +137,24 @@
       "changed_at": "2026-12-08T00:18:43.174Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-21baa3a3dd6fd4ff7e596c62423a06d9cad3fd4a1c25db01d0cd834e26bd4c8b",
+      "source_id": "hf-blog",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-08T08:13:52.118Z",
+      "changed_at": "2026-12-08T08:13:52.118Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
