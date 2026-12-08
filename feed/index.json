@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-08T12:17:51.646Z",
+  "attempted_at": "2026-12-08T14:14:55.006Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-08T12:17:51.646Z",
-  "total": 1162,
+  "last_complete_at": "2026-12-08T14:14:55.006Z",
+  "total": 1165,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-08T12:17:51.646Z",
-      "last_success_at": "2026-12-08T12:17:51.646Z",
+      "attempted_at": "2026-12-08T14:14:55.006Z",
+      "last_success_at": "2026-12-08T14:14:55.006Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T12:17:51.646Z",
-      "last_success_at": "2026-12-08T12:17:51.646Z",
+      "attempted_at": "2026-12-08T14:14:55.006Z",
+      "last_success_at": "2026-12-08T14:14:55.006Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T12:17:51.646Z",
-      "last_success_at": "2026-12-08T12:17:51.646Z",
+      "attempted_at": "2026-12-08T14:14:55.006Z",
+      "last_success_at": "2026-12-08T14:14:55.006Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-08T12:17:51.646Z",
-      "last_success_at": "2026-12-08T12:17:51.646Z",
+      "attempted_at": "2026-12-08T14:14:55.006Z",
+      "last_success_at": "2026-12-08T14:14:55.006Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T12:17:51.646Z",
-      "last_success_at": "2026-12-08T12:17:51.646Z",
+      "attempted_at": "2026-12-08T14:14:55.006Z",
+      "last_success_at": "2026-12-08T14:14:55.006Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796731794-gzip\"",
-      "last_modified": "Tue, 08 Dec 2026 12:09:54 GMT",
+      "etag": "\"1796738117-gzip\"",
+      "last_modified": "Tue, 08 Dec 2026 13:55:17 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T12:17:51.646Z",
-      "last_success_at": "2026-12-08T12:17:51.646Z",
+      "attempted_at": "2026-12-08T14:14:55.006Z",
+      "last_success_at": "2026-12-08T14:14:55.006Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAYXYOVPY\"",
+      "etag": "\"KXHAAFNCIAYYLMSPY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T12:17:51.646Z",
-      "last_success_at": "2026-12-08T12:17:51.646Z",
+      "attempted_at": "2026-12-08T14:14:55.006Z",
+      "last_success_at": "2026-12-08T14:14:55.006Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,60 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-cbfeb20c7f034accf9f534bce974728fed8ecb084957b85e41f4e83276113f33",
+      "source_id": "un-news",
+      "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-08T14:14:55.006Z",
+      "changed_at": "2026-12-08T14:14:55.006Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-e3925ebaf6463c4a0a1a1f2eb63774b6829b0056cf86861f801762db0bada2af",
+      "source_id": "un-news",
+      "title": "Aiming Higher initiative increases education opportunities for young refugees",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-08T14:14:55.006Z",
+      "changed_at": "2026-12-08T14:14:55.006Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
+      "source_id": "openai-news",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-08T05:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-08T14:14:55.006Z",
+      "changed_at": "2026-12-08T14:14:55.006Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-d55ec1909230416c92677f595586c7d6e8928e160afe03f0de12ddbfbaadc9c1",
       "source_id": "un-news",
@@ -1224,96 +1278,12 @@
           "changed_at": "2026-12-07T06:11:28.648Z"
         }
       ]
-    },
-    {
-      "id": "n-0883d2ff28b187df0a40ddc836dcd215445c0c6be97a3b9069cc75da26f16e35",
-      "source_id": "arxiv-ai",
-      "title": "OwnPI: Your Own Principal Investigator",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 08 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-07T06:11:28.648Z",
-      "changed_at": "2026-12-08T06:16:57.555Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "OwnPI: Your Own Principal Investigator",
-          "url": "https://arxiv.org/abs/2612.06341",
-          "published_at": "2026-12-07T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-07T06:11:28.648Z"
-        }
-      ]
-    },
-    {
-      "id": "n-0d9251c8add1d60a5ccd7d4428ada839294f84918da822a07901f82bae2acb6b",
-      "source_id": "arxiv-ai",
-      "title": "Right Answer, Wrong Chain: Aligning Scientific Inference in Document Visual Question Answering",
-      "url": "https://arxiv.org/abs/2612.07027",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 08 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-07T06:11:28.648Z",
-      "changed_at": "2026-12-08T06:16:57.555Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Right Answer, Wrong Chain: Aligning Scientific Inference in Document Visual Question Answering",
-          "url": "https://arxiv.org/abs/2612.07027",
-          "published_at": "2026-12-07T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-07T06:11:28.648Z"
-        }
-      ]
-    },
-    {
-      "id": "n-1099f92d233c5fe1635cf5f4c95269bac8bbc5eaf82b65c32ec1202b76d5b7e4",
-      "source_id": "arxiv-ai",
-      "title": "Foundation Modeling for Payment Intelligence",
-      "url": "https://arxiv.org/abs/2612.06555",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 08 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-07T06:11:28.648Z",
-      "changed_at": "2026-12-08T06:16:57.555Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Foundation Modeling for Payment Intelligence",
-          "url": "https://arxiv.org/abs/2612.06555",
-          "published_at": "2026-12-07T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-07T06:11:28.648Z"
-        }
-      ]
     }
   ],
   "archives": [
     {
       "date": "2026-12-08",
-      "count": 60,
+      "count": 63,
       "path": "archive/2026-12-08.json"
     },
     {
@@ -1434,16 +1404,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-07T22:20:39.240Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 2,
-      "revisions": 1,
-      "total": 1108,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-08T00:18:43.174Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1511,6 +1471,16 @@
       "additions": 2,
       "revisions": 0,
       "total": 1162,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-08T14:14:55.006Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 3,
+      "revisions": 0,
+      "total": 1165,
       "failed_sources": []
     }
   ]
