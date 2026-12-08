@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-08T10:14:32.524Z",
+  "attempted_at": "2026-12-08T12:17:51.646Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-08T10:14:32.524Z",
-  "total": 1160,
+  "last_complete_at": "2026-12-08T12:17:51.646Z",
+  "total": 1162,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -16,9 +16,9 @@
         "arxiv.org",
         "www.arxiv.org"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-08T10:14:32.524Z",
-      "last_success_at": "2026-12-08T10:14:32.524Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-08T12:17:51.646Z",
+      "last_success_at": "2026-12-08T12:17:51.646Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T10:14:32.524Z",
-      "last_success_at": "2026-12-08T10:14:32.524Z",
+      "attempted_at": "2026-12-08T12:17:51.646Z",
+      "last_success_at": "2026-12-08T12:17:51.646Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T10:14:32.524Z",
-      "last_success_at": "2026-12-08T10:14:32.524Z",
+      "attempted_at": "2026-12-08T12:17:51.646Z",
+      "last_success_at": "2026-12-08T12:17:51.646Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-08T10:14:32.524Z",
-      "last_success_at": "2026-12-08T10:14:32.524Z",
+      "attempted_at": "2026-12-08T12:17:51.646Z",
+      "last_success_at": "2026-12-08T12:17:51.646Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T10:14:32.524Z",
-      "last_success_at": "2026-12-08T10:14:32.524Z",
-      "accepted": 4,
+      "attempted_at": "2026-12-08T12:17:51.646Z",
+      "last_success_at": "2026-12-08T12:17:51.646Z",
+      "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796724303-gzip\"",
-      "last_modified": "Tue, 08 Dec 2026 10:05:03 GMT",
+      "etag": "\"1796731794-gzip\"",
+      "last_modified": "Tue, 08 Dec 2026 12:09:54 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T10:14:32.524Z",
-      "last_success_at": "2026-12-08T10:14:32.524Z",
+      "attempted_at": "2026-12-08T12:17:51.646Z",
+      "last_success_at": "2026-12-08T12:17:51.646Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIASQNQZPY\"",
+      "etag": "\"KXHAAFNCIAYXYOVPY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T10:14:32.524Z",
-      "last_success_at": "2026-12-08T10:14:32.524Z",
+      "attempted_at": "2026-12-08T12:17:51.646Z",
+      "last_success_at": "2026-12-08T12:17:51.646Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,42 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-d55ec1909230416c92677f595586c7d6e8928e160afe03f0de12ddbfbaadc9c1",
+      "source_id": "un-news",
+      "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-08T12:17:51.646Z",
+      "changed_at": "2026-12-08T12:17:51.646Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-a5892a6bb4063495b7e70e68d9c33681aad56a2e98883e59c0a79b45a1504d0b",
+      "source_id": "bis-press",
+      "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
+      "url": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
+      "topic": "economy",
+      "publisher": "Bank for International Settlements",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "2026-12-08T00:00:00Z",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "机构发布与研究推断需分别阅读；不表示对市场走势的确定预测。",
+      "first_seen_at": "2026-12-08T12:17:51.646Z",
+      "changed_at": "2026-12-08T12:17:51.646Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-085c280a65c174f413eee4db6190ebef4ac42bff08cce675753f8be6df4403f3",
       "source_id": "arxiv-ai",
@@ -1272,68 +1308,12 @@
           "changed_at": "2026-12-07T06:11:28.648Z"
         }
       ]
-    },
-    {
-      "id": "n-18898ec645389b57cefbe58b26b89e6b00bae3acc933a58f8bfe074f55ed7f8a",
-      "source_id": "arxiv-ai",
-      "title": "Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL",
-      "url": "https://arxiv.org/abs/2612.06867",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 08 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-07T06:11:28.648Z",
-      "changed_at": "2026-12-08T06:16:57.555Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL",
-          "url": "https://arxiv.org/abs/2612.06867",
-          "published_at": "2026-12-07T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-07T06:11:28.648Z"
-        }
-      ]
-    },
-    {
-      "id": "n-2053c92aa955ef95d874f1bfd908871d54f75e1dfd2a724492a0b45c32d0559b",
-      "source_id": "arxiv-ai",
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "url": "https://arxiv.org/abs/2612.06345",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 08 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-07T06:11:28.648Z",
-      "changed_at": "2026-12-08T06:16:57.555Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-          "url": "https://arxiv.org/abs/2612.06345",
-          "published_at": "2026-12-07T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-07T06:11:28.648Z"
-        }
-      ]
     }
   ],
   "archives": [
     {
       "date": "2026-12-08",
-      "count": 58,
+      "count": 60,
       "path": "archive/2026-12-08.json"
     },
     {
@@ -1454,16 +1434,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-07T20:18:26.699Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1106,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-07T22:20:39.240Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1531,6 +1501,16 @@
       "additions": 50,
       "revisions": 0,
       "total": 1160,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-08T12:17:51.646Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 2,
+      "revisions": 0,
+      "total": 1162,
       "failed_sources": []
     }
   ]
