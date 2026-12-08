@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-08T14:14:55.006Z",
+  "attempted_at": "2026-12-08T16:13:09.234Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-08T14:14:55.006Z",
-  "total": 1165,
+  "last_complete_at": "2026-12-08T16:13:09.234Z",
+  "total": 1166,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-08T14:14:55.006Z",
-      "last_success_at": "2026-12-08T14:14:55.006Z",
+      "attempted_at": "2026-12-08T16:13:09.234Z",
+      "last_success_at": "2026-12-08T16:13:09.234Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T14:14:55.006Z",
-      "last_success_at": "2026-12-08T14:14:55.006Z",
+      "attempted_at": "2026-12-08T16:13:09.234Z",
+      "last_success_at": "2026-12-08T16:13:09.234Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T14:14:55.006Z",
-      "last_success_at": "2026-12-08T14:14:55.006Z",
+      "attempted_at": "2026-12-08T16:13:09.234Z",
+      "last_success_at": "2026-12-08T16:13:09.234Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-08T14:14:55.006Z",
-      "last_success_at": "2026-12-08T14:14:55.006Z",
+      "attempted_at": "2026-12-08T16:13:09.234Z",
+      "last_success_at": "2026-12-08T16:13:09.234Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T14:14:55.006Z",
-      "last_success_at": "2026-12-08T14:14:55.006Z",
+      "attempted_at": "2026-12-08T16:13:09.234Z",
+      "last_success_at": "2026-12-08T16:13:09.234Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796738117-gzip\"",
-      "last_modified": "Tue, 08 Dec 2026 13:55:17 GMT",
+      "etag": "\"1796746110-gzip\"",
+      "last_modified": "Tue, 08 Dec 2026 16:08:30 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T14:14:55.006Z",
-      "last_success_at": "2026-12-08T14:14:55.006Z",
+      "attempted_at": "2026-12-08T16:13:09.234Z",
+      "last_success_at": "2026-12-08T16:13:09.234Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAYYLMSPY\"",
+      "etag": "\"KXHAAFNCIAWKNNOPY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T14:14:55.006Z",
-      "last_success_at": "2026-12-08T14:14:55.006Z",
+      "attempted_at": "2026-12-08T16:13:09.234Z",
+      "last_success_at": "2026-12-08T16:13:09.234Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-d310a191a4189d7dd48ff345bde7053bc2e1ce947c26e53290b87af214f7b8d4",
+      "source_id": "un-news",
+      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-08T16:13:09.234Z",
+      "changed_at": "2026-12-08T16:13:09.234Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-cbfeb20c7f034accf9f534bce974728fed8ecb084957b85e41f4e83276113f33",
       "source_id": "un-news",
@@ -1250,37 +1268,14 @@
           "changed_at": "2026-12-07T06:11:28.648Z"
         }
       ]
-    },
-    {
-      "id": "n-048148e135ef28fe2075e0b8da16536c1ee7052f422758655ceee13ece23102d",
-      "source_id": "arxiv-ai",
-      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
-      "url": "https://arxiv.org/abs/2612.06477",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 08 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-07T06:11:28.648Z",
-      "changed_at": "2026-12-08T06:16:57.555Z",
-      "revision_count": 1,
-      "previous_versions": [
-        {
-          "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
-          "url": "https://arxiv.org/abs/2612.06477",
-          "published_at": "2026-12-07T05:00:00.000Z",
-          "updated_at": null,
-          "published_raw": "Mon, 07 Dec 2026 00:00:00 -0500",
-          "date_warning": null,
-          "changed_at": "2026-12-07T06:11:28.648Z"
-        }
-      ]
     }
   ],
   "archives": [
+    {
+      "date": "2026-12-09",
+      "count": 1,
+      "path": "archive/2026-12-09.json"
+    },
     {
       "date": "2026-12-08",
       "count": 63,
@@ -1404,16 +1399,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-08T00:18:43.174Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 1,
-      "revisions": 0,
-      "total": 1109,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-08T02:17:23.271Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1481,6 +1466,16 @@
       "additions": 3,
       "revisions": 0,
       "total": 1165,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-08T16:13:09.234Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1166,
       "failed_sources": []
     }
   ]

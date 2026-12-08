@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "records": [
+    {
+      "id": "n-d310a191a4189d7dd48ff345bde7053bc2e1ce947c26e53290b87af214f7b8d4",
+      "source_id": "un-news",
+      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-08T16:13:09.234Z",
+      "changed_at": "2026-12-08T16:13:09.234Z",
+      "revision_count": 0,
+      "previous_versions": []
+    }
+  ]
+}
