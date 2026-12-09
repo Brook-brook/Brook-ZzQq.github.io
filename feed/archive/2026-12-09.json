@@ -145,6 +145,24 @@
       "changed_at": "2026-12-08T22:19:43.286Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-db4d7d2a318af4405a82766dd70d32cf9c826579b0668b95b5b8cfb2d2125ded",
+      "source_id": "un-news",
+      "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-09T00:14:39.511Z",
+      "changed_at": "2026-12-09T00:14:39.511Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-08T22:19:43.286Z",
+  "attempted_at": "2026-12-09T00:14:39.511Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-08T22:19:43.286Z",
-  "total": 1173,
+  "last_complete_at": "2026-12-09T00:14:39.511Z",
+  "total": 1174,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-08T22:19:43.286Z",
-      "last_success_at": "2026-12-08T22:19:43.286Z",
+      "attempted_at": "2026-12-09T00:14:39.511Z",
+      "last_success_at": "2026-12-09T00:14:39.511Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T22:19:43.286Z",
-      "last_success_at": "2026-12-08T22:19:43.286Z",
+      "attempted_at": "2026-12-09T00:14:39.511Z",
+      "last_success_at": "2026-12-09T00:14:39.511Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T22:19:43.286Z",
-      "last_success_at": "2026-12-08T22:19:43.286Z",
+      "attempted_at": "2026-12-09T00:14:39.511Z",
+      "last_success_at": "2026-12-09T00:14:39.511Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-08T22:19:43.286Z",
-      "last_success_at": "2026-12-08T22:19:43.286Z",
+      "attempted_at": "2026-12-09T00:14:39.511Z",
+      "last_success_at": "2026-12-09T00:14:39.511Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -103,14 +103,14 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "not_modified",
-      "attempted_at": "2026-12-08T22:19:43.286Z",
-      "last_success_at": "2026-12-08T22:19:43.286Z",
+      "status": "ok",
+      "attempted_at": "2026-12-09T00:14:39.511Z",
+      "last_success_at": "2026-12-09T00:14:39.511Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796754439-gzip\"",
-      "last_modified": "Tue, 08 Dec 2026 18:27:19 GMT",
+      "etag": "\"1796757326-gzip\"",
+      "last_modified": "Tue, 08 Dec 2026 19:15:26 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T22:19:43.286Z",
-      "last_success_at": "2026-12-08T22:19:43.286Z",
+      "attempted_at": "2026-12-09T00:14:39.511Z",
+      "last_success_at": "2026-12-09T00:14:39.511Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIANPMMWOY\"",
+      "etag": "\"KXHAAFNCIAYXXOUOY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-08T22:19:43.286Z",
-      "last_success_at": "2026-12-08T22:19:43.286Z",
+      "attempted_at": "2026-12-09T00:14:39.511Z",
+      "last_success_at": "2026-12-09T00:14:39.511Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-db4d7d2a318af4405a82766dd70d32cf9c826579b0668b95b5b8cfb2d2125ded",
+      "source_id": "un-news",
+      "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-09T00:14:39.511Z",
+      "changed_at": "2026-12-09T00:14:39.511Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a",
       "source_id": "openai-news",
@@ -1220,30 +1238,12 @@
       "changed_at": "2026-12-08T10:14:32.524Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-f051997176f404fae9853809ca600d4826684fb79258e1e97d8b0375639bab44",
-      "source_id": "arxiv-ai",
-      "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
-      "url": "https://arxiv.org/abs/2612.08291",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Tue, 08 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-08T10:14:32.524Z",
-      "changed_at": "2026-12-08T10:14:32.524Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-09",
-      "count": 8,
+      "count": 9,
       "path": "archive/2026-12-09.json"
     },
     {
@@ -1369,16 +1369,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-08T08:13:52.118Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 1,
-      "revisions": 0,
-      "total": 1110,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-08T10:14:32.524Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1446,6 +1436,16 @@
       "additions": 1,
       "revisions": 0,
       "total": 1173,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-09T00:14:39.511Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1174,
       "failed_sources": []
     }
   ]
