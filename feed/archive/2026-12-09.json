@@ -1063,6 +1063,42 @@
       "changed_at": "2026-12-09T06:12:55.814Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-c6893394c90966936be1e80f5929f8a4fafc96819c83e13247981d8050a7836d",
+      "source_id": "un-news",
+      "title": "Malaria efforts have saved 15 million lives since 2000 - but progress is slowing",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-09T14:17:33.747Z",
+      "changed_at": "2026-12-09T14:17:33.747Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-8a4ece953730d71c4c634a5c69bfd5df0bcf70efb8b96631620735b525994e44",
+      "source_id": "un-news",
+      "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-09T14:17:33.747Z",
+      "changed_at": "2026-12-09T14:17:33.747Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
