@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-09T20:11:55.292Z",
+  "attempted_at": "2026-12-09T22:15:37.141Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-09T20:11:55.292Z",
-  "total": 1235,
+  "last_complete_at": "2026-12-09T22:15:37.141Z",
+  "total": 1237,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-09T20:11:55.292Z",
-      "last_success_at": "2026-12-09T20:11:55.292Z",
+      "attempted_at": "2026-12-09T22:15:37.141Z",
+      "last_success_at": "2026-12-09T22:15:37.141Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-09T20:11:55.292Z",
-      "last_success_at": "2026-12-09T20:11:55.292Z",
+      "attempted_at": "2026-12-09T22:15:37.141Z",
+      "last_success_at": "2026-12-09T22:15:37.141Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-09T20:11:55.292Z",
-      "last_success_at": "2026-12-09T20:11:55.292Z",
+      "attempted_at": "2026-12-09T22:15:37.141Z",
+      "last_success_at": "2026-12-09T22:15:37.141Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -81,9 +81,9 @@
         "www.federalreserve.gov",
         "federalreserve.gov"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-09T20:11:55.292Z",
-      "last_success_at": "2026-12-09T20:11:55.292Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-09T22:15:37.141Z",
+      "last_success_at": "2026-12-09T22:15:37.141Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,8 +104,8 @@
         "bis.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-09T20:11:55.292Z",
-      "last_success_at": "2026-12-09T20:11:55.292Z",
+      "attempted_at": "2026-12-09T22:15:37.141Z",
+      "last_success_at": "2026-12-09T22:15:37.141Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-09T20:11:55.292Z",
-      "last_success_at": "2026-12-09T20:11:55.292Z",
+      "attempted_at": "2026-12-09T22:15:37.141Z",
+      "last_success_at": "2026-12-09T22:15:37.141Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIARMPUXMY\"",
+      "etag": "",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-09T20:11:55.292Z",
-      "last_success_at": "2026-12-09T20:11:55.292Z",
+      "attempted_at": "2026-12-09T22:15:37.141Z",
+      "last_success_at": "2026-12-09T22:15:37.141Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,42 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-9aaa3714ce73d7126d38cbb6fd0357227840ca3e19df23203b05498194216ec6",
+      "source_id": "openai-news",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-09T18:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-09T22:15:37.141Z",
+      "changed_at": "2026-12-09T22:15:37.141Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-d07834eb3d561c9210d3e3314faa5df7893738c66f1541e095ef4fcc465a8bfc",
+      "source_id": "openai-news",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-09T09:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-09T22:15:37.141Z",
+      "changed_at": "2026-12-09T22:15:37.141Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-28093f77227eb7cb76965558baee4e02d5d7ea6da693f7c451a11c054f1ef74f",
       "source_id": "hf-blog",
@@ -1212,48 +1248,12 @@
       "changed_at": "2026-12-09T06:12:55.814Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-fcef37d064aec95f3eec1d5cc62d5b03bf2ea101b983099e8bbb05428be90c8b",
-      "source_id": "arxiv-ai",
-      "title": "Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift",
-      "url": "https://arxiv.org/abs/2612.12308",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-09T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-09T06:12:55.814Z",
-      "changed_at": "2026-12-09T06:12:55.814Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-fdefa17e577f40f3716ae021c9d025eb6037b349161d4e3a7b19a5125c5ca75d",
-      "source_id": "arxiv-ai",
-      "title": "BLADE: Block-Level Adaptive Mask Discovery with Error Compensation",
-      "url": "https://arxiv.org/abs/2612.12170",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-09T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-09T06:12:55.814Z",
-      "changed_at": "2026-12-09T06:12:55.814Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-10",
-      "count": 9,
+      "count": 11,
       "path": "archive/2026-12-10.json"
     },
     {
@@ -1384,16 +1384,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-09T06:12:55.814Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 50,
-      "revisions": 0,
-      "total": 1224,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-09T08:18:26.245Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1461,6 +1451,16 @@
       "additions": 4,
       "revisions": 0,
       "total": 1235,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-09T22:15:37.141Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 2,
+      "revisions": 0,
+      "total": 1237,
       "failed_sources": []
     }
   ]
