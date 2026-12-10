@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-10T08:12:14.828Z",
+  "attempted_at": "2026-12-10T10:12:13.688Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-10T08:12:14.828Z",
-  "total": 1289,
+  "last_complete_at": "2026-12-10T10:12:13.688Z",
+  "total": 1290,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-10T08:12:14.828Z",
-      "last_success_at": "2026-12-10T08:12:14.828Z",
+      "attempted_at": "2026-12-10T10:12:13.688Z",
+      "last_success_at": "2026-12-10T10:12:13.688Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T08:12:14.828Z",
-      "last_success_at": "2026-12-10T08:12:14.828Z",
+      "attempted_at": "2026-12-10T10:12:13.688Z",
+      "last_success_at": "2026-12-10T10:12:13.688Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,12 +60,12 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T08:12:14.828Z",
-      "last_success_at": "2026-12-10T08:12:14.828Z",
+      "attempted_at": "2026-12-10T10:12:13.688Z",
+      "last_success_at": "2026-12-10T10:12:13.688Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"4359c-9QPX8XRon/iUflTvMCymiaRguhw\"",
+      "etag": "W/\"435b5-Gg7/CnhNl1HfOQ8CjnSRdMLAlPw\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-10T08:12:14.828Z",
-      "last_success_at": "2026-12-10T08:12:14.828Z",
+      "attempted_at": "2026-12-10T10:12:13.688Z",
+      "last_success_at": "2026-12-10T10:12:13.688Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T08:12:14.828Z",
-      "last_success_at": "2026-12-10T08:12:14.828Z",
+      "attempted_at": "2026-12-10T10:12:13.688Z",
+      "last_success_at": "2026-12-10T10:12:13.688Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796889849-gzip\"",
-      "last_modified": "Thu, 10 Dec 2026 08:04:09 GMT",
+      "etag": "\"1796897083-gzip\"",
+      "last_modified": "Thu, 10 Dec 2026 10:04:43 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T08:12:14.828Z",
-      "last_success_at": "2026-12-10T08:12:14.828Z",
+      "attempted_at": "2026-12-10T10:12:13.688Z",
+      "last_success_at": "2026-12-10T10:12:13.688Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAMUQUZLY\"",
+      "etag": "\"KXHAAFNCIAOOPZWLY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T08:12:14.828Z",
-      "last_success_at": "2026-12-10T08:12:14.828Z",
+      "attempted_at": "2026-12-10T10:12:13.688Z",
+      "last_success_at": "2026-12-10T10:12:13.688Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-83f53d7fcbd43b0dff8ade2931ba8bb9214a4eb9454d5e38b51562a3ae308641",
+      "source_id": "hf-blog",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-10T09:18:08.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 09:18:08 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-10T10:12:13.688Z",
+      "changed_at": "2026-12-10T10:12:13.688Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-00e58f5a1a881a9e44bceccf168ae6792cfe80f4078ff6fd67324a9f36ad7fa2",
       "source_id": "arxiv-ai",
@@ -1220,30 +1238,12 @@
       "changed_at": "2026-12-09T18:19:43.688Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688",
-      "source_id": "openai-news",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "topic": "ai",
-      "publisher": "OpenAI",
-      "published_at": "2026-12-09T16:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
-      "first_seen_at": "2026-12-09T16:11:55.162Z",
-      "changed_at": "2026-12-09T16:11:55.162Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-10",
-      "count": 63,
+      "count": 64,
       "path": "archive/2026-12-10.json"
     },
     {
@@ -1374,16 +1374,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-09T18:19:43.688Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 1,
-      "revisions": 0,
-      "total": 1231,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-09T20:11:55.292Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1451,6 +1441,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 1289,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-10T10:12:13.688Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1290,
       "failed_sources": []
     }
   ]

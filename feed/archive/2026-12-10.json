@@ -1135,6 +1135,24 @@
       "changed_at": "2026-12-10T06:15:58.113Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-83f53d7fcbd43b0dff8ade2931ba8bb9214a4eb9454d5e38b51562a3ae308641",
+      "source_id": "hf-blog",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-10T09:18:08.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 09:18:08 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-10T10:12:13.688Z",
+      "changed_at": "2026-12-10T10:12:13.688Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
