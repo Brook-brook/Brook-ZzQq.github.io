@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-10T12:19:47.334Z",
+  "attempted_at": "2026-12-10T14:15:10.685Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-10T12:19:47.334Z",
-  "total": 1290,
+  "last_complete_at": "2026-12-10T14:15:10.685Z",
+  "total": 1293,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-10T12:19:47.334Z",
-      "last_success_at": "2026-12-10T12:19:47.334Z",
+      "attempted_at": "2026-12-10T14:15:10.685Z",
+      "last_success_at": "2026-12-10T14:15:10.685Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T12:19:47.334Z",
-      "last_success_at": "2026-12-10T12:19:47.334Z",
+      "attempted_at": "2026-12-10T14:15:10.685Z",
+      "last_success_at": "2026-12-10T14:15:10.685Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,12 +60,12 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T12:19:47.334Z",
-      "last_success_at": "2026-12-10T12:19:47.334Z",
+      "attempted_at": "2026-12-10T14:15:10.685Z",
+      "last_success_at": "2026-12-10T14:15:10.685Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"435b5-Gg7/CnhNl1HfOQ8CjnSRdMLAlPw\"",
+      "etag": "W/\"436fc-L2xMPdqBnQ9h3vA2HvmQp+Nr+EE\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-10T12:19:47.334Z",
-      "last_success_at": "2026-12-10T12:19:47.334Z",
+      "attempted_at": "2026-12-10T14:15:10.685Z",
+      "last_success_at": "2026-12-10T14:15:10.685Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T12:19:47.334Z",
-      "last_success_at": "2026-12-10T12:19:47.334Z",
+      "attempted_at": "2026-12-10T14:15:10.685Z",
+      "last_success_at": "2026-12-10T14:15:10.685Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796901944-gzip\"",
-      "last_modified": "Thu, 10 Dec 2026 11:25:44 GMT",
+      "etag": "\"1796912083-gzip\"",
+      "last_modified": "Thu, 10 Dec 2026 14:14:43 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T12:19:47.334Z",
-      "last_success_at": "2026-12-10T12:19:47.334Z",
+      "attempted_at": "2026-12-10T14:15:10.685Z",
+      "last_success_at": "2026-12-10T14:15:10.685Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAWTXTTLY\"",
+      "etag": "\"KXHAAFNCIAOWMVQLY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T12:19:47.334Z",
-      "last_success_at": "2026-12-10T12:19:47.334Z",
+      "attempted_at": "2026-12-10T14:15:10.685Z",
+      "last_success_at": "2026-12-10T14:15:10.685Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,60 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-c6d890fc17019b55ea478f7022b21cf1f00cb4e2da86d24ca9e489a4d58c818b",
+      "source_id": "un-news",
+      "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-10T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-10T14:15:10.685Z",
+      "changed_at": "2026-12-10T14:15:10.685Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-ed1e48d27e54cd5149cf331035cfc960b07f9591972659c6a6967935bba6d319",
+      "source_id": "un-news",
+      "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-10T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-10T14:15:10.685Z",
+      "changed_at": "2026-12-10T14:15:10.685Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-361e2de483d07cc468862547da30c7273dc788a466511c88fac8d0b9e6a2bee1",
+      "source_id": "hf-blog",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-10T14:15:10.685Z",
+      "changed_at": "2026-12-10T14:15:10.685Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-83f53d7fcbd43b0dff8ade2931ba8bb9214a4eb9454d5e38b51562a3ae308641",
       "source_id": "hf-blog",
@@ -1184,66 +1238,12 @@
       "changed_at": "2026-12-09T20:11:55.292Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-8855bc9babf29b29ce20c7e5e0f1e1142ec6d5921773bb1a23cccfa6b6b0a864",
-      "source_id": "fed-press",
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "topic": "economy",
-      "publisher": "Federal Reserve Board",
-      "published_at": "2026-12-09T19:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 9 Dec 2026 19:00:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "政策声明、监管措施与经济预测各有范围；发布时间不是统计期，预测不是承诺。",
-      "first_seen_at": "2026-12-09T20:11:55.292Z",
-      "changed_at": "2026-12-09T20:11:55.292Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-781041670c0c2b8c0daa5c6abfad28877479add74712f13ea67e92b5fd24cf0b",
-      "source_id": "un-news",
-      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-09T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 09 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-09T20:11:55.292Z",
-      "changed_at": "2026-12-09T20:11:55.292Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-43db9794c5546acd7bc55447be942ee05c9590e4f9266293f1f1fca40eef13a9",
-      "source_id": "hf-blog",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "topic": "ai",
-      "publisher": "Hugging Face / 博客作者",
-      "published_at": "2026-12-09T17:04:49.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 09 Dec 2026 17:04:49 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
-      "first_seen_at": "2026-12-09T18:19:43.688Z",
-      "changed_at": "2026-12-09T18:19:43.688Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-10",
-      "count": 64,
+      "count": 67,
       "path": "archive/2026-12-10.json"
     },
     {
@@ -1374,16 +1374,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-09T22:15:37.141Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 2,
-      "revisions": 0,
-      "total": 1237,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-10T00:11:28.968Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1451,6 +1441,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 1290,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-10T14:15:10.685Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 3,
+      "revisions": 0,
+      "total": 1293,
       "failed_sources": []
     }
   ]
