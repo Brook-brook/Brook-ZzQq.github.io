@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-10T20:19:01.707Z",
+  "attempted_at": "2026-12-10T22:18:10.830Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-10T20:19:01.707Z",
-  "total": 1304,
+  "last_complete_at": "2026-12-10T22:18:10.830Z",
+  "total": 1306,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-10T20:19:01.707Z",
-      "last_success_at": "2026-12-10T20:19:01.707Z",
+      "attempted_at": "2026-12-10T22:18:10.830Z",
+      "last_success_at": "2026-12-10T22:18:10.830Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T20:19:01.707Z",
-      "last_success_at": "2026-12-10T20:19:01.707Z",
+      "attempted_at": "2026-12-10T22:18:10.830Z",
+      "last_success_at": "2026-12-10T22:18:10.830Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T20:19:01.707Z",
-      "last_success_at": "2026-12-10T20:19:01.707Z",
+      "attempted_at": "2026-12-10T22:18:10.830Z",
+      "last_success_at": "2026-12-10T22:18:10.830Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-10T20:19:01.707Z",
-      "last_success_at": "2026-12-10T20:19:01.707Z",
+      "attempted_at": "2026-12-10T22:18:10.830Z",
+      "last_success_at": "2026-12-10T22:18:10.830Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,8 +104,8 @@
         "bis.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-10T20:19:01.707Z",
-      "last_success_at": "2026-12-10T20:19:01.707Z",
+      "attempted_at": "2026-12-10T22:18:10.830Z",
+      "last_success_at": "2026-12-10T22:18:10.830Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T20:19:01.707Z",
-      "last_success_at": "2026-12-10T20:19:01.707Z",
+      "attempted_at": "2026-12-10T22:18:10.830Z",
+      "last_success_at": "2026-12-10T22:18:10.830Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAMNNVXKY\"",
+      "etag": "\"KXHAAFNCIAWZQZUKY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T20:19:01.707Z",
-      "last_success_at": "2026-12-10T20:19:01.707Z",
+      "attempted_at": "2026-12-10T22:18:10.830Z",
+      "last_success_at": "2026-12-10T22:18:10.830Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,42 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab",
+      "source_id": "openai-news",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-10T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-10T22:18:10.830Z",
+      "changed_at": "2026-12-10T22:18:10.830Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f",
+      "source_id": "openai-news",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-10T22:18:10.830Z",
+      "changed_at": "2026-12-10T22:18:10.830Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-413991a54afca56ae059823d72542f295994a7f6cb2ccbe7e2df2ae92b32f990",
       "source_id": "hf-blog",
@@ -1202,48 +1238,12 @@
       "changed_at": "2026-12-10T06:15:58.113Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-c45113019101cd30b7a30a2f2f565f7cc8b7b1daa62e04c17cfd289d64a8fdfc",
-      "source_id": "arxiv-ai",
-      "title": "Physics-Informed Fine-Grained Alignment for Structure Elucidation in Mass Spectrometry",
-      "url": "https://arxiv.org/abs/2612.14462",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-10T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-10T06:15:58.113Z",
-      "changed_at": "2026-12-10T06:15:58.113Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-c50225617a27a9be0eee13fcaddcd8c40b84882c921756e1a5b2f2d0a557351b",
-      "source_id": "arxiv-ai",
-      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
-      "url": "https://arxiv.org/abs/2612.13814",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-10T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-10T06:15:58.113Z",
-      "changed_at": "2026-12-10T06:15:58.113Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-11",
-      "count": 11,
+      "count": 13,
       "path": "archive/2026-12-11.json"
     },
     {
@@ -1379,16 +1379,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-10T06:15:58.113Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 50,
-      "revisions": 0,
-      "total": 1289,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-10T08:12:14.828Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1456,6 +1446,16 @@
       "additions": 2,
       "revisions": 0,
       "total": 1304,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-10T22:18:10.830Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 2,
+      "revisions": 0,
+      "total": 1306,
       "failed_sources": []
     }
   ]
