@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-09T22:15:37.141Z",
+  "attempted_at": "2026-12-10T00:11:28.968Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-09T22:15:37.141Z",
-  "total": 1237,
+  "last_complete_at": "2026-12-10T00:11:28.968Z",
+  "total": 1239,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-09T22:15:37.141Z",
-      "last_success_at": "2026-12-09T22:15:37.141Z",
+      "attempted_at": "2026-12-10T00:11:28.968Z",
+      "last_success_at": "2026-12-10T00:11:28.968Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-09T22:15:37.141Z",
-      "last_success_at": "2026-12-09T22:15:37.141Z",
+      "attempted_at": "2026-12-10T00:11:28.968Z",
+      "last_success_at": "2026-12-10T00:11:28.968Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-09T22:15:37.141Z",
-      "last_success_at": "2026-12-09T22:15:37.141Z",
+      "attempted_at": "2026-12-10T00:11:28.968Z",
+      "last_success_at": "2026-12-10T00:11:28.968Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-09T22:15:37.141Z",
-      "last_success_at": "2026-12-09T22:15:37.141Z",
+      "attempted_at": "2026-12-10T00:11:28.968Z",
+      "last_success_at": "2026-12-10T00:11:28.968Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,8 +104,8 @@
         "bis.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-09T22:15:37.141Z",
-      "last_success_at": "2026-12-09T22:15:37.141Z",
+      "attempted_at": "2026-12-10T00:11:28.968Z",
+      "last_success_at": "2026-12-10T00:11:28.968Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-09T22:15:37.141Z",
-      "last_success_at": "2026-12-09T22:15:37.141Z",
+      "attempted_at": "2026-12-10T00:11:28.968Z",
+      "last_success_at": "2026-12-10T00:11:28.968Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "",
+      "etag": "\"KXHAAFNCIAUQRNTMY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-09T22:15:37.141Z",
-      "last_success_at": "2026-12-09T22:15:37.141Z",
+      "attempted_at": "2026-12-10T00:11:28.968Z",
+      "last_success_at": "2026-12-10T00:11:28.968Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,42 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-09e680a2f828eb401fb50c4762400c929ac2819c5f33d781a051f74cd16bb4ca",
+      "source_id": "un-news",
+      "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-10T00:11:28.968Z",
+      "changed_at": "2026-12-10T00:11:28.968Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-ca0df0bbb4c61267a5b3c0a8932558a5239c7c10583397367f3e41f54f2e49bb",
+      "source_id": "un-news",
+      "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-10T00:11:28.968Z",
+      "changed_at": "2026-12-10T00:11:28.968Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-9aaa3714ce73d7126d38cbb6fd0357227840ca3e19df23203b05498194216ec6",
       "source_id": "openai-news",
@@ -1212,48 +1248,12 @@
       "changed_at": "2026-12-09T06:12:55.814Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-eb46b31f41d66c73db9e904a95ce16dbaf7541966b07697ce63608c01be04caa",
-      "source_id": "arxiv-ai",
-      "title": "One Agent, Many Teams: Learning Pok\\'emon VGC Doubles from Human Replays",
-      "url": "https://arxiv.org/abs/2612.12357",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-09T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-09T06:12:55.814Z",
-      "changed_at": "2026-12-09T06:12:55.814Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-f0bb2a24debd6ffdeca451a5c0e6ab3db81b89f5d879bf9ed67db189bc470d39",
-      "source_id": "arxiv-ai",
-      "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
-      "url": "https://arxiv.org/abs/2612.12108",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-09T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-09T06:12:55.814Z",
-      "changed_at": "2026-12-09T06:12:55.814Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-10",
-      "count": 11,
+      "count": 13,
       "path": "archive/2026-12-10.json"
     },
     {
@@ -1384,16 +1384,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-09T08:18:26.245Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1224,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-09T10:17:57.114Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1461,6 +1451,16 @@
       "additions": 2,
       "revisions": 0,
       "total": 1237,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-10T00:11:28.968Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 2,
+      "revisions": 0,
+      "total": 1239,
       "failed_sources": []
     }
   ]

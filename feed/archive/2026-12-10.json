@@ -199,6 +199,42 @@
       "changed_at": "2026-12-09T22:15:37.141Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-09e680a2f828eb401fb50c4762400c929ac2819c5f33d781a051f74cd16bb4ca",
+      "source_id": "un-news",
+      "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-10T00:11:28.968Z",
+      "changed_at": "2026-12-10T00:11:28.968Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-ca0df0bbb4c61267a5b3c0a8932558a5239c7c10583397367f3e41f54f2e49bb",
+      "source_id": "un-news",
+      "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-10T00:11:28.968Z",
+      "changed_at": "2026-12-10T00:11:28.968Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
