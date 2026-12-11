@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-11T08:13:32.673Z",
+  "attempted_at": "2026-12-11T10:20:01.035Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-11T08:13:32.673Z",
+  "last_complete_at": "2026-12-11T10:20:01.035Z",
   "total": 1359,
   "sources": [
     {
@@ -16,9 +16,9 @@
         "arxiv.org",
         "www.arxiv.org"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-11T08:13:32.673Z",
-      "last_success_at": "2026-12-11T08:13:32.673Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-11T10:20:01.035Z",
+      "last_success_at": "2026-12-11T10:20:01.035Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T08:13:32.673Z",
-      "last_success_at": "2026-12-11T08:13:32.673Z",
+      "attempted_at": "2026-12-11T10:20:01.035Z",
+      "last_success_at": "2026-12-11T10:20:01.035Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T08:13:32.673Z",
-      "last_success_at": "2026-12-11T08:13:32.673Z",
+      "attempted_at": "2026-12-11T10:20:01.035Z",
+      "last_success_at": "2026-12-11T10:20:01.035Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-11T08:13:32.673Z",
-      "last_success_at": "2026-12-11T08:13:32.673Z",
+      "attempted_at": "2026-12-11T10:20:01.035Z",
+      "last_success_at": "2026-12-11T10:20:01.035Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T08:13:32.673Z",
-      "last_success_at": "2026-12-11T08:13:32.673Z",
+      "attempted_at": "2026-12-11T10:20:01.035Z",
+      "last_success_at": "2026-12-11T10:20:01.035Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796975908-gzip\"",
-      "last_modified": "Fri, 11 Dec 2026 07:58:28 GMT",
+      "etag": "\"1796983201-gzip\"",
+      "last_modified": "Fri, 11 Dec 2026 10:00:01 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T08:13:32.673Z",
-      "last_success_at": "2026-12-11T08:13:32.673Z",
+      "attempted_at": "2026-12-11T10:20:01.035Z",
+      "last_success_at": "2026-12-11T10:20:01.035Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAUWSUVZX\"",
+      "etag": "\"KXHAAFNCIAYOVOSZX\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T08:13:32.673Z",
-      "last_success_at": "2026-12-11T08:13:32.673Z",
+      "attempted_at": "2026-12-11T10:20:01.035Z",
+      "last_success_at": "2026-12-11T10:20:01.035Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,34 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4",
+      "source_id": "un-news",
+      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-10T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-11T00:12:12.313Z",
+      "changed_at": "2026-12-11T10:20:01.035Z",
+      "revision_count": 1,
+      "previous_versions": [
+        {
+          "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+          "published_at": "2026-12-10T12:00:00.000Z",
+          "updated_at": null,
+          "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
+          "date_warning": null,
+          "changed_at": "2026-12-11T00:12:12.313Z"
+        }
+      ]
+    },
     {
       "id": "n-0198cb09b7696d6cb3a86a1ea0c9f40d907f485f3f2907857bec476134d5db67",
       "source_id": "arxiv-ai",
@@ -1078,24 +1106,6 @@
       "previous_versions": []
     },
     {
-      "id": "n-269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4",
-      "source_id": "un-news",
-      "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-10T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-11T00:12:12.313Z",
-      "changed_at": "2026-12-11T00:12:12.313Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
       "id": "n-9f6d15b22945cb40d7c9cf1b5787173d7c9187ecfda091de0d027187cc4e1d32",
       "source_id": "un-news",
       "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
@@ -1379,16 +1389,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-10T16:15:15.641Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 5,
-      "revisions": 0,
-      "total": 1298,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-10T18:21:07.728Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1455,6 +1455,16 @@
       "sources_total": 7,
       "additions": 50,
       "revisions": 0,
+      "total": 1359,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-11T10:20:01.035Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 0,
+      "revisions": 1,
       "total": 1359,
       "failed_sources": []
     }

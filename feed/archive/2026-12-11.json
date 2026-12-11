@@ -275,7 +275,7 @@
     {
       "id": "n-269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4",
       "source_id": "un-news",
-      "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
       "topic": "politics",
       "publisher": "United Nations News",
@@ -286,9 +286,19 @@
       "review_status": "needs_review",
       "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
       "first_seen_at": "2026-12-11T00:12:12.313Z",
-      "changed_at": "2026-12-11T00:12:12.313Z",
-      "revision_count": 0,
-      "previous_versions": []
+      "changed_at": "2026-12-11T10:20:01.035Z",
+      "revision_count": 1,
+      "previous_versions": [
+        {
+          "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+          "published_at": "2026-12-10T12:00:00.000Z",
+          "updated_at": null,
+          "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
+          "date_warning": null,
+          "changed_at": "2026-12-11T00:12:12.313Z"
+        }
+      ]
     },
     {
       "id": "n-d694c57577fcfe2a122aeceab8131742f44b066d4002dde82d5209e5562e65b5",
