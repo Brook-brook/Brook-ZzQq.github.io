@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-11T18:13:43.452Z",
+  "attempted_at": "2026-12-11T20:20:07.129Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-11T18:13:43.452Z",
-  "total": 1364,
+  "last_complete_at": "2026-12-11T20:20:07.129Z",
+  "total": 1365,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-11T18:13:43.452Z",
-      "last_success_at": "2026-12-11T18:13:43.452Z",
+      "attempted_at": "2026-12-11T20:20:07.129Z",
+      "last_success_at": "2026-12-11T20:20:07.129Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T18:13:43.452Z",
-      "last_success_at": "2026-12-11T18:13:43.452Z",
+      "attempted_at": "2026-12-11T20:20:07.129Z",
+      "last_success_at": "2026-12-11T20:20:07.129Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T18:13:43.452Z",
-      "last_success_at": "2026-12-11T18:13:43.452Z",
+      "attempted_at": "2026-12-11T20:20:07.129Z",
+      "last_success_at": "2026-12-11T20:20:07.129Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-11T18:13:43.452Z",
-      "last_success_at": "2026-12-11T18:13:43.452Z",
+      "attempted_at": "2026-12-11T20:20:07.129Z",
+      "last_success_at": "2026-12-11T20:20:07.129Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -103,9 +103,9 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "ok",
-      "attempted_at": "2026-12-11T18:13:43.452Z",
-      "last_success_at": "2026-12-11T18:13:43.452Z",
+      "status": "not_modified",
+      "attempted_at": "2026-12-11T20:20:07.129Z",
+      "last_success_at": "2026-12-11T20:20:07.129Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
@@ -126,8 +126,8 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T18:13:43.452Z",
-      "last_success_at": "2026-12-11T18:13:43.452Z",
+      "attempted_at": "2026-12-11T20:20:07.129Z",
+      "last_success_at": "2026-12-11T20:20:07.129Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T18:13:43.452Z",
-      "last_success_at": "2026-12-11T18:13:43.452Z",
+      "attempted_at": "2026-12-11T20:20:07.129Z",
+      "last_success_at": "2026-12-11T20:20:07.129Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
+      "source_id": "openai-news",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-11T19:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-11T20:20:07.129Z",
+      "changed_at": "2026-12-11T20:20:07.129Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5",
       "source_id": "openai-news",
@@ -1230,30 +1248,12 @@
       "changed_at": "2026-12-10T22:18:10.830Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f",
-      "source_id": "openai-news",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "topic": "ai",
-      "publisher": "OpenAI",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
-      "first_seen_at": "2026-12-10T22:18:10.830Z",
-      "changed_at": "2026-12-10T22:18:10.830Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-12",
-      "count": 2,
+      "count": 3,
       "path": "archive/2026-12-12.json"
     },
     {
@@ -1394,16 +1394,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-11T02:17:18.600Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1309,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-11T04:58:23.541Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1471,6 +1461,16 @@
       "additions": 1,
       "revisions": 0,
       "total": 1364,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-11T20:20:07.129Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1365,
       "failed_sources": []
     }
   ]

@@ -37,6 +37,24 @@
       "changed_at": "2026-12-11T18:13:43.452Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
+      "source_id": "openai-news",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-11T19:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-11T20:20:07.129Z",
+      "changed_at": "2026-12-11T20:20:07.129Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
