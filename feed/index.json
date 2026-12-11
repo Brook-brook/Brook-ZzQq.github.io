@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-10T22:18:10.830Z",
+  "attempted_at": "2026-12-11T00:12:12.313Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-10T22:18:10.830Z",
-  "total": 1306,
+  "last_complete_at": "2026-12-11T00:12:12.313Z",
+  "total": 1309,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-10T22:18:10.830Z",
-      "last_success_at": "2026-12-10T22:18:10.830Z",
+      "attempted_at": "2026-12-11T00:12:12.313Z",
+      "last_success_at": "2026-12-11T00:12:12.313Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T22:18:10.830Z",
-      "last_success_at": "2026-12-10T22:18:10.830Z",
+      "attempted_at": "2026-12-11T00:12:12.313Z",
+      "last_success_at": "2026-12-11T00:12:12.313Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T22:18:10.830Z",
-      "last_success_at": "2026-12-10T22:18:10.830Z",
+      "attempted_at": "2026-12-11T00:12:12.313Z",
+      "last_success_at": "2026-12-11T00:12:12.313Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-10T22:18:10.830Z",
-      "last_success_at": "2026-12-10T22:18:10.830Z",
+      "attempted_at": "2026-12-11T00:12:12.313Z",
+      "last_success_at": "2026-12-11T00:12:12.313Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -103,14 +103,14 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "not_modified",
-      "attempted_at": "2026-12-10T22:18:10.830Z",
-      "last_success_at": "2026-12-10T22:18:10.830Z",
+      "status": "ok",
+      "attempted_at": "2026-12-11T00:12:12.313Z",
+      "last_success_at": "2026-12-11T00:12:12.313Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796920789-gzip\"",
-      "last_modified": "Thu, 10 Dec 2026 16:39:49 GMT",
+      "etag": "\"1796941635-gzip\"",
+      "last_modified": "Thu, 10 Dec 2026 22:27:15 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T22:18:10.830Z",
-      "last_success_at": "2026-12-10T22:18:10.830Z",
+      "attempted_at": "2026-12-11T00:12:12.313Z",
+      "last_success_at": "2026-12-11T00:12:12.313Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAWZQZUKY\"",
+      "etag": "\"KXHAAFNCIAVONWRKY\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-10T22:18:10.830Z",
-      "last_success_at": "2026-12-10T22:18:10.830Z",
+      "attempted_at": "2026-12-11T00:12:12.313Z",
+      "last_success_at": "2026-12-11T00:12:12.313Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,60 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-201d8071241e9e9b03a5c29134c31994068fb38caed972348590d3e4e986cf43",
+      "source_id": "un-news",
+      "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-10T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-11T00:12:12.313Z",
+      "changed_at": "2026-12-11T00:12:12.313Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4",
+      "source_id": "un-news",
+      "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-10T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-11T00:12:12.313Z",
+      "changed_at": "2026-12-11T00:12:12.313Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-9f6d15b22945cb40d7c9cf1b5787173d7c9187ecfda091de0d027187cc4e1d32",
+      "source_id": "un-news",
+      "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-10T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-11T00:12:12.313Z",
+      "changed_at": "2026-12-11T00:12:12.313Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab",
       "source_id": "openai-news",
@@ -1184,66 +1238,12 @@
       "changed_at": "2026-12-10T06:15:58.113Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-b517e85f5dfbf743701e5e298137ab645c0e5102ff7a57ae6760f3540e664b80",
-      "source_id": "arxiv-ai",
-      "title": "Visitor Acceptance of a Hybrid Human-AI Walking Tour",
-      "url": "https://arxiv.org/abs/2612.14714",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-10T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-10T06:15:58.113Z",
-      "changed_at": "2026-12-10T06:15:58.113Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-bc74c0d5b402b6e79bbfd4a3d16c6f973a7cfb7513ae5236bc262258a0b5b7c1",
-      "source_id": "arxiv-ai",
-      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-      "url": "https://arxiv.org/abs/2612.13797",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-10T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-10T06:15:58.113Z",
-      "changed_at": "2026-12-10T06:15:58.113Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-bdbfd1731d36490cfed234460b778332cedb64540c3c244575178241dd628e7f",
-      "source_id": "arxiv-ai",
-      "title": "The Shelf Life of LLM Findings",
-      "url": "https://arxiv.org/abs/2612.14811",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-10T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-10T06:15:58.113Z",
-      "changed_at": "2026-12-10T06:15:58.113Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-11",
-      "count": 13,
+      "count": 16,
       "path": "archive/2026-12-11.json"
     },
     {
@@ -1379,16 +1379,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-10T08:12:14.828Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 0,
-      "revisions": 0,
-      "total": 1289,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-10T10:12:13.688Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1456,6 +1446,16 @@
       "additions": 2,
       "revisions": 0,
       "total": 1306,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-11T00:12:12.313Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 3,
+      "revisions": 0,
+      "total": 1309,
       "failed_sources": []
     }
   ]
