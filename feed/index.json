@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-11T12:17:12.984Z",
+  "attempted_at": "2026-12-11T14:17:39.994Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-11T12:17:12.984Z",
-  "total": 1360,
+  "last_complete_at": "2026-12-11T14:17:39.994Z",
+  "total": 1362,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-11T12:17:12.984Z",
-      "last_success_at": "2026-12-11T12:17:12.984Z",
+      "attempted_at": "2026-12-11T14:17:39.994Z",
+      "last_success_at": "2026-12-11T14:17:39.994Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T12:17:12.984Z",
-      "last_success_at": "2026-12-11T12:17:12.984Z",
+      "attempted_at": "2026-12-11T14:17:39.994Z",
+      "last_success_at": "2026-12-11T14:17:39.994Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,12 +60,12 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T12:17:12.984Z",
-      "last_success_at": "2026-12-11T12:17:12.984Z",
+      "attempted_at": "2026-12-11T14:17:39.994Z",
+      "last_success_at": "2026-12-11T14:17:39.994Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"43a76-3ND3VZj5rT6wQRBezLK9dKJbSLM\"",
+      "etag": "W/\"43bbe-IYD8SA9X5QPs2QtdwwRiQ9DX0VU\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-11T12:17:12.984Z",
-      "last_success_at": "2026-12-11T12:17:12.984Z",
+      "attempted_at": "2026-12-11T14:17:39.994Z",
+      "last_success_at": "2026-12-11T14:17:39.994Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T12:17:12.984Z",
-      "last_success_at": "2026-12-11T12:17:12.984Z",
+      "attempted_at": "2026-12-11T14:17:39.994Z",
+      "last_success_at": "2026-12-11T14:17:39.994Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796986461-gzip\"",
-      "last_modified": "Fri, 11 Dec 2026 10:54:21 GMT",
+      "etag": "\"1796998048-gzip\"",
+      "last_modified": "Fri, 11 Dec 2026 14:07:28 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,8 +126,8 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T12:17:12.984Z",
-      "last_success_at": "2026-12-11T12:17:12.984Z",
+      "attempted_at": "2026-12-11T14:17:39.994Z",
+      "last_success_at": "2026-12-11T14:17:39.994Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T12:17:12.984Z",
-      "last_success_at": "2026-12-11T12:17:12.984Z",
+      "attempted_at": "2026-12-11T14:17:39.994Z",
+      "last_success_at": "2026-12-11T14:17:39.994Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,42 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-b3cfed40c2152945dc0f516157e663ba0655b81ed1e1091652ae3137b07d3aa6",
+      "source_id": "un-news",
+      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-11T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 11 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-11T14:17:39.994Z",
+      "changed_at": "2026-12-11T14:17:39.994Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
+    {
+      "id": "n-3b891474f1ec041d53fe08ebc8db87d841182bae696d54b0a314a4ffae9e3dc0",
+      "source_id": "hf-blog",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-11T14:17:39.994Z",
+      "changed_at": "2026-12-11T14:17:39.994Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb",
       "source_id": "hf-blog",
@@ -1212,48 +1248,12 @@
       "changed_at": "2026-12-10T20:19:01.707Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-9ce4ebd9066d7f81c2ed4da7a5bdcfec3238eada3398964062a42574b5a67700",
-      "source_id": "fed-press",
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "topic": "economy",
-      "publisher": "Federal Reserve Board",
-      "published_at": "2026-12-10T16:45:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 16:45:00 GMT",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "政策声明、监管措施与经济预测各有范围；发布时间不是统计期，预测不是承诺。",
-      "first_seen_at": "2026-12-10T18:21:07.728Z",
-      "changed_at": "2026-12-10T18:21:07.728Z",
-      "revision_count": 0,
-      "previous_versions": []
-    },
-    {
-      "id": "n-5afdff43bd07faf6e8c60570c0ca106a4017d55598980f9102e3e69e6a399425",
-      "source_id": "un-news",
-      "title": "Security Council LIVE: Afghanistan in the spotlight",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-10T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-10T18:21:07.728Z",
-      "changed_at": "2026-12-10T18:21:07.728Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-11",
-      "count": 67,
+      "count": 69,
       "path": "archive/2026-12-11.json"
     },
     {
@@ -1389,16 +1389,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-10T20:19:01.707Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 2,
-      "revisions": 0,
-      "total": 1304,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-10T22:18:10.830Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1466,6 +1456,16 @@
       "additions": 1,
       "revisions": 0,
       "total": 1360,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-11T14:17:39.994Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 2,
+      "revisions": 0,
+      "total": 1362,
       "failed_sources": []
     }
   ]
