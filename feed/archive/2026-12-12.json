@@ -19,6 +19,24 @@
       "changed_at": "2026-12-11T16:20:12.616Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5",
+      "source_id": "openai-news",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-12-11T18:13:43.452Z",
+      "changed_at": "2026-12-11T18:13:43.452Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }
