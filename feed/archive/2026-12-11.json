@@ -1199,6 +1199,24 @@
       "changed_at": "2026-12-11T08:13:32.673Z",
       "revision_count": 0,
       "previous_versions": []
+    },
+    {
+      "id": "n-5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb",
+      "source_id": "hf-blog",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-11T12:17:12.984Z",
+      "changed_at": "2026-12-11T12:17:12.984Z",
+      "revision_count": 0,
+      "previous_versions": []
     }
   ]
 }

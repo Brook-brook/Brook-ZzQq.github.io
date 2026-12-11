@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-11T10:20:01.035Z",
+  "attempted_at": "2026-12-11T12:17:12.984Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-11T10:20:01.035Z",
-  "total": 1359,
+  "last_complete_at": "2026-12-11T12:17:12.984Z",
+  "total": 1360,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-11T10:20:01.035Z",
-      "last_success_at": "2026-12-11T10:20:01.035Z",
+      "attempted_at": "2026-12-11T12:17:12.984Z",
+      "last_success_at": "2026-12-11T12:17:12.984Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T10:20:01.035Z",
-      "last_success_at": "2026-12-11T10:20:01.035Z",
+      "attempted_at": "2026-12-11T12:17:12.984Z",
+      "last_success_at": "2026-12-11T12:17:12.984Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,12 +60,12 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T10:20:01.035Z",
-      "last_success_at": "2026-12-11T10:20:01.035Z",
+      "attempted_at": "2026-12-11T12:17:12.984Z",
+      "last_success_at": "2026-12-11T12:17:12.984Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
-      "etag": "W/\"43959-XQ+oJSpW9MMMSjDwoomiL1Llp0I\"",
+      "etag": "W/\"43a76-3ND3VZj5rT6wQRBezLK9dKJbSLM\"",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-11T10:20:01.035Z",
-      "last_success_at": "2026-12-11T10:20:01.035Z",
+      "attempted_at": "2026-12-11T12:17:12.984Z",
+      "last_success_at": "2026-12-11T12:17:12.984Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T10:20:01.035Z",
-      "last_success_at": "2026-12-11T10:20:01.035Z",
+      "attempted_at": "2026-12-11T12:17:12.984Z",
+      "last_success_at": "2026-12-11T12:17:12.984Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796983201-gzip\"",
-      "last_modified": "Fri, 11 Dec 2026 10:00:01 GMT",
+      "etag": "\"1796986461-gzip\"",
+      "last_modified": "Fri, 11 Dec 2026 10:54:21 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,12 +126,12 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T10:20:01.035Z",
-      "last_success_at": "2026-12-11T10:20:01.035Z",
+      "attempted_at": "2026-12-11T12:17:12.984Z",
+      "last_success_at": "2026-12-11T12:17:12.984Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
-      "etag": "\"KXHAAFNCIAYOVOSZX\"",
+      "etag": "",
       "last_modified": "",
       "error": null,
       "retry_after": null
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T10:20:01.035Z",
-      "last_success_at": "2026-12-11T10:20:01.035Z",
+      "attempted_at": "2026-12-11T12:17:12.984Z",
+      "last_success_at": "2026-12-11T12:17:12.984Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb",
+      "source_id": "hf-blog",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "topic": "ai",
+      "publisher": "Hugging Face / 博客作者",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含团队与社区作者文章；平台发布不是同行评审或效果认证。",
+      "first_seen_at": "2026-12-11T12:17:12.984Z",
+      "changed_at": "2026-12-11T12:17:12.984Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4",
       "source_id": "un-news",
@@ -1230,30 +1248,12 @@
       "changed_at": "2026-12-10T18:21:07.728Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-83c08f9fad7ff07760c47852cafb030c0ac794ec65fc3c58ec4c8238889bd5f6",
-      "source_id": "un-news",
-      "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168977",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-10T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-10T18:21:07.728Z",
-      "changed_at": "2026-12-10T18:21:07.728Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
     {
       "date": "2026-12-11",
-      "count": 66,
+      "count": 67,
       "path": "archive/2026-12-11.json"
     },
     {
@@ -1389,16 +1389,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-10T18:21:07.728Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 4,
-      "revisions": 0,
-      "total": 1302,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-10T20:19:01.707Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1466,6 +1456,16 @@
       "additions": 0,
       "revisions": 1,
       "total": 1359,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-11T12:17:12.984Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1360,
       "failed_sources": []
     }
   ]
