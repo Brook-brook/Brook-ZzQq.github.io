@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-11T14:17:39.994Z",
+  "attempted_at": "2026-12-11T16:20:12.616Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-11T14:17:39.994Z",
-  "total": 1362,
+  "last_complete_at": "2026-12-11T16:20:12.616Z",
+  "total": 1363,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-11T14:17:39.994Z",
-      "last_success_at": "2026-12-11T14:17:39.994Z",
+      "attempted_at": "2026-12-11T16:20:12.616Z",
+      "last_success_at": "2026-12-11T16:20:12.616Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T14:17:39.994Z",
-      "last_success_at": "2026-12-11T14:17:39.994Z",
+      "attempted_at": "2026-12-11T16:20:12.616Z",
+      "last_success_at": "2026-12-11T16:20:12.616Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T14:17:39.994Z",
-      "last_success_at": "2026-12-11T14:17:39.994Z",
+      "attempted_at": "2026-12-11T16:20:12.616Z",
+      "last_success_at": "2026-12-11T16:20:12.616Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -81,14 +81,14 @@
         "www.federalreserve.gov",
         "federalreserve.gov"
       ],
-      "status": "not_modified",
-      "attempted_at": "2026-12-11T14:17:39.994Z",
-      "last_success_at": "2026-12-11T14:17:39.994Z",
+      "status": "ok",
+      "attempted_at": "2026-12-11T16:20:12.616Z",
+      "last_success_at": "2026-12-11T16:20:12.616Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
-      "etag": "W/\"db39c388c688dd1:0\"",
-      "last_modified": "Thu, 10 Dec 2026 16:50:17 GMT",
+      "etag": "W/\"9ee4cab48889dd1:0\"",
+      "last_modified": "Fri, 11 Dec 2026 16:00:13 GMT",
       "error": null,
       "retry_after": null
     },
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T14:17:39.994Z",
-      "last_success_at": "2026-12-11T14:17:39.994Z",
+      "attempted_at": "2026-12-11T16:20:12.616Z",
+      "last_success_at": "2026-12-11T16:20:12.616Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1796998048-gzip\"",
-      "last_modified": "Fri, 11 Dec 2026 14:07:28 GMT",
+      "etag": "\"1797004542-gzip\"",
+      "last_modified": "Fri, 11 Dec 2026 15:55:42 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,8 +126,8 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T14:17:39.994Z",
-      "last_success_at": "2026-12-11T14:17:39.994Z",
+      "attempted_at": "2026-12-11T16:20:12.616Z",
+      "last_success_at": "2026-12-11T16:20:12.616Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T14:17:39.994Z",
-      "last_success_at": "2026-12-11T14:17:39.994Z",
+      "attempted_at": "2026-12-11T16:20:12.616Z",
+      "last_success_at": "2026-12-11T16:20:12.616Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-0a82cc59f42bc87cd5bee579299a5f1f524cb237cd504717f15d67fd72e871b1",
+      "source_id": "fed-press",
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "topic": "economy",
+      "publisher": "Federal Reserve Board",
+      "published_at": "2026-12-11T16:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Fri, 11 Dec 2026 16:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "政策声明、监管措施与经济预测各有范围；发布时间不是统计期，预测不是承诺。",
+      "first_seen_at": "2026-12-11T16:20:12.616Z",
+      "changed_at": "2026-12-11T16:20:12.616Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-b3cfed40c2152945dc0f516157e663ba0655b81ed1e1091652ae3137b07d3aa6",
       "source_id": "un-news",
@@ -1230,27 +1248,14 @@
       "changed_at": "2026-12-10T20:19:01.707Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-b50ff7230f2ad1f7c8685df11a4c1e0616ae39f5c1552dd827e4766fe1c3887e",
-      "source_id": "un-news",
-      "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-10T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Thu, 10 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-10T20:19:01.707Z",
-      "changed_at": "2026-12-10T20:19:01.707Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
+    {
+      "date": "2026-12-12",
+      "count": 1,
+      "path": "archive/2026-12-12.json"
+    },
     {
       "date": "2026-12-11",
       "count": 69,
@@ -1389,16 +1394,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-10T22:18:10.830Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 2,
-      "revisions": 0,
-      "total": 1306,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-11T00:12:12.313Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1466,6 +1461,16 @@
       "additions": 2,
       "revisions": 0,
       "total": 1362,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-11T16:20:12.616Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1363,
       "failed_sources": []
     }
   ]
