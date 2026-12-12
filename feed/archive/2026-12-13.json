@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "n-fb38fcd8510a602e7fa658d1514b830b05a46e78d36bb6b033efc19c0479051f",
+      "source_id": "un-news",
+      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-12T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sat, 12 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-12T16:11:12.217Z",
+      "changed_at": "2026-12-12T16:11:12.217Z",
+      "revision_count": 0,
+      "previous_versions": []
+    }
+  ]
+}

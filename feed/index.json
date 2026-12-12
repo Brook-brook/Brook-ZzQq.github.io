@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-12T12:18:07.690Z",
+  "attempted_at": "2026-12-12T16:11:12.217Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-12T12:18:07.690Z",
-  "total": 1370,
+  "last_complete_at": "2026-12-12T16:11:12.217Z",
+  "total": 1371,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-12T12:18:07.690Z",
-      "last_success_at": "2026-12-12T12:18:07.690Z",
+      "attempted_at": "2026-12-12T16:11:12.217Z",
+      "last_success_at": "2026-12-12T16:11:12.217Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-12T12:18:07.690Z",
-      "last_success_at": "2026-12-12T12:18:07.690Z",
+      "attempted_at": "2026-12-12T16:11:12.217Z",
+      "last_success_at": "2026-12-12T16:11:12.217Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-12T12:18:07.690Z",
-      "last_success_at": "2026-12-12T12:18:07.690Z",
+      "attempted_at": "2026-12-12T16:11:12.217Z",
+      "last_success_at": "2026-12-12T16:11:12.217Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-12T12:18:07.690Z",
-      "last_success_at": "2026-12-12T12:18:07.690Z",
+      "attempted_at": "2026-12-12T16:11:12.217Z",
+      "last_success_at": "2026-12-12T16:11:12.217Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -103,14 +103,14 @@
         "www.bis.org",
         "bis.org"
       ],
-      "status": "not_modified",
-      "attempted_at": "2026-12-12T12:18:07.690Z",
-      "last_success_at": "2026-12-12T12:18:07.690Z",
+      "status": "ok",
+      "attempted_at": "2026-12-12T16:11:12.217Z",
+      "last_success_at": "2026-12-12T16:11:12.217Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1797009756-gzip\"",
-      "last_modified": "Fri, 11 Dec 2026 17:22:36 GMT",
+      "etag": "\"1797009763-gzip\"",
+      "last_modified": "Fri, 11 Dec 2026 17:22:43 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,8 +126,8 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-12T12:18:07.690Z",
-      "last_success_at": "2026-12-12T12:18:07.690Z",
+      "attempted_at": "2026-12-12T16:11:12.217Z",
+      "last_success_at": "2026-12-12T16:11:12.217Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-12T12:18:07.690Z",
-      "last_success_at": "2026-12-12T12:18:07.690Z",
+      "attempted_at": "2026-12-12T16:11:12.217Z",
+      "last_success_at": "2026-12-12T16:11:12.217Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,24 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-fb38fcd8510a602e7fa658d1514b830b05a46e78d36bb6b033efc19c0479051f",
+      "source_id": "un-news",
+      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+      "topic": "politics",
+      "publisher": "United Nations News",
+      "published_at": "2026-12-12T12:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Sat, 12 Dec 2026 12:00:00 +0000",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
+      "first_seen_at": "2026-12-12T16:11:12.217Z",
+      "changed_at": "2026-12-12T16:11:12.217Z",
+      "revision_count": 0,
+      "previous_versions": []
+    },
     {
       "id": "n-0198cb09b7696d6cb3a86a1ea0c9f40d907f485f3f2907857bec476134d5db67",
       "source_id": "arxiv-ai",
@@ -1739,27 +1757,14 @@
       "changed_at": "2026-12-11T16:20:12.616Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-b3cfed40c2152945dc0f516157e663ba0655b81ed1e1091652ae3137b07d3aa6",
-      "source_id": "un-news",
-      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-      "topic": "politics",
-      "publisher": "United Nations News",
-      "published_at": "2026-12-11T12:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Fri, 11 Dec 2026 12:00:00 +0000",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "从联合国工作视角报道；应结合原始文件与独立媒体核对。",
-      "first_seen_at": "2026-12-11T14:17:39.994Z",
-      "changed_at": "2026-12-11T14:17:39.994Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
+    {
+      "date": "2026-12-13",
+      "count": 1,
+      "path": "archive/2026-12-13.json"
+    },
     {
       "date": "2026-12-12",
       "count": 8,
@@ -1903,16 +1908,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-11T22:11:22.970Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 5,
-      "revisions": 0,
-      "total": 1370,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-12T00:17:48.519Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1980,6 +1975,16 @@
       "additions": 0,
       "revisions": 0,
       "total": 1370,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-12T16:11:12.217Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 1,
+      "revisions": 0,
+      "total": 1371,
       "failed_sources": []
     }
   ]
