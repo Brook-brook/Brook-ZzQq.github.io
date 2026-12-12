@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-11T22:11:22.970Z",
+  "attempted_at": "2026-12-12T00:17:48.519Z",
   "interval_minutes": 120,
-  "last_complete_at": "2026-12-11T22:11:22.970Z",
+  "last_complete_at": "2026-12-12T00:17:48.519Z",
   "total": 1370,
   "sources": [
     {
@@ -17,8 +17,8 @@
         "www.arxiv.org"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-11T22:11:22.970Z",
-      "last_success_at": "2026-12-11T22:11:22.970Z",
+      "attempted_at": "2026-12-12T00:17:48.519Z",
+      "last_success_at": "2026-12-12T00:17:48.519Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -39,8 +39,8 @@
         "www.openai.com"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T22:11:22.970Z",
-      "last_success_at": "2026-12-11T22:11:22.970Z",
+      "attempted_at": "2026-12-12T00:17:48.519Z",
+      "last_success_at": "2026-12-12T00:17:48.519Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -60,8 +60,8 @@
         "huggingface.co"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T22:11:22.970Z",
-      "last_success_at": "2026-12-11T22:11:22.970Z",
+      "attempted_at": "2026-12-12T00:17:48.519Z",
+      "last_success_at": "2026-12-12T00:17:48.519Z",
       "accepted": 50,
       "invalid": 0,
       "limited": true,
@@ -82,8 +82,8 @@
         "federalreserve.gov"
       ],
       "status": "not_modified",
-      "attempted_at": "2026-12-11T22:11:22.970Z",
-      "last_success_at": "2026-12-11T22:11:22.970Z",
+      "attempted_at": "2026-12-12T00:17:48.519Z",
+      "last_success_at": "2026-12-12T00:17:48.519Z",
       "accepted": 20,
       "invalid": 0,
       "limited": false,
@@ -104,13 +104,13 @@
         "bis.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T22:11:22.970Z",
-      "last_success_at": "2026-12-11T22:11:22.970Z",
+      "attempted_at": "2026-12-12T00:17:48.519Z",
+      "last_success_at": "2026-12-12T00:17:48.519Z",
       "accepted": 5,
       "invalid": 0,
       "limited": false,
-      "etag": "\"1797009756-gzip\"",
-      "last_modified": "Fri, 11 Dec 2026 17:22:36 GMT",
+      "etag": "\"1797009763-gzip\"",
+      "last_modified": "Fri, 11 Dec 2026 17:22:43 GMT",
       "error": null,
       "retry_after": null
     },
@@ -126,8 +126,8 @@
         "europarl.europa.eu"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T22:11:22.970Z",
-      "last_success_at": "2026-12-11T22:11:22.970Z",
+      "attempted_at": "2026-12-12T00:17:48.519Z",
+      "last_success_at": "2026-12-12T00:17:48.519Z",
       "accepted": 10,
       "invalid": 0,
       "limited": false,
@@ -147,8 +147,8 @@
         "news.un.org"
       ],
       "status": "ok",
-      "attempted_at": "2026-12-11T22:11:22.970Z",
-      "last_success_at": "2026-12-11T22:11:22.970Z",
+      "attempted_at": "2026-12-12T00:17:48.519Z",
+      "last_success_at": "2026-12-12T00:17:48.519Z",
       "accepted": 30,
       "invalid": 0,
       "limited": false,
@@ -159,6 +159,43 @@
     }
   ],
   "latest": [
+    {
+      "id": "n-184d931227f2504de1a33bebb5615518a5072d45e1bfb93a37850e8332740e3a",
+      "source_id": "openai-news",
+      "title": "The silent consensus",
+      "url": "https://openai.com/index/the-silent-consensus",
+      "topic": "ai",
+      "publisher": "OpenAI",
+      "published_at": "2026-11-18T10:00:00.000Z",
+      "updated_at": null,
+      "published_raw": "Wed, 18 Nov 2026 10:00:00 GMT",
+      "date_warning": null,
+      "review_status": "needs_review",
+      "caveat": "包含产品及公司动态；作者能力声明仍需结合评测条件与独立证据。",
+      "first_seen_at": "2026-11-18T18:13:33.047Z",
+      "changed_at": "2026-12-12T00:17:48.519Z",
+      "revision_count": 2,
+      "previous_versions": [
+        {
+          "title": "The Silent Consensus",
+          "url": "https://openai.com/index/the-silent-consensus",
+          "published_at": "2026-11-18T00:00:00.000Z",
+          "updated_at": null,
+          "published_raw": "Wed, 18 Nov 2026 00:00:00 GMT",
+          "date_warning": null,
+          "changed_at": "2026-11-18T18:13:33.047Z"
+        },
+        {
+          "title": "The Silent Consensus",
+          "url": "https://openai.com/index/the-silent-consensus",
+          "published_at": "2026-11-18T10:00:00.000Z",
+          "updated_at": null,
+          "published_raw": "Wed, 18 Nov 2026 10:00:00 GMT",
+          "date_warning": null,
+          "changed_at": "2026-11-18T22:12:16.054Z"
+        }
+      ]
+    },
     {
       "id": "n-064ab63be2b67b5e8bc9d17e10aa436a2c237437fb93aa4511d2fb8f21aed271",
       "source_id": "un-news",
@@ -1230,24 +1267,6 @@
       "changed_at": "2026-12-11T08:13:32.673Z",
       "revision_count": 0,
       "previous_versions": []
-    },
-    {
-      "id": "n-f4fe20fae1290a76d9e6c2c31f07df41f5ec0142a6927ec0b938ae0c612b54d2",
-      "source_id": "arxiv-ai",
-      "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
-      "url": "https://arxiv.org/abs/2612.16239",
-      "topic": "ai",
-      "publisher": "arXiv / 论文作者",
-      "published_at": "2026-12-11T05:00:00.000Z",
-      "updated_at": null,
-      "published_raw": "Fri, 11 Dec 2026 00:00:00 -0500",
-      "date_warning": null,
-      "review_status": "needs_review",
-      "caveat": "预印本元信息不表示同行评审或独立复现；版本与接收状态需回查原文。",
-      "first_seen_at": "2026-12-11T08:13:32.673Z",
-      "changed_at": "2026-12-11T08:13:32.673Z",
-      "revision_count": 0,
-      "previous_versions": []
     }
   ],
   "archives": [
@@ -1394,16 +1413,6 @@
   ],
   "recent_runs": [
     {
-      "at": "2026-12-11T08:13:32.673Z",
-      "status": "ok",
-      "sources_ok": 7,
-      "sources_total": 7,
-      "additions": 50,
-      "revisions": 0,
-      "total": 1359,
-      "failed_sources": []
-    },
-    {
       "at": "2026-12-11T10:20:01.035Z",
       "status": "ok",
       "sources_ok": 7,
@@ -1470,6 +1479,16 @@
       "sources_total": 7,
       "additions": 5,
       "revisions": 0,
+      "total": 1370,
+      "failed_sources": []
+    },
+    {
+      "at": "2026-12-12T00:17:48.519Z",
+      "status": "ok",
+      "sources_ok": 7,
+      "sources_total": 7,
+      "additions": 0,
+      "revisions": 1,
       "total": 1370,
       "failed_sources": []
     }
